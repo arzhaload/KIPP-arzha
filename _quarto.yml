@@ -7,6 +7,7 @@ project:
     - "*.qmd"
     - "course/*.qmd"
     - "portfolio/*.qmd"
+    - "portfolio/UAS/*.qmd"
     - "examples/*.qmd"
     - "assessment/*.qmd"
     - "slides/*.qmd"
@@ -82,6 +83,12 @@ website:
         - portfolio/week-13.qmd
         - portfolio/week-14.qmd
         - portfolio/week-15.qmd
+        - section: "UAS"
+          contents:
+            - text: "Paper Kontribusi UAS"
+              href: portfolio/UAS/paper.qmd
+            - text: "Slides Kontribusi UAS"
+              href: portfolio/UAS/slides.qmd
     - id: assessment
       title: "Assessment"
       style: docked

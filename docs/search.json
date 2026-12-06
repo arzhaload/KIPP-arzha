@@ -2124,6 +2124,78 @@
     "text": "Bobot dan nilai akhir UTS\n\n\n\nKomponen\nBobot\nNilai komponen\n\n\n\n\nMakalah pra-UTS (paper.qmd)\n10%\nNilai dosen pada skala 0–100\n\n\nSesi 1\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 2a\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 2b\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 3a\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 3b\n18%\nJumlah enam skor / 24 × 100\n\n\nTotal\n100%\n\n\n\n\nNilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b), dengan seluruh nilai komponen pada skala 0–100. Bobot ini berlaku di dalam nilai UTS.\nNilai sesi hanya dihitung jika keenam skor sah tersedia. BT berarti belum dapat ditetapkan, bukan nol; komponen yang belum tersedia atau belum dapat dinilai tidak dianggap nol dan bobotnya tidak dinormalisasi ulang. Nilai akhir ditulis Belum dihitung sampai nilai makalah dan kelima sesi tersedia.\nRata-rata sesi 2a/2b dan 3a/3b boleh ditampilkan sebagai ringkasan Kasus 2 dan 3. Kontribusi Kasus 1 adalah 18%, Kasus 2 adalah 36%, dan Kasus 3 adalah 36%; ringkasan kasus tidak dihitung lagi sebagai komponen tambahan.\nRubrik makalah belum ditetapkan dalam dokumen ini. Gunakan nilai makalah dari dosen atau rubrik makalah resmi bila tersedia; jangan menerapkan rubrik performance enam dimensi pada makalah atau mengarang skor. Semua usulan skor AI memerlukan moderasi dosen."
   },
   {
+    "objectID": "portfolio/UAS/paper.html",
+    "href": "portfolio/UAS/paper.html",
+    "title": "Praktik Pembacaan Kritis dan Verifikasi Klaim Paper Ilmiah Berbantuan AI",
+    "section": "",
+    "text": "Penulis: Ammar Zharif Fakhrudin\nTim / Tema: Tim 03 — Tema 02 (AI for Literature Research), KIPP Triune Academic Commons\nArtefak terkait: S-R01 / Kode 02.02.01 (topics/02-literature-research/02-skills/02-02-01-s-r01.qmd) · PR #13\nTanggal penyusunan: 7 Desember 2026",
+    "crumbs": [
+      "Beranda",
+      "UAS",
+      "Paper Kontribusi UAS"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#pendahuluan-dan-permasalahan",
+    "href": "portfolio/UAS/paper.html#pendahuluan-dan-permasalahan",
+    "title": "Praktik Pembacaan Kritis dan Verifikasi Klaim Paper Ilmiah Berbantuan AI",
+    "section": "1 Pendahuluan dan Permasalahan",
+    "text": "1 Pendahuluan dan Permasalahan\nPertumbuhan publikasi ilmiah yang sangat cepat—sebagai ilustrasi, jumlah publikasi jurnal ilmu komputer meningkat dari sekitar 20.000 per tahun pada 2000 menjadi lebih dari 120.000 pada 2023 (Guo dkk., 2026, Bagian 1, Hal. 1, mengutip Cunningham & Smyth, 2025)—membuat mahasiswa dan peneliti semakin sering memanfaatkan Large Language Models (LLM) untuk membaca dan meringkas artikel ilmiah. Namun, penggunaan AI tanpa prosedur verifikasi yang disiplin menimbulkan tiga risiko akademik utama:\n\nHalusinasi dan ketidakakuratan angka, ketika AI menghasilkan nilai statistik atau klaim yang tidak tersedia pada artikel asli.\nPengulangan narasi penulis secara tidak kritis, termasuk mengabaikan ketidakkonsistenan antara narasi teks dan angka pada tabel data.\nKesalahan interpretasi bukti, misalnya mencampuradukkan poin persentase dengan persentase relatif, menggeneralisasi temuan sampel kecil, atau memperlakukan preprint yang belum melewati peer review seolah-olah sudah terbit resmi.\n\nSebagai kontribusi individual pada artefak Skills 02.02.01 (Membaca dan meringkas paper berbantuan AI), laporan ini mendokumentasikan penerapan nyata (learning by doing) prosedur pembacaan kritis dan verifikasi klaim langsung terhadap file PDF primer Sci-Surf (Guo dkk., 2026, arXiv:2608.11973v2).",
+    "crumbs": [
+      "Beranda",
+      "UAS",
+      "Paper Kontribusi UAS"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#alur-kerja-skill-02.02.01-dan-pendekatan-anti-halusinasi",
+    "href": "portfolio/UAS/paper.html#alur-kerja-skill-02.02.01-dan-pendekatan-anti-halusinasi",
+    "title": "Praktik Pembacaan Kritis dan Verifikasi Klaim Paper Ilmiah Berbantuan AI",
+    "section": "2 Alur Kerja Skill 02.02.01 dan Pendekatan Anti-Halusinasi",
+    "text": "2 Alur Kerja Skill 02.02.01 dan Pendekatan Anti-Halusinasi\nDi atas kerangka awal 7 langkah yang sempat dirintis rekan satu tim (Kezia Josephine Manik, 5–6 Desember 2026), praktik artefak 02.02.01 dijalankan dengan prinsip bahwa AI hanyalah alat bantu pembacaan, bukan penentu kebenaran fakta:\n\nLangkah 1–2 (Persiapan & Pembacaan Mandiri Tanpa AI): Mencatat metadata bibliografis, memastikan akses teks lengkap, lalu membangun pemahaman awal menggunakan Three-Pass Approach dan kerangka Five Cs (Keshav, 2007) sebelum menyentuh AI.\nLangkah 3–4 (Masukan Terstruktur & Prompt Terarah): Menyiapkan teks bagian utama (abstrak, metode, hasil/tabel, diskusi/keterbatasan) dan memprosesnya secara terstruktur (selaras dengan prompt P-R01 — Critical Paper Reader) sambil mencatat alat AI dan tanggal penggunaan.\nLangkah 5 (Verifikasi Klaim Anti-Halusinasi): Memeriksa minimal lima pernyataan terhadap teks dan tabel sumber asli dengan urutan prioritas: (1) rancangan dan sampel, (2) angka statistik dan temuan utama, (3) klaim kausalitas/interpretasi, (4) hasil tidak signifikan atau ketidakkonsistenan, dan (5) keterbatasan/status publikasi. Setiap pernyataan diberi status eksplisit (Cocok, Cocok dengan catatan, Salah / perlu dikoreksi, Tidak ditemukan, atau Tidak didukung).\nLangkah 6–7 (Ringkasan Bahasa Sendiri & Dokumentasi): Menyusun ringkasan 5–7 kalimat hanya dari informasi yang sudah terverifikasi, menyertakan rujukan bagian/halaman/tabel, serta menyimpan jejak dokumentasi dan validasi struktur (python3 scripts/check_artifacts.py).",
+    "crumbs": [
+      "Beranda",
+      "UAS",
+      "Paper Kontribusi UAS"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#studi-kasus-dan-hasil-verifikasi-nyata-pada-sci-surf-arxiv2608.11973v2",
+    "href": "portfolio/UAS/paper.html#studi-kasus-dan-hasil-verifikasi-nyata-pada-sci-surf-arxiv2608.11973v2",
+    "title": "Praktik Pembacaan Kritis dan Verifikasi Klaim Paper Ilmiah Berbantuan AI",
+    "section": "3 Studi Kasus dan Hasil Verifikasi Nyata pada Sci-Surf (arXiv:2608.11973v2)",
+    "text": "3 Studi Kasus dan Hasil Verifikasi Nyata pada Sci-Surf (arXiv:2608.11973v2)\nPaper primer yang dibaca dan diverifikasi langsung dari file PDF lokal (2608.11973v2.pdf, 5 halaman, arXiv:2608.11973v2 [cs.IR], 13 Agustus 2026) adalah Sci-Surf: Navigating Scientific Literature Discovery through Human Feedback and Intelligent Summarization oleh Fang Guo, Qi Zhu, Rongcan Pei, Shuqi He, Hui Chen, dan Yue Zhang.\n\n3.1 Ringkasan Sistem dan Eksperimen Terverifikasi\n\nArsitektur (Bagian 2 & Gambar 1, Hal. 2–4): Sci-Surf berjalan secara offline daily batch untuk 300–500 submisi baru per hari dari kategori arXiv Computer Science (HTML utama, PDF cadangan). Pada Hari ke-0, minat riset bahasa alami dinormalisasi LLM menjadi structured intent profile. Pada Hari ke-1+, sistem menjalankan pra-komputasi digest multimodal bergaya blog, pencarian vektor dengan GritLM (filter kesegaran 3–5 hari, deduplikasi, similarity thresholding), pemeringkatan ulang oleh LLM untuk memilih daftar harian top-\\(k\\) (\\(k = 5\\)), dan pembaruan profil terverbalisasi dengan pembagian kronologis 70% latih (\\(D_{\\text{train}}\\)) dan 30% validasi (\\(D_{\\text{val}}\\)).\nTemuan Eksperimen (Bagian 3, Hal. 4):\n\nRetrieval offline pada benchmark LitSearch (597 kueri, Tabel 1): GritLM tertinggi (Recall@5 = 0,705; Recall@20 = 0,823), diikuti Hybrid RRF (0,682 / 0,811), BGE-M3 (0,673 / 0,802), BM25 (0,522 / 0,673), dan SPECTER (0,515 / 0,668).\nReranking personal pada log 15 pengguna aktif (November 2025–Mei 2026, Tabel 2): penambahan profil (+ Profile) menaikkan relevansi total (Rel.%) dari 18,9% menjadi 29,3% (Very Rel. 0,5% → 3,6%; Rel. 18,4% → 25,7%).\nKesetiaan digest (Bagian 3.2.1–3.2.2): deteksi halusinasi otomatis oleh DeepSeek-Reasoner pada 1.000 pasangan paper–blog menunjukkan Gemini-2.5-Flash (JSON) rata-rata 0,22 error kritis dan 0,76 error minor per digest, lebih rendah daripada Gemini-2.5-Flash (PDF) (0,43 / 0,86) serta Qwen-32B dan Qwen-235B-A22B (&gt;2 kritis dan 1,8 minor). Pada evaluasi manusia (3 pengguna × 30 paper = 90 digest), keselarasan dengan detektor LLM mencapai Pearson \\(r = 0,61\\) dan Cohen’s \\(\\kappa = 0,45\\).\n\n\n\n\n3.2 Temuan Kritis Hasil Verifikasi Langsung ke Teks PDF\nPemeriksaan 8 pernyataan terhadap teks asli menghasilkan empat temuan kritis penting:\n\nKetidakkonsistenan klaim retrieval vs. Tabel 1 (Bagian 3.1.1 & Tabel 1, Hal. 4): Penulis menyatakan “Embedding-based retrieval consistently outperforms BM25”, padahal SPECTER (model berbasis embedding) mencatat Recall@5 = 0,515 dan Recall@20 = 0,668, sedikit lebih rendah dibandingkan BM25 (0,522 dan 0,673).\nPerbedaan keterangan durasi evaluasi (Abstract, Hal. 1 vs. Bagian 3.1.2, Hal. 4): Abstract menyebut “a month-long online evaluation”, sedangkan Bagian 3.1.2 menjelaskan log 15 pengguna aktif dikumpulkan antara November 2025 dan Mei 2026 (~6–7 bulan) tanpa menjelaskan pemisahan kedua rentang waktu tersebut.\nKlarifikasi poin persentase vs. perubahan relatif (Abstract & Tabel 2, Hal. 1, 4): Angka “10.4% average improvement” adalah selisih +10,4 poin persentase (18,9% → 29,3%), sedangkan kenaikan relatifnya sekitar ~55%.\nStatus preprint, interpretasi metrik, dan detail yang tidak dilaporkan (Hal. 1, 3–5): Paper masih berupa preprint arXiv (header masih memuat Conference acronym 'XX, June 03–05, 2018, Woodstock, NY, CCS Concepts placeholder, dan DOI XXXXXXX.XXXXXXX). Selain itu, penulis menyebut \\(r = 0,61\\) dan \\(\\kappa = 0,45\\) sebagai “moderate-to-strong consistency” padahal \\(\\kappa = 0,45\\) lazim dikategorikan moderate; paper juga tidak melaporkan uji signifikansi statistik (p-value/CI), jumlah total paper yang dianotasi di Tabel 2, maupun nama model LLM spesifik untuk reranker/verbalizer.",
+    "crumbs": [
+      "Beranda",
+      "UAS",
+      "Paper Kontribusi UAS"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#batasan-transparansi-penggunaan-ai-dan-refleksi",
+    "href": "portfolio/UAS/paper.html#batasan-transparansi-penggunaan-ai-dan-refleksi",
+    "title": "Praktik Pembacaan Kritis dan Verifikasi Klaim Paper Ilmiah Berbantuan AI",
+    "section": "4 Batasan, Transparansi Penggunaan AI, dan Refleksi",
+    "text": "4 Batasan, Transparansi Penggunaan AI, dan Refleksi\n\nPemisahan tegas bukti nyata vs. skenario:\n\nSudah terverifikasi langsung: pembacaan penuh dan verifikasi 8 klaim pada PDF arXiv:2608.11973v2 oleh Ammar (7 Desember 2026), penyusunan ringkasan 6 kalimat dan jawaban acuan latihan mandiri di 02-02-01-s-r01.qmd, serta kelulusan validasi struktural python3 scripts/check_artifacts.py (PASS: 42 artifacts, 6 learning paths).\nMasih berupa skenario / belum selesai: data uji pengguna U01–U03 yang dirujuk dari draf awal Kezia adalah skenario (bukan uji lapangan nyata); pengujian lapangan oleh pengguna eksternal pascarevisi dan peer review lintas tim ([TODO – Keisha], Tim 04) masih menunggu pelaksanaan sehingga status artefak tetap draft.\n\nTransparansi penggunaan AI: Asisten AI digunakan secara lokal untuk mengekstrak teks PDF per halaman (PDFKit), menyusun draf ringkasan dan tabel verifikasi, memeriksa kesesuaian skrip validasi, dan merapikan redaksi. AI tidak digunakan untuk mengarang angka atau hasil uji lapangan; tata letak visual Gambar 1 dan tautan GitHub eksternal penulis tidak ikut diaudit secara grafis/daring.\nRefleksi dan pembelajaran: Mengerjakan verifikasi langsung membuktikan bahwa kesalahan tidak hanya datang dari halusinasi AI, tetapi juga dari klaim narasi penulis yang tidak sepenuhnya selaras dengan tabel datanya sendiri. Dari sisi kolaborasi, keterlambatan respons saya pada 5–6 Desember 2026 membuat Kezia Josephine Manik harus merintis kerangka awal terlebih dahulu; tindak lanjut saya pada 7 Desember 2026 mengganti contoh & latihan dengan praktik primer yang benar-benar saya verifikasi sendiri sambil tetap mengakui fondasi awal Kezia secara jujur.",
+    "crumbs": [
+      "Beranda",
+      "UAS",
+      "Paper Kontribusi UAS"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/paper.html#referensi",
+    "href": "portfolio/UAS/paper.html#referensi",
+    "title": "Praktik Pembacaan Kritis dan Verifikasi Klaim Paper Ilmiah Berbantuan AI",
+    "section": "5 Referensi",
+    "text": "5 Referensi\n\nGuo, F., Zhu, Q., Pei, R., He, S., Chen, H., & Zhang, Y. (2026). Sci-Surf: Navigating scientific literature discovery through human feedback and intelligent summarization. arXiv preprint arXiv:2608.11973v2 [cs.IR]. https://arxiv.org/abs/2608.11973v2 (sumber primer yang dibaca & diverifikasi langsung).\nKeshav, S. (2007). How to read a paper. ACM SIGCOMM Computer Communication Review, 37(3), 83–84. https://doi.org/10.1145/1273445.1273458 (rujukan kerangka Three-Pass Approach & Five Cs).",
+    "crumbs": [
+      "Beranda",
+      "UAS",
+      "Paper Kontribusi UAS"
+    ]
+  },
+  {
     "objectID": "examples/week-15.html",
     "href": "examples/week-15.html",
     "title": "Contoh Minggu 15 — Capstone Performance",
@@ -4466,6 +4538,102 @@
     "text": "Evidence terbaru\nGunakan indeks portfolio untuk melihat status seluruh minggu. Halaman tersebut membaca field status, self_score, dan assessor_score dari setiap file evidence."
   },
   {
+    "objectID": "portfolio/UAS/slides.html#slide-1-judul-identitas-kontribusi",
+    "href": "portfolio/UAS/slides.html#slide-1-judul-identitas-kontribusi",
+    "title": "Membaca & Meringkas Paper Berbantuan AI secara Kritis",
+    "section": "Slide 1 — Judul & Identitas Kontribusi",
+    "text": "Slide 1 — Judul & Identitas Kontribusi\n\nJudul: Membaca & Meringkas Paper Berbantuan AI secara Kritis: Praktik Verifikasi Nyata pada Sci-Surf (arXiv:2608.11973v2)\nIdentitas: Ammar Zharif Fakhrudin · Tim 03 — Tema 02 (AI for Literature Research)\nArtefak: Skills 02.02.01 (S-R01) · KIPP Triune Academic Commons (7 Desember 2026)\nRingkasan peran: Praktik primer, verifikasi klaim langsung ke PDF, pembaruan contoh/latihan/sumber pada 02-02-01-s-r01.qmd, dan validasi check_artifacts.py.",
+    "crumbs": [
+      "Beranda",
+      "UAS",
+      "Slides Kontribusi UAS"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#slide-2-masalah-tantangan-membaca-paper-berbantuan-ai",
+    "href": "portfolio/UAS/slides.html#slide-2-masalah-tantangan-membaca-paper-berbantuan-ai",
+    "title": "Membaca & Meringkas Paper Berbantuan AI secara Kritis",
+    "section": "Slide 2 — Masalah & Tantangan Membaca Paper Berbantuan AI",
+    "text": "Slide 2 — Masalah & Tantangan Membaca Paper Berbantuan AI\n\nLedakan publikasi ilmiah (contoh: jurnal CS naik dari ~20.000 pada 2000 menjadi &gt;120.000 pada 2023; Guo dkk., 2026, Hal. 1).\nTiga jebakan meringkas paper dengan AI tanpa verifikasi:\n\nHalusinasi angka atau lokasi sumber.\nMenelan narasi penulis tanpa mencocokkan ke tabel data.\nSalah tafsir metrik (poin persentase vs. persentase relatif) dan status publikasi (preprint vs. terbit resmi).\n\nPrinsip utama: AI membantu struktur dan kecepatan; manusia bertanggung jawab atas kebenaran bukti.",
+    "crumbs": [
+      "Beranda",
+      "UAS",
+      "Slides Kontribusi UAS"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#slide-3-alur-kerja-skill-02.02.01-protokol-anti-halusinasi",
+    "href": "portfolio/UAS/slides.html#slide-3-alur-kerja-skill-02.02.01-protokol-anti-halusinasi",
+    "title": "Membaca & Meringkas Paper Berbantuan AI secara Kritis",
+    "section": "Slide 3 — Alur Kerja Skill 02.02.01 & Protokol Anti-Halusinasi",
+    "text": "Slide 3 — Alur Kerja Skill 02.02.01 & Protokol Anti-Halusinasi\n\nAlur 7 Langkah: (1) Pilih & catat bibliografi → (2) Baca awal tanpa AI (Three-Pass & Five Cs, Keshav 2007) → (3) Siapkan teks masukan → (4) Jalankan prompt P-R01 → (5) Verifikasi ke sumber asli → (6) Susun ringkasan 5–7 kalimat bahasa sendiri → (7) Dokumentasikan jejak.\nPrioritas Verifikasi Langkah 5: Rancangan/sampel → Angka utama → Klaim kausalitas/interpretasi → Hasil tidak signifikan/inkonsistensi → Keterbatasan & status publikasi.\nLabel verifikasi wajib: Cocok · Cocok dengan catatan · Salah/perlu dikoreksi · Tidak ditemukan · Tidak didukung.",
+    "crumbs": [
+      "Beranda",
+      "UAS",
+      "Slides Kontribusi UAS"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#slide-4-studi-kasus-sci-surf-guo-dkk.-2026-arxiv2608.11973v2",
+    "href": "portfolio/UAS/slides.html#slide-4-studi-kasus-sci-surf-guo-dkk.-2026-arxiv2608.11973v2",
+    "title": "Membaca & Meringkas Paper Berbantuan AI secara Kritis",
+    "section": "Slide 4 — Studi Kasus: Sci-Surf (Guo dkk., 2026, arXiv:2608.11973v2)",
+    "text": "Slide 4 — Studi Kasus: Sci-Surf (Guo dkk., 2026, arXiv:2608.11973v2)\n\nObjek praktik nyata: Preprint demo 5 halaman (13 Agustus 2026, kategori cs.IR), relevan langsung dengan tema AI for Literature Research.\nArsitektur batch harian (Bagian 2, Hal. 2–4):\n\nDay 0: Normalisasi minat bahasa alami menjadi structured intent profile.\nDay 1+: Ambil 300–500 paper baru/hari (arXiv CS, HTML + PDF) → pra-komputasi digest blog multimodal → vector search (GritLM, filter 3–5 hari) → LLM reranking (top-5) → verbalisasi profil (70% latih / 30% validasi).\n\nFokus praktik: Menguji seluruh klaim utama paper langsung terhadap teks dan tabel PDF asli.",
+    "crumbs": [
+      "Beranda",
+      "UAS",
+      "Slides Kontribusi UAS"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#slide-5-hasil-verifikasi-nyata-klaim-vs.-data-tabel-1-tabel-2",
+    "href": "portfolio/UAS/slides.html#slide-5-hasil-verifikasi-nyata-klaim-vs.-data-tabel-1-tabel-2",
+    "title": "Membaca & Meringkas Paper Berbantuan AI secara Kritis",
+    "section": "Slide 5 — Hasil Verifikasi Nyata: Klaim vs. Data Tabel 1 & Tabel 2",
+    "text": "Slide 5 — Hasil Verifikasi Nyata: Klaim vs. Data Tabel 1 & Tabel 2\n\nTemuan 1 — Klaim Retrieval vs. Tabel 1 (597 kueri LitSearch, Hal. 4):\n\nNarasi penulis: “Embedding-based retrieval consistently outperforms BM25.”\nFakta Tabel 1: GritLM tertinggi (0,705 / 0,823), tetapi SPECTER (0,515 / 0,668) &lt; BM25 (0,522 / 0,673) → perlu dikoreksi.\n\nTemuan 2 — Durasi & Metrik Evaluasi Personal (Abstract vs. Bagian 3.1.2 & Tabel 2):\n\nAbstract menyebut “month-long online evaluation” & “10.4% average improvement”.\nBagian 3.1.2: log 15 pengguna aktif periode Nov 2025–Mei 2026; Rel.% naik 18,9% → 29,3% (Very Rel. 0,5% → 3,6%; Rel. 18,4% → 25,7%).\nKlarifikasi kritis: +10,4 poin persentase (kenaikan relatif ~55%), tanpa p-value/CI maupun jumlah total paper dianotasi.",
+    "crumbs": [
+      "Beranda",
+      "UAS",
+      "Slides Kontribusi UAS"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#slide-6-verifikasi-kesetiaan-digest-catatan-kritis-lainnya",
+    "href": "portfolio/UAS/slides.html#slide-6-verifikasi-kesetiaan-digest-catatan-kritis-lainnya",
+    "title": "Membaca & Meringkas Paper Berbantuan AI secara Kritis",
+    "section": "Slide 6 — Verifikasi Kesetiaan Digest & Catatan Kritis Lainnya",
+    "text": "Slide 6 — Verifikasi Kesetiaan Digest & Catatan Kritis Lainnya\n\nDeteksi halusinasi otomatis (1.000 pasangan paper–blog, DeepSeek-Reasoner, Bagian 3.2.1):\n\nGemini-2.5-Flash (JSON): 0,22 error kritis / 0,76 minor (terendah).\nGemini-2.5-Flash (PDF): 0,43 / 0,86; Qwen-32B & Qwen-235B-A22B: &gt;2 kritis / 1,8 minor.\n\nEvaluasi manusia (3 pengguna, 90 digest, Bagian 3.2.2): Pearson \\(r = 0,61\\), Cohen’s \\(\\kappa = 0,45\\) (label “moderate-to-strong” perlu dicatat kritis karena \\(\\kappa = 0,45\\) lazimnya kategori moderate).\nStatus publikasi (Hal. 1 & 5): Masih preprint arXiv (placeholder Conference acronym 'XX, DOI: XXXXXXX.XXXXXXX) dan baru menguji faithfulness, belum menguji peningkatan pemahaman pembaca.",
+    "crumbs": [
+      "Beranda",
+      "UAS",
+      "Slides Kontribusi UAS"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#slide-7-transparansi-penggunaan-ai-batas-bukti-nyata-vs.-skenario",
+    "href": "portfolio/UAS/slides.html#slide-7-transparansi-penggunaan-ai-batas-bukti-nyata-vs.-skenario",
+    "title": "Membaca & Meringkas Paper Berbantuan AI secara Kritis",
+    "section": "Slide 7 — Transparansi Penggunaan AI & Batas Bukti (Nyata vs. Skenario)",
+    "text": "Slide 7 — Transparansi Penggunaan AI & Batas Bukti (Nyata vs. Skenario)\n\nPenggunaan AI secara transparan: Ekstraksi teks PDF lokal (PDFKit), draf tabel verifikasi, cek validasi scripts/check_artifacts.py (PASS: 42 artifacts, 6 learning paths), dan perapian redaksi. File PDF lokal tidak di-commit ke repo.\nSudah terverifikasi langsung: Seluruh angka, 8 butir tabel verifikasi, ringkasan 6 kalimat, dan jawaban acuan dari arXiv:2608.11973v2 (Ammar, 7 Desember 2026).\nBelum / masih berupa skenario:\n\nData U01–U03 dari draf awal (Kezia) adalah skenario, bukan uji lapangan nyata.\nUji pengguna eksternal nyata & peer review lintas tim ([TODO – Keisha], Tim 04) masih menunggu → status tetap draft.",
+    "crumbs": [
+      "Beranda",
+      "UAS",
+      "Slides Kontribusi UAS"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#slide-8-refleksi-kolaborasi-tim-tindak-lanjut",
+    "href": "portfolio/UAS/slides.html#slide-8-refleksi-kolaborasi-tim-tindak-lanjut",
+    "title": "Membaca & Meringkas Paper Berbantuan AI secara Kritis",
+    "section": "Slide 8 — Refleksi, Kolaborasi Tim, & Tindak Lanjut",
+    "text": "Slide 8 — Refleksi, Kolaborasi Tim, & Tindak Lanjut\n\nPembelajaran utama: Verifikasi baris-per-baris ke tabel asli mampu menangkap inkonsistensi yang terlewat oleh ringkasan otomatis maupun narasi penulis sendiri.\nAkuntabilitas tim: Menghargai fondasi kerangka awal yang dirintis Kezia Josephine Manik (5–6 Desember 2026) saat saya tidak responsif, lalu melengkapinya dengan praktik primer orisinal yang terverifikasi langsung (7 Desember 2026).\nTindak lanjut menuju Quality Gate:\n\nKoordinasi peer review lintas tim bersama Keisha (Tim 04).\nUji pengguna lapangan nyata pascarevisi oleh mahasiswa di luar Tim 03.\nFinalisasi PR #13 dan pembaruan status hanya setelah seluruh kriteria Quality Gate terpenuhi.",
+    "crumbs": [
+      "Beranda",
+      "UAS",
+      "Slides Kontribusi UAS"
+    ]
+  },
+  {
     "objectID": "portfolio/UTS/hasil_2a.html",
     "href": "portfolio/UTS/hasil_2a.html",
     "title": "Laporan UTS KIPP 2026 — Versi 2.0",
@@ -4743,7 +4911,7 @@
     "href": "portfolio/UTS/paper.html#siklus-adkse",
     "title": "Membaca Preferensi, Menyesuaikan Pesan, Menumbuhkan PASK",
     "section": "4.4 Siklus ADKSE",
-    "text": "4.4 Siklus ADKSE\nUntuk menghubungkan deteksi dengan tindakan, makalah ini mengusulkan siklus Amati–Duga–Konfirmasi–Stimulasi–Evaluasi (ADKSE) yang dijalankan di setiap tahap TAIDA.\n\n\n\n\n\nflowchart LR\n  A[\"Amati: kutipan ucapan dan pola respons\"] --&gt; D[\"Duga: hipotesis preferensi dan status PASK\"]\n  D --&gt; K[\"Konfirmasi: parafrase atau pertanyaan diagnostik\"]\n  K --&gt; S[\"Stimulasi: pilih bentuk pesan yang sesuai\"]\n  S --&gt; E[\"Evaluasi: apakah respons mendekat, melawan, menghindar, menunda?\"]\n  E --&gt; A\n\n\n\n\n\n\nContoh penerapan:\n\nAmati. Customer berkata, “Saya sudah pernah pakai aplikasi kasir, ribet, akhirnya balik ke buku.”\nDuga. Kecenderungan S (berbasis pengalaman nyata); hambatan bukan pada Knowledge tentang AI, melainkan pada Skill dan Attitude (pengalaman buruk).\nKonfirmasi. “Jadi yang paling Bapak khawatirkan, karyawan kesulitan memakainya seperti aplikasi kasir dulu — betul?”\nStimulasi. Tunjukkan satu alur saja, langkah demi langkah, dengan pendampingan pada minggu pertama.\nEvaluasi. Jika ia mulai bertanya “berapa lama peUTSnya?”, ia bergerak dari menghindar ke mendekat; dugaan hambatan S terkonfirmasi."
+    "text": "4.4 Siklus ADKSE\nUntuk menghubungkan deteksi dengan tindakan, makalah ini mengusulkan siklus Amati–Duga–Konfirmasi–Stimulasi–Evaluasi (ADKSE) yang dijalankan di setiap tahap TAIDA.\n\n\n\n\n\n\nflowchart LR\n  A[\"Amati: kutipan ucapan dan pola respons\"] --&gt; D[\"Duga: hipotesis preferensi dan status PASK\"]\n  D --&gt; K[\"Konfirmasi: parafrase atau pertanyaan diagnostik\"]\n  K --&gt; S[\"Stimulasi: pilih bentuk pesan yang sesuai\"]\n  S --&gt; E[\"Evaluasi: apakah respons mendekat, melawan, menghindar, menunda?\"]\n  E --&gt; A\n\n\n\n\n\n\nContoh penerapan:\n\nAmati. Customer berkata, “Saya sudah pernah pakai aplikasi kasir, ribet, akhirnya balik ke buku.”\nDuga. Kecenderungan S (berbasis pengalaman nyata); hambatan bukan pada Knowledge tentang AI, melainkan pada Skill dan Attitude (pengalaman buruk).\nKonfirmasi. “Jadi yang paling Bapak khawatirkan, karyawan kesulitan memakainya seperti aplikasi kasir dulu — betul?”\nStimulasi. Tunjukkan satu alur saja, langkah demi langkah, dengan pendampingan pada minggu pertama.\nEvaluasi. Jika ia mulai bertanya “berapa lama peUTSnya?”, ia bergerak dari menghindar ke mendekat; dugaan hambatan S terkonfirmasi."
   },
   {
     "objectID": "portfolio/UTS/paper.html#kesalahan-umum-dalam-deteksi",
@@ -4757,7 +4925,7 @@
     "href": "portfolio/UTS/paper.html#dari-stimulus-ke-respons",
     "title": "Membaca Preferensi, Menyesuaikan Pesan, Menumbuhkan PASK",
     "section": "5.1 Dari stimulus ke respons",
-    "text": "5.1 Dari stimulus ke respons\nKetika sebuah event terjadi — teguran dosen, pesan teman yang menagih tugas, atau tawaran sistem AI — seseorang tidak merespons peristiwa itu secara langsung. Ia merespons makna peristiwa itu bagi dirinya. Makna dibentuk oleh filter yang dalam makalah ini disebut filter SWOT-like: penilaian cepat dan subjektif terhadap dua pertanyaan (Tim Pengembangan Asesmen KIPP 2026):\n\nEksternal: “Apakah ini peluang (O) atau ancaman (T) bagi saya?”\nInternal: “Apakah saya cukup kuat (S) atau justru lemah (W) untuk menghadapinya?”\n\nKualitas filter ditentukan oleh level PASK:\n\n\n\n\n\n\n\n\nUnsur\nIsi\nPengaruh pada filter SWOT-like\n\n\n\n\nPerception\nCara menangkap dan menafsirkan stimulus; fokus perhatian; kerangka pengalaman\nMenentukan apakah stimulus dibaca sebagai serangan, informasi, atau undangan\n\n\nAttitude\nNilai, keyakinan, kemauan, rasa percaya\nMenentukan apakah ia mau mendekat meskipun tidak nyaman\n\n\nSkill\nKemampuan menjalankan tindakan, termasuk mengelola emosi dan berkomunikasi\nMenentukan penilaian “saya mampu” (S) atau “saya tidak mampu” (W)\n\n\nKnowledge\nPemahaman situasi, pilihan, dan konsekuensi\nMenentukan seberapa akurat penilaian peluang dan ancaman\n\n\n\nPreferensi MBTI memengaruhi Perception — apa yang paling cepat ditangkap dan apa yang paling cepat terasa mengancam. Tipe S cenderung menangkap ketidakjelasan prosedur sebagai ancaman; tipe N menangkap rutinitas tanpa makna sebagai ancaman; tipe T menangkap ketidaklogisan; tipe F menangkap ketidakadilan pada orang; tipe J menangkap ketidakpastian; tipe P menangkap kekangan.\n\n\n\n\n\nflowchart LR\n  EV[\"Stimulus / event\"] --&gt; P[\"Perception (dipengaruhi preferensi MBTI)\"]\n  P --&gt; F{\"Filter SWOT-like: peluang atau ancaman? mampu atau tidak?\"}\n  ASK[\"Attitude, Skill, Knowledge\"] --&gt; F\n  F --&gt;|\"Ancaman + tidak mampu, tanpa jeda\"| R1[\"Refleks / reaktif: melawan, menghindar\"]\n  F --&gt;|\"Ada jeda, cek fakta, rencana\"| R2[\"Responsif: memilih respons untuk tujuan bersama\"]\n  F --&gt;|\"Belajar dari siklus\"| R3[\"Apresiatif: PASK diperbarui\"]\n  R3 -.-&gt;|\"Filter lebih akurat pada event berikutnya\"| F"
+    "text": "5.1 Dari stimulus ke respons\nKetika sebuah event terjadi — teguran dosen, pesan teman yang menagih tugas, atau tawaran sistem AI — seseorang tidak merespons peristiwa itu secara langsung. Ia merespons makna peristiwa itu bagi dirinya. Makna dibentuk oleh filter yang dalam makalah ini disebut filter SWOT-like: penilaian cepat dan subjektif terhadap dua pertanyaan (Tim Pengembangan Asesmen KIPP 2026):\n\nEksternal: “Apakah ini peluang (O) atau ancaman (T) bagi saya?”\nInternal: “Apakah saya cukup kuat (S) atau justru lemah (W) untuk menghadapinya?”\n\nKualitas filter ditentukan oleh level PASK:\n\n\n\n\n\n\n\n\nUnsur\nIsi\nPengaruh pada filter SWOT-like\n\n\n\n\nPerception\nCara menangkap dan menafsirkan stimulus; fokus perhatian; kerangka pengalaman\nMenentukan apakah stimulus dibaca sebagai serangan, informasi, atau undangan\n\n\nAttitude\nNilai, keyakinan, kemauan, rasa percaya\nMenentukan apakah ia mau mendekat meskipun tidak nyaman\n\n\nSkill\nKemampuan menjalankan tindakan, termasuk mengelola emosi dan berkomunikasi\nMenentukan penilaian “saya mampu” (S) atau “saya tidak mampu” (W)\n\n\nKnowledge\nPemahaman situasi, pilihan, dan konsekuensi\nMenentukan seberapa akurat penilaian peluang dan ancaman\n\n\n\nPreferensi MBTI memengaruhi Perception — apa yang paling cepat ditangkap dan apa yang paling cepat terasa mengancam. Tipe S cenderung menangkap ketidakjelasan prosedur sebagai ancaman; tipe N menangkap rutinitas tanpa makna sebagai ancaman; tipe T menangkap ketidaklogisan; tipe F menangkap ketidakadilan pada orang; tipe J menangkap ketidakpastian; tipe P menangkap kekangan.\n\n\n\n\n\n\nflowchart LR\n  EV[\"Stimulus / event\"] --&gt; P[\"Perception (dipengaruhi preferensi MBTI)\"]\n  P --&gt; F{\"Filter SWOT-like: peluang atau ancaman? mampu atau tidak?\"}\n  ASK[\"Attitude, Skill, Knowledge\"] --&gt; F\n  F --&gt;|\"Ancaman + tidak mampu, tanpa jeda\"| R1[\"Refleks / reaktif: melawan, menghindar\"]\n  F --&gt;|\"Ada jeda, cek fakta, rencana\"| R2[\"Responsif: memilih respons untuk tujuan bersama\"]\n  F --&gt;|\"Belajar dari siklus\"| R3[\"Apresiatif: PASK diperbarui\"]\n  R3 -.-&gt;|\"Filter lebih akurat pada event berikutnya\"| F"
   },
   {
     "objectID": "portfolio/UTS/paper.html#empat-prinsip-respons",

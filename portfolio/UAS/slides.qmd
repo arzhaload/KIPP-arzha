@@ -1,0 +1,87 @@
+---
+title: "Membaca & Meringkas Paper Berbantuan AI secara Kritis"
+subtitle: "Praktik Verifikasi Nyata pada Sci-Surf (arXiv:2608.11973v2) · Skills 02.02.01 (S-R01)"
+author: "Ammar Zharif Fakhrudin · Tim 03 — Tema 02 (AI for Literature Research)"
+date: "2026-12-07"
+lang: id
+format:
+  revealjs:
+    theme: default
+    width: 1440
+    height: 900
+    margin: 0.08
+    slide-number: c/t
+    show-slide-number: all
+    controls: true
+    progress: true
+    hash: true
+    transition: fade
+    center: false
+    smaller: true
+    footer: "UAS KIPP · Ammar Zharif Fakhrudin · Skills 02.02.01 (S-R01)"
+---
+
+## Slide 1 — Judul & Identitas Kontribusi
+
+- **Judul:** Membaca & Meringkas Paper Berbantuan AI secara Kritis: Praktik Verifikasi Nyata pada *Sci-Surf* (`arXiv:2608.11973v2`)
+- **Identitas:** Ammar Zharif Fakhrudin · Tim 03 — Tema 02 (*AI for Literature Research*)
+- **Artefak:** Skills `02.02.01` (`S-R01`) · KIPP Triune Academic Commons (7 Desember 2026)
+- **Ringkasan peran:** Praktik primer, verifikasi klaim langsung ke PDF, pembaruan contoh/latihan/sumber pada `02-02-01-s-r01.qmd`, dan validasi `check_artifacts.py`.
+
+## Slide 2 — Masalah & Tantangan Membaca Paper Berbantuan AI
+
+- Ledakan publikasi ilmiah (contoh: jurnal CS naik dari ~20.000 pada 2000 menjadi >120.000 pada 2023; Guo dkk., 2026, Hal. 1).
+- Tiga jebakan meringkas paper dengan AI tanpa verifikasi:
+  1. Halusinasi angka atau lokasi sumber.
+  2. Menelan narasi penulis tanpa mencocokkan ke tabel data.
+  3. Salah tafsir metrik (poin persentase vs. persentase relatif) dan status publikasi (preprint vs. terbit resmi).
+- **Prinsip utama:** AI membantu struktur dan kecepatan; **manusia bertanggung jawab atas kebenaran bukti**.
+
+## Slide 3 — Alur Kerja Skill `02.02.01` & Protokol Anti-Halusinasi
+
+- **Alur 7 Langkah:** (1) Pilih & catat bibliografi → (2) Baca awal tanpa AI (*Three-Pass* & *Five Cs*, Keshav 2007) → (3) Siapkan teks masukan → (4) Jalankan prompt `P-R01` → (5) **Verifikasi ke sumber asli** → (6) Susun ringkasan 5–7 kalimat bahasa sendiri → (7) Dokumentasikan jejak.
+- **Prioritas Verifikasi Langkah 5:** Rancangan/sampel → Angka utama → Klaim kausalitas/interpretasi → Hasil tidak signifikan/inkonsistensi → Keterbatasan & status publikasi.
+- **Label verifikasi wajib:** *Cocok · Cocok dengan catatan · Salah/perlu dikoreksi · Tidak ditemukan · Tidak didukung*.
+
+## Slide 4 — Studi Kasus: *Sci-Surf* (Guo dkk., 2026, `arXiv:2608.11973v2`)
+
+- **Objek praktik nyata:** Preprint demo 5 halaman (13 Agustus 2026, kategori `cs.IR`), relevan langsung dengan tema *AI for Literature Research*.
+- **Arsitektur *batch* harian (Bagian 2, Hal. 2–4):**
+  - *Day 0:* Normalisasi minat bahasa alami menjadi *structured intent profile*.
+  - *Day 1+:* Ambil **300–500** paper baru/hari (arXiv CS, HTML + PDF) → pra-komputasi digest blog multimodal → vector search (**GritLM**, filter 3–5 hari) → LLM reranking (**top-5**) → verbalisasi profil (**70% latih / 30% validasi**).
+- **Fokus praktik:** Menguji seluruh klaim utama paper langsung terhadap teks dan tabel PDF asli.
+
+## Slide 5 — Hasil Verifikasi Nyata: Klaim vs. Data Tabel 1 & Tabel 2
+
+- **Temuan 1 — Klaim Retrieval vs. Tabel 1 (597 kueri *LitSearch*, Hal. 4):**
+  - Narasi penulis: *"Embedding-based retrieval consistently outperforms BM25."*
+  - Fakta Tabel 1: `GritLM` tertinggi (**0,705 / 0,823**), tetapi **`SPECTER` (0,515 / 0,668) < `BM25` (0,522 / 0,673)** → *perlu dikoreksi*.
+- **Temuan 2 — Durasi & Metrik Evaluasi Personal (Abstract vs. Bagian 3.1.2 & Tabel 2):**
+  - Abstract menyebut *"month-long online evaluation"* & *"10.4% average improvement"*.
+  - Bagian 3.1.2: log **15 pengguna aktif** periode **Nov 2025–Mei 2026**; `Rel.%` naik **18,9% → 29,3%** (*Very Rel.* 0,5% → 3,6%; *Rel.* 18,4% → 25,7%).
+  - Klarifikasi kritis: **+10,4 poin persentase** (kenaikan relatif ~55%), tanpa *p-value*/CI maupun jumlah total paper dianotasi.
+
+## Slide 6 — Verifikasi Kesetiaan Digest & Catatan Kritis Lainnya
+
+- **Deteksi halusinasi otomatis (1.000 pasangan paper–blog, DeepSeek-Reasoner, Bagian 3.2.1):**
+  - `Gemini-2.5-Flash (JSON)`: **0,22** error kritis / **0,76** minor (terendah).
+  - `Gemini-2.5-Flash (PDF)`: **0,43 / 0,86**; `Qwen-32B` & `Qwen-235B-A22B`: **>2 kritis / 1,8 minor**.
+- **Evaluasi manusia (3 pengguna, 90 digest, Bagian 3.2.2):** Pearson **$r = 0,61$**, Cohen's **$\kappa = 0,45$** (label *"moderate-to-strong"* perlu dicatat kritis karena $\kappa = 0,45$ lazimnya kategori *moderate*).
+- **Status publikasi (Hal. 1 & 5):** Masih **preprint arXiv** (placeholder `Conference acronym 'XX`, `DOI: XXXXXXX.XXXXXXX`) dan baru menguji *faithfulness*, belum menguji peningkatan pemahaman pembaca.
+
+## Slide 7 — Transparansi Penggunaan AI & Batas Bukti (Nyata vs. Skenario)
+
+- **Penggunaan AI secara transparan:** Ekstraksi teks PDF lokal (PDFKit), draf tabel verifikasi, cek validasi `scripts/check_artifacts.py` (`PASS: 42 artifacts, 6 learning paths`), dan perapian redaksi. File PDF lokal tidak di-commit ke repo.
+- **Sudah terverifikasi langsung:** Seluruh angka, 8 butir tabel verifikasi, ringkasan 6 kalimat, dan jawaban acuan dari `arXiv:2608.11973v2` (Ammar, 7 Desember 2026).
+- **Belum / masih berupa skenario:**
+  - Data **U01–U03** dari draf awal (Kezia) adalah **skenario**, bukan uji lapangan nyata.
+  - Uji pengguna eksternal nyata & **peer review lintas tim (`[TODO – Keisha]`, Tim 04)** masih menunggu → status tetap `draft`.
+
+## Slide 8 — Refleksi, Kolaborasi Tim, & Tindak Lanjut
+
+- **Pembelajaran utama:** Verifikasi baris-per-baris ke tabel asli mampu menangkap inkonsistensi yang terlewat oleh ringkasan otomatis maupun narasi penulis sendiri.
+- **Akuntabilitas tim:** Menghargai fondasi kerangka awal yang dirintis Kezia Josephine Manik (5–6 Desember 2026) saat saya tidak responsif, lalu melengkapinya dengan praktik primer orisinal yang terverifikasi langsung (7 Desember 2026).
+- **Tindak lanjut menuju *Quality Gate*:**
+  1. Koordinasi peer review lintas tim bersama Keisha (Tim 04).
+  2. Uji pengguna lapangan nyata pascarevisi oleh mahasiswa di luar Tim 03.
+  3. Finalisasi PR `#13` dan pembaruan status hanya setelah seluruh kriteria *Quality Gate* terpenuhi.
