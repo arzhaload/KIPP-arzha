@@ -2,7 +2,7 @@
 title: "Praktik Pembacaan Kritis dan Verifikasi Klaim Paper Ilmiah Berbantuan AI"
 subtitle: "Studi Kasus Artefak Skills 02.02.01 (S-R01) pada Paper Sci-Surf (arXiv:2608.11973v2)"
 author:
-  - name: "Ammar Zharif Fakhrudin"
+  - name: "Ammar Zharif Fakhrudin (NIM 18225007)"
     affiliations: "Tim 03 — Tema 02 (AI for Literature Research), KIPP Triune Academic Commons"
 date: "2026-12-07"
 lang: id
@@ -14,22 +14,43 @@ format:
     number-sections: true
 ---
 
-**Penulis:** Ammar Zharif Fakhrudin  
+[Indeks UAS](index.qmd) · [Slides Presentasi (8 Slide)](slides.qmd) · [Showcase TAIDA](03-showcase.qmd)
+
+**Penulis:** Ammar Zharif Fakhrudin (NIM `18225007`)  
 **Tim / Tema:** Tim 03 — Tema 02 (*AI for Literature Research*), KIPP Triune Academic Commons  
-**Artefak terkait:** `S-R01` / Kode `02.02.01` (`topics/02-literature-research/02-skills/02-02-01-s-r01.qmd`) · PR `#13`  
+**Artefak kolaboratif terkait:** `S-R01` / Kode `02.02.01` (`topics/02-literature-research/02-skills/02-02-01-s-r01.qmd`) · PR `#13`  
+**Peran dokumen ini:** Penugasan individu berbasis **Pesan TAIDA** dan **3 Problem** (mengangkat tema yang sama dengan kontribusi kelompok di Academic Commons)  
 **Tanggal penyusunan:** 7 Desember 2026
 
 ---
 
-## Pendahuluan dan Permasalahan
+## Pendahuluan, Tiga Lapisan Masalah (*3 Problem*), dan Kerangka Pesan TAIDA
 
-Pertumbuhan publikasi ilmiah yang sangat cepat—sebagai ilustrasi, jumlah publikasi jurnal ilmu komputer meningkat dari sekitar 20.000 per tahun pada 2000 menjadi lebih dari 120.000 pada 2023 (Guo dkk., 2026, Bagian 1, Hal. 1, mengutip Cunningham & Smyth, 2025)—membuat mahasiswa dan peneliti semakin sering memanfaatkan *Large Language Models* (LLM) untuk membaca dan meringkas artikel ilmiah. Namun, penggunaan AI tanpa prosedur verifikasi yang disiplin menimbulkan tiga risiko akademik utama:
+### a. Problem yang Penting (Masalah Praktis yang Mendesak)
+
+Pertumbuhan publikasi ilmiah yang sangat cepat—sebagai ilustrasi, jumlah publikasi jurnal ilmu komputer meningkat dari sekitar 20.000 per tahun pada 2000 menjadi lebih dari 120.000 pada 2023 (Guo dkk., 2026, Bagian 1, Hal. 1, mengutip Cunningham & Smyth, 2025)—membuat mahasiswa dan peneliti semakin sering memanfaatkan *Large Language Models* (LLM) untuk membaca dan meringkas artikel ilmiah. Namun, pemakaian AI tanpa prosedur verifikasi yang disiplin menimbulkan risiko praktis yang mendesak: ringkasan menyimpang dari artikel asli, kutipan keliru, dan keputusan akademik bertumpu pada fakta yang tidak terverifikasi.
+
+### b. Problem Akademik (Masalah Metodologis & Epistemik)
+
+Penggunaan AI tanpa verifikasi terhadap teks dan tabel sumber primer memunculkan tiga persoalan akademik utama:
 
 1. **Halusinasi dan ketidakakuratan angka**, ketika AI menghasilkan nilai statistik atau klaim yang tidak tersedia pada artikel asli.
-2. **Pengulangan narasi penulis secara tidak kritis**, termasuk mengabaikan ketidakkonsistenan antara narasi teks dan angka pada tabel data.
-3. **Kesalahan interpretasi bukti**, misalnya mencampuradukkan poin persentase dengan persentase relatif, menggeneralisasi temuan sampel kecil, atau memperlakukan preprint yang belum melewati *peer review* seolah-olah sudah terbit resmi.
+2. **Pengulangan narasi penulis secara tidak kritis**, termasuk mengabaikan ketidakkonsistenan antara narasi teks dan angka pada tabel data (seperti klaim *retrieval* vs. nilai **SPECTER** dan **BM25** pada Tabel 1 *Sci-Surf*).
+3. **Kesalahan interpretasi bukti**, misalnya mencampuradukkan poin persentase dengan persentase relatif, mengabaikan ketidakkonsistenan keterangan durasi evaluasi, menggeneralisasi temuan sampel kecil tanpa *p-value*/CI, atau memperlakukan preprint yang belum melewati *peer review* seolah-olah sudah terbit resmi.
 
-Sebagai kontribusi individual pada artefak Skills `02.02.01` (*Membaca dan meringkas paper berbantuan AI*), laporan ini mendokumentasikan penerapan nyata (*learning by doing*) prosedur pembacaan kritis dan verifikasi klaim langsung terhadap file PDF primer *Sci-Surf* (Guo dkk., 2026, `arXiv:2608.11973v2`).
+### c. Problem Kontribusi (Celah pada Ekosistem Pengetahuan Bersama)
+
+Panduan membaca paper berbantuan AI di ruang belajar bersama sering berhenti pada daftar prompt umum atau contoh ilustratif tanpa audit langsung terhadap artikel ilmiah nyata. Sebagai kontribusi individual pada artefak Skills `02.02.01` (*Membaca dan meringkas paper berbantuan AI*), laporan ini mendokumentasikan penerapan nyata (*learning by doing*) prosedur pembacaan kritis dan verifikasi klaim langsung terhadap file PDF primer *Sci-Surf* (Guo dkk., 2026, `arXiv:2608.11973v2`), sehingga contoh dan latihan pada *Academic Commons* bertumpu pada bukti primer yang dapat ditelusuri.
+
+### Kerangka Pesan TAIDA dalam Paper Ini
+
+Alur penyajian paper ini disusun mengikuti kerangka **TAIDA**:
+
+- **Tracking / Target:** Membidik mahasiswa dan peneliti yang membaca literatur ilmiah berbantuan LLM di tengah lonjakan publikasi.
+- **Attention:** Menyoroti tiga lapisan masalah (*Problem yang penting*, *Problem akademik*, dan *Problem kontribusi*) agar pembaca menyadari risiko verifikasi yang sering terlewat.
+- **Interest:** Memaparkan alur kerja 7 langkah *Skill `02.02.01`* dan protokol anti-halusinasi (Bagian 2).
+- **Desire:** Menunjukkan bukti konkret 4 temuan kritis hasil verifikasi langsung pada *Sci-Surf* beserta batas jujur antara bukti nyata dan skenario (Bagian 3–4).
+- **Action:** Mengajak pembaca menerapkan verifikasi baris-per-baris ke sumber primer dan mendukung tindak lanjut *peer review* lintas tim (`[TODO – Keisha]`, Tim 04) serta uji pengguna lapangan nyata pada PR `#13`.
 
 ## Alur Kerja Skill `02.02.01` dan Pendekatan Anti-Halusinasi
 

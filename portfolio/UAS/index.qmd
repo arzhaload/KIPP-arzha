@@ -1,0 +1,40 @@
+---
+title: "Portfolio UAS — KIPP Triune Academic Commons"
+status: "Draft"
+---
+
+Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori **KIPP Triune Academic Commons**. Bagian di bawah adalah pengelompokan bukti portfolio berdasarkan struktur resmi UAS, bukan target karya tambahan.
+
+- **Mahasiswa:** Ammar Zharif Fakhrudin (NIM `18225007`)
+- **Tim / Tema:** Tim 03 — Tema 02 (*AI for Literature Research*)
+- **Artefak Kontribusi Utama:** Skills `02.02.01` / `S-R01` (`topics/02-literature-research/02-skills/02-02-01-s-r01.qmd`) · PR `#13`
+- **Studi Kasus Primer:** Verifikasi langsung PDF paper *Sci-Surf* (`arXiv:2608.11973v2`, Guo dkk., 2026)
+- **Periode Penyusunan:** 5–7 Desember 2026 (kerangka awal Kezia Josephine Manik 5–6 Des 2026; praktik primer & verifikasi langsung oleh Ammar 7 Des 2026)
+- **Status Saat Ini:** `Draft` *(menunggu peer review lintas tim `[TODO – Keisha]` Tim 04 dan uji pengguna lapangan nyata pascarevisi sebelum mencapai Quality Gate)*
+
+## Bagian 1 — Kontribusi Kolaboratif Academic Commons (`01`–`04`)
+
+Dokumen berikut merangkum kontribusi tim dan individual pada artefak `02.02.01` (`S-R01`) di repositori *KIPP Triune Academic Commons*:
+
+1. [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd) — Peran tim/individual, alur artefak `S-R01`, dan perumusan **3 Problem** (*Problem yang penting*, *Problem akademik*, *Problem kontribusi*).
+2. [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd) — Pemisahan tegas bukti verifikasi nyata vs. skenario (`U01–U03`), status review lintas tim/uji lapangan, hasil validasi `check_artifacts.py`, dan deklarasi AI.
+3. [Showcase dan Hasil](03-showcase.qmd) — Struktur **Pesan TAIDA**, 3 Problem, peran **II, CI, dan AI**, peragaan hasil verifikasi nyata *Sci-Surf*, serta ruang catatan tanya-jawab showcase.
+4. [Refleksi Individual](04-refleksi-individual.qmd) — Refleksi jujur kontribusi, komunikasi & kolaborasi tim, integritas AI, dan langkah perbaikan terukur.
+
+## Bagian 2 — Penugasan Individu: Pesan TAIDA & 3 Problem
+
+Mengangkat tema yang sama dengan kelompok (*AI for Literature Research*, studi kasus verifikasi langsung *Sci-Surf* `arXiv:2608.11973v2`), penugasan individu disusun dalam dua bentuk utama:
+
+- [Paper Kontribusi Individu (`paper.qmd`)](paper.qmd) — Naskah lengkap berbasis **Pesan TAIDA** dan **3 Problem** (*a. Problem yang penting*, *b. Problem akademik*, *c. Problem kontribusi*).
+- [Slides Presentasi 8 Slide (`slides.qmd`)](slides.qmd) — Dek RevealJS untuk penyajian showcase berbasis **Pesan TAIDA** dan **3 Problem**.
+- [Catatan Bukti (`bukti/README.md`)](bukti/README.md) — Panduan penelusuran bukti kolaboratif dan lampiran individual.
+
+## Pemeriksaan Submisi
+
+- [x] ID penugasan (`02.02.01` / `S-R01`), PR (`#13`), dan batas kontribusi individual (Ammar vs. kerangka awal Kezia) dapat ditelusuri dengan jujur.
+- [ ] Review lintas tim (`[TODO – Keisha]`, Tim 04) dan uji pengguna lapangan nyata di luar tim selesai dilaksanakan *(saat ini masih menunggu pelaksanaan; data `U01–U03` dicatat jujur sebagai skenario, bukan uji lapangan)*.
+- [x] Bahan showcase ([`03-showcase.qmd`](03-showcase.qmd), [`slides.qmd`](slides.qmd), [`paper.qmd`](paper.qmd)) dan refleksi individual ([`04-refleksi-individual.qmd`](04-refleksi-individual.qmd)) tersedia.
+- [x] Tautan dapat dibuka; data pribadi/sensitif dan file PDF primer pihak ketiga tidak dipublikasikan tanpa izin.
+- [ ] Ubah metadata `status` menjadi **Siap dinilai** setelah seluruh kriteria *Quality Gate* terpenuhi dan kirim indeks melalui kanal kelas.
+
+[Panduan UAS](https://azral1962.github.io/kipp-students/lk/lk-UAS/index.html){target="_blank"} · [Penilaian UAS](https://azral1962.github.io/kipp-students/assessment/uas.html){target="_blank"} · [Contoh Portfolio UAS](https://azral1962.github.io/kipp-students/examples/UAS/index.html){target="_blank"}

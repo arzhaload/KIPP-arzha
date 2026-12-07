@@ -1,0 +1,19 @@
+---
+title: "Refleksi Individual"
+---
+
+[Indeks UAS](index.qmd) · [Paper Individu](paper.qmd) · [Slides Individu](slides.qmd) · [Contoh](https://azral1962.github.io/kipp-students/examples/UAS/04-refleksi-individual.html){target="_blank"}
+
+## Ammar Zharif Fakhrudin — 18225007
+
+- **Kontribusi:**  
+  Saya bertanggung jawab atas praktik primer dan pembaruan konten nyata pada artefak Skills `02.02.01` / `S-R01` (`topics/02-literature-research/02-skills/02-02-01-s-r01.qmd`, PR `#13`) di Tim 03 — Tema 02 (*AI for Literature Research*). Pada 7 Desember 2026, saya membaca penuh file PDF primer *Sci-Surf* (`arXiv:2608.11973v2`, Guo dkk., 2026, 5 halaman), memverifikasi 8 klaim langsung terhadap teks dan tabel asli (menemukan 4 temuan kritis termasuk `SPECTER` < `BM25` di Tabel 1, ketidakkonsistenan durasi evaluasi Abstract vs. Bagian 3.1.2, klarifikasi `+10,4 poin persentase` vs. ~55% relatif di Tabel 2, serta status preprint dan interpretasi $\kappa = 0,45$), memperbarui contoh dan latihan mandiri pada `02-02-01-s-r01.qmd`, memverifikasi kelulusan `python3 scripts/check_artifacts.py` (`PASS: 42 artifacts, 6 learning paths`), serta menyusun [paper kontribusi](paper.qmd) dan [slides 8 halaman](slides.qmd).
+
+- **Komunikasi dan kolaborasi:**  
+  Pengalaman kolaborasi paling jujur dan penting bagi saya pada proyek ini adalah mengakui keterlambatan respons saya pada 5–6 Desember 2026, yang membuat rekan satu tim saya, **Kezia Josephine Manik**, harus merintis kerangka awal 7 langkah artefak `02.02.01` terlebih dahulu. Pengalaman itu mengubah keputusan saya: alih-alih sekadar menambal permukaan atau mengeklaim pekerjaan awal rekan sebagai milik sendiri, pada 7 Desember 2026 saya menindaklanjuti dengan praktik primer orisinal yang benar-benar saya verifikasi sendiri terhadap PDF *Sci-Surf*, tetap mengakui fondasi awal Kezia secara eksplisit, dan secara jujur menandai `U01–U03` sebagai skenario serta mempertahankan status `draft` sampai review lintas tim (`[TODO – Keisha]`, Tim 04) dan uji pengguna lapangan nyata selesai.
+
+- **Integritas AI:**  
+  Saya menggunakan asisten AI secara lokal (beserta PDFKit untuk ekstraksi teks PDF per halaman) guna membantu mengekstrak teks, menyusun draf tabel verifikasi dan ringkasan, memeriksa skrip validasi, dan merapikan redaksi. Seluruh angka statistik, temuan eksperimen, serta lokasi bagian/halaman/tabel saya periksa langsung terhadap PDF *Sci-Surf*; saya menolak penggunaan AI untuk mengarang angka, menambah klaim di luar teks, atau membuat hasil uji lapangan fiktif. Saya juga mencatat keterbatasan audit secara terbuka (Gambar 1 dan tautan GitHub eksternal penulis *Sci-Surf* tidak diaudit secara grafis/daring, dan file PDF primer tidak di-commit ke repositori).
+
+- **Pembelajaran:**  
+  Pelajaran paling mendasar bagi saya adalah bahwa pembacaan kritis berbantuan AI tidak cukup hanya mewaspadai halusinasi mesin—verifikasi baris-per-baris ke tabel data justru mampu menangkap ketidakselarasan dalam narasi penulis artikel asli sendiri. **Satu langkah perbaikan yang dapat diperiksa selanjutnya:** segera menindaklanjuti koordinasi *peer review* lintas tim bersama Keisha (Tim 04) dan melaksanakan uji pengguna lapangan nyata terhadap minimal 2 mahasiswa di luar Tim 03 pada PR `#13`, lalu mencatat seluruh temuan dan revisinya di [02-review-dan-uji.qmd](02-review-dan-uji.qmd) sebelum mengubah status artefak dari `Draft` menjadi `Siap dinilai`.

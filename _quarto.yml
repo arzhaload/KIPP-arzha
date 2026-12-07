@@ -3,6 +3,7 @@ project:
   output-dir: docs
   resources:
     - "assets/**"
+    - "portfolio/UAS/bukti/**"
   render:
     - "*.qmd"
     - "course/*.qmd"
@@ -85,6 +86,12 @@ website:
         - portfolio/week-15.qmd
         - section: "UAS"
           contents:
+            - text: "Indeks UAS"
+              href: portfolio/UAS/index.qmd
+            - portfolio/UAS/01-penugasan-kontribusi.qmd
+            - portfolio/UAS/02-review-dan-uji.qmd
+            - portfolio/UAS/03-showcase.qmd
+            - portfolio/UAS/04-refleksi-individual.qmd
             - text: "Paper Kontribusi UAS"
               href: portfolio/UAS/paper.qmd
             - text: "Slides Kontribusi UAS"

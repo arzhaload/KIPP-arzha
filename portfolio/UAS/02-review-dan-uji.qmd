@@ -1,0 +1,31 @@
+---
+title: "Review, Uji Pengguna, dan Revisi"
+---
+
+[Indeks UAS](index.qmd) · [Paper Individu](paper.qmd) · [Slides Individu](slides.qmd) · [Contoh](https://azral1962.github.io/kipp-students/examples/UAS/02-review-dan-uji.html){target="_blank"}
+
+- **ID artefak & PR:** `02.02.01` / `S-R01` (`02-02-01-s-r01.qmd`) · PR `#13`
+- **Hasil validasi struktural:** `python3 scripts/check_artifacts.py` → **`PASS: 42 artifacts, 6 learning paths`**
+- **Status Quality Gate:** **`Draft`** *(belum final karena peer review lintas tim dan uji pengguna lapangan nyata masih menunggu pelaksanaan)*
+
+## Pemisahan Tegas: Bukti Nyata vs. Skenario & Status Menunggu
+
+| Bukti | Status Aktual | Temuan / Masukan | Tindakan dan Hasil Revisi | Kontributor dan Rujukan |
+|---|---|---|---|---|
+| **Verifikasi primer internal (bukti nyata)** | **Selesai (7 Des 2026)** | Pemeriksaan langsung 8 klaim pada PDF *Sci-Surf* (`arXiv:2608.11973v2`) menemukan 4 isu kritis: (1) klaim retrieval vs. Tabel 1 (`SPECTER` `0,515/0,668` < `BM25` `0,522/0,673`); (2) perbedaan durasi evaluasi Abstract (*month-long*) vs. Bagian 3.1.2 (Nov 2025–Mei 2026); (3) klarifikasi `+10,4 poin persentase` vs. ~55% relatif (Tabel 2); (4) status preprint placeholder, interpretasi $\kappa = 0,45$, serta ketiadaan *p-value*/CI dan detail reranker. | Mengganti contoh dan latihan mandiri pada `02-02-01-s-r01.qmd` dengan studi kasus primer *Sci-Surf* yang terverifikasi baris-per-baris, menyusun ringkasan 6 kalimat bahasa sendiri, dan menjalankan validasi `python3 scripts/check_artifacts.py` (`PASS: 42 artifacts, 6 learning paths`). | Ammar Zharif Fakhrudin — PR `#13`, [paper.qmd](paper.qmd) |
+| **Review lintas tim** | **Menunggu pelaksanaan** | Belum ada komentar review substantif yang masuk; slot reviewer lintas tim masih tercatat sebagai `[TODO – Keisha]` (Tim 04). | Status artefak dipertahankan sebagai `draft` dan belum dinaikkan menjadi `Siap dinilai` sampai masukan substantif dari reviewer lintas tim diterima dan ditindaklanjuti. | Reviewer target: Keisha (Tim 04) · Penanggung jawab tindak lanjut: Ammar (Tim 03) |
+| **Uji pengguna di luar tim** | **Belum dilaksanakan (uji lapangan nyata)** | Catatan pengguna `U01–U03` yang tercantum pada draf awal Kezia Josephine Manik adalah **skenario**, bukan hasil uji lapangan nyata terhadap pengguna eksternal pascarevisi. | Dinyatakan secara eksplisit sebagai skenario agar tidak menyesatkan evaluator; direncanakan uji pengguna lapangan nyata oleh minimal 2 mahasiswa di luar Tim 03 setelah review lintas tim selesai. | Skenario awal: Kezia Josephine Manik (5–6 Des 2026) · Rencana uji lapangan pascarevisi: Tim 03 |
+
+## Sumber Primer & Acuan yang Diperiksa
+
+1. **Guo, F., Zhu, Q., Pei, R., He, S., Chen, H., & Zhang, Y. (2026).** *Sci-Surf: Navigating scientific literature discovery through human feedback and intelligent summarization.* `arXiv preprint arXiv:2608.11973v2 [cs.IR]`, 13 Agustus 2026, 5 halaman. <https://arxiv.org/abs/2608.11973v2> — **dibaca penuh dan diverifikasi langsung dari file PDF lokal (`2608.11973v2.pdf`)** pada 7 Desember 2026.
+2. **Keshav, S. (2007).** *How to read a paper.* *ACM SIGCOMM Computer Communication Review*, 37(3), 83–84. <https://doi.org/10.1145/1273445.1273458> — acuan kerangka *Three-Pass Approach* dan *Five Cs*.
+
+## Deklarasi Penggunaan AI (Transparan)
+
+- **Alat yang digunakan:** Asisten AI lokal (dan PDFKit untuk ekstraksi teks PDF per halaman).
+- **Tujuan penggunaan:** Mengekstrak teks PDF per halaman agar mudah dirujuk, membantu menyusun draf ringkasan dan tabel verifikasi, memeriksa kesesuaian skrip validasi (`scripts/check_artifacts.py`), serta merapikan redaksi bahasa Indonesia.
+- **Keluaran yang dipakai:** Kerangka tabel verifikasi, struktur ringkasan, dan perapian redaksi setelah seluruh angka dan lokasi bagian/halaman/tabel dicocokkan langsung oleh manusia ke teks PDF *Sci-Surf*.
+- **Keluaran / tindakan yang ditolak & dibatasi:** AI **tidak** digunakan untuk mengarang angka, menambahkan klaim di luar teks PDF, atau membuat hasil uji lapangan fiktif. File PDF lokal tidak di-commit ke repositori.
+- **Pemeriksaan manusia:** Seluruh angka eksperimen (597 kueri *LitSearch*, nilai `Recall@5`/`Recall@20` Tabel 1, 15 pengguna aktif & `18,9% → 29,3%` Tabel 2, 1.000 pasangan paper–blog & error rate DeepSeek-Reasoner, 90 digest evaluasi manusia dengan $r = 0,61$ dan $\kappa = 0,45$) serta empat temuan kritis diverifikasi langsung oleh Ammar terhadap teks PDF primer.
+- **Keterbatasan audit:** Tata letak visual Gambar 1 pada PDF dan tautan repositori GitHub eksternal milik penulis *Sci-Surf* tidak ikut diaudit secara grafis maupun daring. Tidak ada data pribadi atau materi tanpa izin yang dipublikasikan.

@@ -1,0 +1,43 @@
+---
+title: "Penugasan dan Kontribusi"
+---
+
+[Indeks UAS](index.qmd) · [Paper Individu](paper.qmd) · [Slides Individu](slides.qmd) · [Contoh](https://azral1962.github.io/kipp-students/examples/UAS/01-penugasan-kontribusi.html){target="_blank"}
+
+- **Tim / Tema:** Tim 03 — Tema 02 (*AI for Literature Research*), KIPP Triune Academic Commons
+- **Kontributor halaman ini:** Ammar Zharif Fakhrudin (NIM `18225007`)
+- **Periode:** 5–7 Desember 2026
+- **Artefak & PR terkait:** `02.02.01` / `S-R01` (`topics/02-literature-research/02-skills/02-02-01-s-r01.qmd`) · PR `#13`
+
+## Ringkasan Penugasan dan Kontribusi
+
+| ID artefak / alur belajar | Kebutuhan pengguna dan bukti discovery | Penulis/peran tiap anggota | Issue dan PR | Status |
+|---|---|---|---|---|
+| `02.02.01` / `S-R01` — *Membaca dan meringkas paper berbantuan AI* (`02-02-01-s-r01.qmd`) | Mahasiswa dan peneliti menghadapi lonjakan publikasi ilmiah (contoh: jurnal ilmu komputer naik dari ~20.000/tahun pada 2000 menjadi >120.000 pada 2023; Guo dkk., 2026, Hal. 1) dan memakai LLM untuk meringkas, namun rentan terkena halusinasi angka, pengulangan narasi penulis secara tidak kritis, dan salah tafsir metrik/status preprint. *(Catatan jujur: skenario kebutuhan pengguna `U01–U03` berasal dari draf awal tim; uji pengguna lapangan nyata pascarevisi masih menunggu pelaksanaan.)* | **Kezia Josephine Manik (5–6 Des 2026):** merintis kerangka awal 7 langkah artefak `02.02.01` saat Ammar belum responsif.<br>**Ammar Zharif Fakhrudin (7 Des 2026):** melaksanakan praktik primer langsung (*learning by doing*) terhadap PDF *Sci-Surf* (`arXiv:2608.11973v2`), memverifikasi 8 klaim ke teks & tabel asli, mengganti contoh/latihan/sumber pada `02-02-01-s-r01.qmd`, memvalidasi struktur (`check_artifacts.py`), serta menyusun [paper](paper.qmd) dan [slides](slides.qmd) kontribusi individual. | PR `#13` pada repositori *KIPP Triune Academic Commons* (`02-02-01-s-r01.qmd`) | **`Draft`** — Praktik primer & validasi struktural (`PASS: 42 artifacts, 6 learning paths`) selesai; masih menunggu peer review lintas tim (`[TODO – Keisha]`, Tim 04) dan uji pengguna lapangan nyata. |
+
+## Penjabaran Tiga Lapisan Masalah (*3 Problem*)
+
+Sesuai arahan penyusunan pesan akademik di kelas, kontribusi pada artefak `02.02.01` (`S-R01`) berangkat dari tiga lapisan masalah berikut:
+
+### a. Problem yang Penting (Masalah Praktis yang Mendesak)
+Ledakan jumlah publikasi ilmiah—sebagai ilustrasi, publikasi jurnal ilmu komputer meningkat dari sekitar **20.000 per tahun pada 2000** menjadi **lebih dari 120.000 pada 2023** (Guo dkk., 2026, Bagian 1, Hal. 1, mengutip Cunningham & Smyth, 2025)—membuat mahasiswa dan peneliti semakin bergantung pada *Large Language Models* (LLM) untuk membaca dan meringkas artikel ilmiah secara cepat. Tanpa protokol verifikasi yang praktis dan disiplin, kecepatan baca berbantuan AI justru berbalik menjadi risiko nyata: kutipan keliru, ringkasan menyimpang dari artikel asli, dan keputusan akademik yang bertumpu pada fakta yang tidak terverifikasi.
+
+### b. Problem Akademik (Masalah Metodologis & Epistemik)
+Dari praktik verifikasi langsung terhadap paper primer *Sci-Surf* (`arXiv:2608.11973v2`, 5 halaman, Guo dkk., 2026), terlihat bahwa masalah akademik dalam pembacaan berbantuan AI bukan sekadar halusinasi mesin, melainkan juga **ketidakselarasan epistemik** antara narasi penulis dan bukti datanya sendiri:
+1. **Halusinasi dan ketidakakuratan angka** apabila keluaran AI tidak dicocokkan ke teks, halaman, dan tabel sumber primer.
+2. **Klaim narasi tidak selaras dengan tabel data:** Penulis *Sci-Surf* menyatakan *"Embedding-based retrieval consistently outperforms BM25"* (Bagian 3.1.1, Hal. 4), padahal di **Tabel 1** (597 kueri *LitSearch*) model berbasis embedding **SPECTER** (`Recall@5 = 0,515`; `Recall@20 = 0,668`) justru lebih rendah daripada **BM25** (`0,522`; `0,673`).
+3. **Inkonsistensi keterangan durasi evaluasi:** *Abstract* (Hal. 1) menyebut *"a month-long online evaluation"*, sedangkan Bagian 3.1.2 (Hal. 4) menyebut log **15 pengguna aktif** dikumpulkan pada periode **November 2025–Mei 2026** (~6–7 bulan) tanpa menjelaskan pemisahan kedua rentang waktu tersebut.
+4. **Salah tafsir metrik (poin persentase vs. perubahan relatif):** Klaim *"10.4% average improvement"* (Abstract & Tabel 2) sebenarnya adalah selisih **+10,4 poin persentase** (`18,9% → 29,3%`), sedangkan kenaikan relatifnya sekitar **~55%**, dan paper tidak melaporkan uji signifikansi statistik (*p-value*/CI) maupun jumlah total paper yang dianotasi.
+5. **Status publikasi preprint & pelabelan metrik:** Paper masih berupa preprint arXiv (masih memuat placeholder `Conference acronym 'XX, June 03–05, 2018, Woodstock, NY` dan DOI `XXXXXXX.XXXXXXX`), serta melabeli Pearson $r = 0,61$ dan Cohen's $\kappa = 0,45$ sebagai *"moderate-to-strong consistency"* padahal $\kappa = 0,45$ lazim dikategorikan *moderate*.
+
+### c. Problem Kontribusi (Celah pada Ekosistem Pengetahuan Bersama)
+Dalam ekosistem pengetahuan bersama (*Triune Academic Commons*), panduan keterampilan membaca paper berbantuan AI sering kali berhenti pada daftar prompt umum atau contoh ilustratif/skenario tanpa bukti audit langsung terhadap paper ilmiah sungguhan. Kontribusi individual saya pada `02.02.01` (`S-R01`) menjawab celah ini dengan:
+- Mengisi kerangka 7 langkah *Skill `02.02.01`* (di atas fondasi awal Kezia Josephine Manik) menggunakan **contoh nyata hasil verifikasi langsung** terhadap PDF primer *Sci-Surf* (`arXiv:2608.11973v2`), lengkap dengan 8 butir tabel verifikasi berstatus eksplisit (*Cocok*, *Cocok dengan catatan*, *Salah / perlu dikoreksi*, *Tidak ditemukan*, *Tidak didukung*).
+- Menyediakan ringkasan terverifikasi 6 kalimat berbahasa sendiri dan jawaban acuan latihan mandiri yang dapat ditelusuri ke bagian, halaman, dan tabel spesifik.
+- Memisahkan secara transparan mana bukti yang sudah diverifikasi langsung dan mana yang masih berupa skenario atau menunggu *peer review* / uji lapangan, sehingga standar integritas *Academic Commons* tetap terjaga.
+
+## Rincian Bagian yang Dikerjakan Sendiri (Ammar Zharif Fakhrudin)
+1. Membaca penuh file PDF lokal *Sci-Surf* (`2608.11973v2.pdf`, 5 halaman) menggunakan *Three-Pass Approach* dan *Five Cs* (Keshav, 2007) sebelum menyusun verifikasi berbantuan AI.
+2. Melakukan verifikasi 8 klaim kunci langsung ke teks dan tabel PDF asli (Bagian 1–3, Tabel 1–2, Hal. 1–5) pada 7 Desember 2026.
+3. Memperbarui contoh, latihan mandiri, dan rujukan sumber pada `02-02-01-s-r01.qmd` (PR `#13`) serta memastikan validasi struktural `python3 scripts/check_artifacts.py` lulus (`PASS: 42 artifacts, 6 learning paths`).
+4. Menyusun dokumentasi portfolio individual lengkap pada [paper.qmd](paper.qmd) dan [slides.qmd](slides.qmd).
