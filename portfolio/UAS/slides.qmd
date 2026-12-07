@@ -1,15 +1,14 @@
 ---
-title: "Membaca & Meringkas Paper Berbantuan AI secara Kritis"
-subtitle: "Pesan TAIDA & 3 Problem — Praktik Verifikasi Nyata pada Sci-Surf (arXiv:2608.11973v2)"
-author: "Ammar Zharif Fakhrudin (NIM 18225007) · Tim 03 — Tema 02 (AI for Literature Research)"
-date: "2026-12-07"
+pagetitle: "Slide 5 Menit TAIDA — Skills 02.02.01 (S-R01)"
 lang: id
+execute:
+  eval: true
 format:
   revealjs:
     theme: default
     width: 1440
     height: 900
-    margin: 0.08
+    margin: 0.06
     slide-number: c/t
     show-slide-number: all
     controls: true
@@ -18,68 +17,75 @@ format:
     transition: fade
     center: false
     smaller: true
-    footer: "UAS KIPP · Ammar Zharif Fakhrudin · Skills 02.02.01 (S-R01)"
+    footer: "UAS KIPP (5 Menit · TAIDA) · Ammar Zharif Fakhrudin (18225007) · Skills 02.02.01 (S-R01)"
 ---
 
-## Slide 1 — Judul & Identitas Kontribusi *(TAIDA: Tracking / Target)*
+## 1. Target & Tiga Lapisan Masalah (*3 Problem*)
 
-- **Judul:** Membaca & Meringkas Paper Berbantuan AI secara Kritis: Praktik Verifikasi Nyata pada *Sci-Surf* (`arXiv:2608.11973v2`)
-- **Identitas:** Ammar Zharif Fakhrudin (NIM `18225007`) · Tim 03 — Tema 02 (*AI for Literature Research*)
-- **Artefak kolaboratif:** Skills `02.02.01` (`S-R01`) · KIPP Triune Academic Commons (7 Desember 2026) · PR `#13`
-- **Ringkasan peran:** Praktik primer, verifikasi klaim langsung ke PDF, pembaruan contoh/latihan/sumber pada `02-02-01-s-r01.qmd`, validasi `check_artifacts.py`, serta penyusunan [Paper Individu](paper.qmd) dan dek ini ([Indeks UAS](index.qmd)).
+**Ammar Zharif Fakhrudin (18225007)** · Tim 03 — Tema 02 (*AI for Literature Research*) · Artefak `S-R01` (`02.02.01`, PR `#13`) · [Paper TAIDA (2 Hal)](paper.qmd) · [Indeks UAS](index.qmd)
 
-## Slide 2 — Tiga Lapisan Masalah (*3 Problem*) *(TAIDA: Attention)*
+- **Target:** Mendorong adopsi protokol verifikasi anti-halusinasi `S-R01` sebelum mengutip ringkasan paper berbantuan AI.
+- **a. Problem yang penting:** Publikasi CS melonjak dari ~20.000 (2000) → >120.000 (2023) (Guo dkk., 2026, Hal. 1); meringkas dengan LLM tanpa verifikasi memicu kutipan keliru.
+- **b. Problem akademik:** Risiko mencakup halusinasi AI, klaim narasi penulis yang tidak selaras dengan tabel, salah tafsir metrik, dan pengabaian status preprint.
+- **c. Problem kontribusi:** Panduan literatur AI sering berhenti pada prompt umum; `S-R01` menghadirkan audit primer nyata atas PDF *Sci-Surf* (`arXiv:2608.11973v2`).
 
-- **a. Problem yang penting:** Ledakan publikasi ilmiah (jurnal CS naik dari ~20.000 pada 2000 menjadi >120.000 pada 2023; Guo dkk., 2026, Hal. 1) mendorong pemakaian LLM untuk meringkas paper, tetapi tanpa verifikasi justru memicu kutipan dan kesimpulan keliru.
-- **b. Problem akademik:** Risiko tidak hanya berupa halusinasi angka AI, tetapi juga menelan narasi penulis yang tidak konsisten dengan tabel data, salah tafsir metrik (poin persentase vs. persentase relatif), dan mengabaikan status preprint.
-- **c. Problem kontribusi:** Panduan literatur berbantuan AI sering berhenti pada prompt umum/skenario; kontribusi pada `S-R01` (`02.02.01`) menghadirkan audit primer nyata terhadap PDF *Sci-Surf* yang dapat ditelusuri.
-- **Prinsip utama:** AI membantu struktur dan kecepatan; **manusia bertanggung jawab atas kebenaran bukti**.
+```{mermaid}
+flowchart LR
+  P1["a. Problem Penting<br/>Ledakan Paper & LLM"] --> S["Artefak S-R01 (02.02.01)<br/>Protokol Verifikasi Primer"]
+  P2["b. Problem Akademik<br/>Halusinasi & Bias Narasi"] --> S
+  P3["c. Problem Kontribusi<br/>Celah Contoh Audit Nyata"] --> S
+  S --> T["Target: Kutipan Ilmiah<br/>Terverifikasi ke PDF Asli"]
+```
 
-## Slide 3 — Alur Kerja Skill `02.02.01` & Protokol Anti-Halusinasi *(TAIDA: Interest)*
+## 2. Audience & Intent
 
-- **Alur 7 Langkah:** (1) Pilih & catat bibliografi → (2) Baca awal tanpa AI (*Three-Pass* & *Five Cs*, Keshav 2007) → (3) Siapkan teks masukan → (4) Jalankan prompt `P-R01` → (5) **Verifikasi ke sumber asli** → (6) Susun ringkasan 5–7 kalimat bahasa sendiri → (7) Dokumentasikan jejak.
-- **Prioritas Verifikasi Langkah 5:** Rancangan/sampel → Angka utama → Klaim kausalitas/interpretasi → Hasil tidak signifikan/inkonsistensi → Keterbatasan & status publikasi.
-- **Label verifikasi wajib:** *Cocok · Cocok dengan catatan · Salah/perlu dikoreksi · Tidak ditemukan · Tidak didukung*.
+- **Audience:** Mahasiswa, asisten, dan peneliti pengguna *KIPP Triune Academic Commons* yang memakai LLM untuk membaca literatur ilmiah secara cepat.
+- **Intent:** Mengubah kebiasaan pasif (*paste-and-trust*) menjadi pembacaan kritis berbasis bukti: **AI membantu struktur & kecepatan; manusia bertanggung jawab penuh atas kebenaran bukti**.
+- **Kolaborasi Tim 03:** Dibangun di atas fondasi kerangka awal 7 langkah oleh **Kezia Josephine Manik** (5–6 Des 2026), lalu dilengkapi praktik primer & verifikasi langsung oleh Ammar (7 Des 2026).
 
-## Slide 4 — Studi Kasus: *Sci-Surf* (Guo dkk., 2026, `arXiv:2608.11973v2`)
+```{mermaid}
+flowchart TD
+  A["Audience: Pembaca Paper Berbantuan LLM"] --> B["Tanpa S-R01: Paste-and-Trust"]
+  A --> C["Dengan S-R01: Verifikasi Kritis"]
+  B --> B1["Risiko Halusinasi & Narasi Tak Selaras Tabel"]
+  C --> C1["Intent: AI Bantu Struktur, Manusia Jamin Bukti"]
+```
 
-- **Objek praktik nyata:** Preprint demo 5 halaman (13 Agustus 2026, kategori `cs.IR`), relevan langsung dengan tema *AI for Literature Research*.
-- **Arsitektur *batch* harian (Bagian 2, Hal. 2–4):**
-  - *Day 0:* Normalisasi minat bahasa alami menjadi *structured intent profile*.
-  - *Day 1+:* Ambil **300–500** paper baru/hari (arXiv CS, HTML + PDF) → pra-komputasi digest blog multimodal → vector search (**GritLM**, filter 3–5 hari) → LLM reranking (**top-5**) → verbalisasi profil (**70% latih / 30% validasi**).
-- **Fokus praktik:** Menguji seluruh klaim utama paper langsung terhadap teks dan tabel PDF asli.
+## 3. Design: Alur 7 Langkah `S-R01` & Studi Kasus *Sci-Surf*
 
-## Slide 5 — Hasil Verifikasi Nyata: Klaim vs. Data Tabel 1 & Tabel 2 *(TAIDA: Desire)*
+- **Objek praktik nyata:** *Sci-Surf* (Guo dkk., 2026, `arXiv:2608.11973v2 [cs.IR]`, 13 Agt 2026, 5 halaman) — sistem *daily batch* **300–500** paper CS/hari, vector search **GritLM** (filter 3–5 hari), LLM reranking **top-5**, dan profil **70% latih / 30% validasi**.
+- **Protokol Anti-Halusinasi (Langkah 5):** Periksa minimal 5 klaim berurutan (rancangan/sampel → angka utama → interpretasi → inkonsistensi → keterbatasan/preprint) dengan label eksplisit: *Cocok · Cocok dengan catatan · Salah/perlu dikoreksi · Tidak ditemukan · Tidak didukung*.
 
-- **Temuan 1 — Klaim Retrieval vs. Tabel 1 (597 kueri *LitSearch*, Hal. 4):**
-  - Narasi penulis: *"Embedding-based retrieval consistently outperforms BM25."*
-  - Fakta Tabel 1: `GritLM` tertinggi (**0,705 / 0,823**), tetapi **`SPECTER` (0,515 / 0,668) < `BM25` (0,522 / 0,673)** → *perlu dikoreksi*.
-- **Temuan 2 — Durasi & Metrik Evaluasi Personal (Abstract vs. Bagian 3.1.2 & Tabel 2):**
-  - Abstract menyebut *"month-long online evaluation"* & *"10.4% average improvement"*.
-  - Bagian 3.1.2: log **15 pengguna aktif** periode **Nov 2025–Mei 2026**; `Rel.%` naik **18,9% → 29,3%** (*Very Rel.* 0,5% → 3,6%; *Rel.* 18,4% → 25,7%).
-  - Klarifikasi kritis: **+10,4 poin persentase** (kenaikan relatif ~55%), tanpa *p-value*/CI maupun jumlah total paper dianotasi.
+```{mermaid}
+flowchart LR
+  L1["1-2. Baca Mandiri<br/>Three-Pass & Five Cs"] --> L2["3-4. Prompt P-R01<br/>Teks & Tabel"]
+  L2 --> L3["5. Audit 8 Klaim<br/>ke PDF Sci-Surf"]
+  L3 --> L4["6. Ringkasan 6 Kalimat<br/>Bahasa Sendiri"]
+  L4 --> L5["7. Validasi<br/>check_artifacts.py"]
+```
 
-## Slide 6 — Verifikasi Kesetiaan Digest & Catatan Kritis Lainnya
+## 4. Design (Bukti Nyata): 4 Temuan Kritis Audit *Sci-Surf*
 
-- **Deteksi halusinasi otomatis (1.000 pasangan paper–blog, DeepSeek-Reasoner, Bagian 3.2.1):**
-  - `Gemini-2.5-Flash (JSON)`: **0,22** error kritis / **0,76** minor (terendah).
-  - `Gemini-2.5-Flash (PDF)`: **0,43 / 0,86**; `Qwen-32B` & `Qwen-235B-A22B`: **>2 kritis / 1,8 minor**.
-- **Evaluasi manusia (3 pengguna, 90 digest, Bagian 3.2.2):** Pearson **$r = 0,61$**, Cohen's **$\kappa = 0,45$** (label *"moderate-to-strong"* perlu dicatat kritis karena $\kappa = 0,45$ lazimnya kategori *moderate*).
-- **Status publikasi (Hal. 1 & 5):** Masih **preprint arXiv** (placeholder `Conference acronym 'XX`, `DOI: XXXXXXX.XXXXXXX`) dan baru menguji *faithfulness*, belum menguji peningkatan pemahaman pembaca.
+- **Temuan 1 (Tabel 1, 597 kueri *LitSearch*):** Narasi *"Embedding-based retrieval consistently outperforms BM25"* → **perlu dikoreksi** karena **`SPECTER` (`0,515`/`0,668`) < `BM25` (`0,522`/`0,673`)** (GritLM tertinggi `0,705`/`0,823`).
+- **Temuan 2 & 3 (Abstract vs. Bagian 3.1.2 & Tabel 2):** Durasi *"month-long"* vs. log **15 pengguna aktif Nov 2025–Mei 2026**; *"10.4% improvement"* = **+10,4 poin persentase** (`18,9% → 29,3%`, relatif ~55%), tanpa *p-value*/CI & total paper dianotasi.
+- **Temuan 4 (Digest & Preprint):** DeepSeek-Reasoner (1.000 pasangan): `Gemini-2.5-Flash (JSON)` **0,22/0,76** vs. PDF **0,43/0,86** & Qwen **>2/1,8**; evaluasi manusia (90 digest) **$r = 0,61$**, **$\kappa = 0,45$** (*moderate*); status masih **preprint arXiv** (`Conference acronym 'XX`).
 
-## Slide 7 — Transparansi Penggunaan AI & Batas Bukti (Nyata vs. Skenario)
+```{mermaid}
+flowchart LR
+  K1["Klaim Retrieval<br/>vs Tabel 1"] --> F1["SPECTER < BM25<br/>Perlu Koreksi"]
+  K2["Durasi & +10.4%<br/>vs Tabel 2"] --> F2["Poin Persentase<br/>Tanpa p-value/CI"]
+  K3["Digest & Preprint<br/>Hal 1, 3-5"] --> F3["kappa=0.45 Moderate<br/>Placeholder Preprint"]
+```
 
-- **Penggunaan AI secara transparan:** Ekstraksi teks PDF lokal (PDFKit), draf tabel verifikasi, cek validasi `scripts/check_artifacts.py` (`PASS: 42 artifacts, 6 learning paths`), dan perapian redaksi. File PDF lokal tidak di-commit ke repo.
-- **Sudah terverifikasi langsung:** Seluruh angka, 8 butir tabel verifikasi, ringkasan 6 kalimat, dan jawaban acuan dari `arXiv:2608.11973v2` (Ammar, 7 Desember 2026).
-- **Belum / masih berupa skenario:**
-  - Data **U01–U03** dari draf awal (Kezia) adalah **skenario**, bukan uji lapangan nyata.
-  - Uji pengguna eksternal nyata & **peer review lintas tim (`[TODO – Keisha]`, Tim 04)** masih menunggu → status tetap `draft`.
+## 5. Action, Batas Bukti & Tindak Lanjut *Quality Gate*
 
-## Slide 8 — Refleksi, Kolaborasi Tim, & Tindak Lanjut *(TAIDA: Action)*
+- **Bukti nyata terverifikasi:** 8 klaim PDF `arXiv:2608.11973v2`, ringkasan 6 kalimat, latihan di `02-02-01-s-r01.qmd`, dan `check_artifacts.py` (**`PASS: 42 artifacts, 6 learning paths`**).
+- **Batas jujur & transparansi AI:** Data `U01–U03` dari draf awal Kezia adalah **skenario** (bukan uji lapangan); AI lokal + PDFKit dipakai untuk ekstraksi & redaksi, tidak untuk mengarang angka/uji (PDF tidak di-commit). Status tetap **`Draft`**.
+- **Action nyata:** (1) Uji alur `S-R01` pada 1 paper Anda; (2) Tindak lanjut peer review lintas tim bersama **Keisha (Tim 04)** & uji lapangan eksternal pada **PR `#13`**.
 
-- **Pembelajaran utama:** Verifikasi baris-per-baris ke tabel asli mampu menangkap inkonsistensi yang terlewat oleh ringkasan otomatis maupun narasi penulis sendiri.
-- **Akuntabilitas tim:** Menghargai fondasi kerangka awal yang dirintis Kezia Josephine Manik (5–6 Desember 2026) saat saya tidak responsif, lalu melengkapinya dengan praktik primer orisinal yang terverifikasi langsung (7 Desember 2026).
-- **Tindak lanjut menuju *Quality Gate*:**
-  1. Koordinasi peer review lintas tim bersama Keisha (Tim 04).
-  2. Uji pengguna lapangan nyata pascarevisi oleh mahasiswa di luar Tim 03.
-  3. Finalisasi PR `#13` dan pembaruan status hanya setelah seluruh kriteria *Quality Gate* terpenuhi.
+```{mermaid}
+flowchart LR
+  A1["Saat Ini: Draft<br/>Audit Primer + PASS"] --> A2["Peer Review Lintas Tim<br/>Keisha (Tim 04)"]
+  A2 --> A3["Uji Lapangan Nyata<br/>Mahasiswa Luar Tim 03"]
+  A3 --> A4["Finalisasi PR #13 &<br/>Adopsi S-R01"]
+```

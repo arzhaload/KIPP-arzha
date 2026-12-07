@@ -24,4 +24,4 @@ Lihat [contoh portfolio lengkap untuk Minggu 1–15](../examples/index.qmd). Sem
 
 ## Portfolio UAS
 
-[Buka Portfolio UAS Triune](UAS/index.qmd) untuk melihat penugasan & kontribusi, review/uji/revisi, showcase (TAIDA & 3 Problem), refleksi individual, serta lampiran [Paper Kontribusi UAS](UAS/paper.qmd) dan [Slides Presentasi (8 Slide)](UAS/slides.qmd). Sebagai acuan format, lihat [contoh UAS](https://azral1962.github.io/kipp-students/examples/UAS/index.html){target="_blank"}. UAS dicatat terpisah dari capstone Minggu 15.
+[Buka Portfolio UAS Triune](UAS/index.qmd) untuk melihat penugasan & kontribusi, review/uji/revisi, showcase (TAIDA: *Target, Audience, Intent, Design, Action* & 3 Problem), refleksi individual, serta [Paper TAIDA (2 Halaman)](UAS/paper.qmd) dan [Slide 5 Menit (5 Slide)](UAS/slides.qmd). Sebagai acuan format, lihat [contoh UAS](https://azral1962.github.io/kipp-students/examples/UAS/index.html){target="_blank"}. UAS dicatat terpisah dari capstone Minggu 15.

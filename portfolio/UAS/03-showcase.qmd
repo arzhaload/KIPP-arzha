@@ -7,19 +7,19 @@ title: "Showcase dan Hasil"
 ## Tautan Artefak dan Bahan Showcase
 
 - **Artefak utama:** Skills `02.02.01` / `S-R01` (`topics/02-literature-research/02-skills/02-02-01-s-r01.qmd`, PR `#13`)
-- **Dek presentasi showcase (8 slide):** [Slides Kontribusi UAS (`slides.qmd`)](slides.qmd)
-- **Naskah lengkap studi kasus:** [Paper Kontribusi UAS (`paper.qmd`)](paper.qmd)
+- **Dek presentasi showcase (Slide 5 Menit — 5 slide + Mermaid):** [Slide 5 Menit TAIDA (`slides.qmd`)](slides.qmd)
+- **Paper TAIDA ringkas (target 2 halaman + Mermaid):** [Paper TAIDA (`paper.qmd`)](paper.qmd)
 - **Sumber primer yang diperagakan:** *Sci-Surf* — Guo dkk. (2026), [`arXiv:2608.11973v2`](https://arxiv.org/abs/2608.11973v2){target="_blank"}
 
 ## Struktur Pesan TAIDA dalam Penyajian Showcase
 
-Penyajian showcase dirancang mengikuti alur **TAIDA** agar audiens memahami konteks masalah, melihat bukti nyata, dan terdorong menerapkan protokol verifikasi:
+Penyajian showcase dirancang mengikuti kerangka resmi **TAIDA (*Target, Audience, Intent, Design, Action*)** untuk mempromosikan artefak `S-R01` (`02.02.01`):
 
-1. **Tracking / Target (Kenali Audiens & Masalah):** Audiens mahasiswa/peneliti yang rutin membaca paper ilmiah di tengah ledakan publikasi (jurnal CS naik dari ~20.000 pada 2000 menjadi >120.000 pada 2023; Guo dkk., 2026, Hal. 1) dan ingin memanfaatkan AI tanpa terjebak halusinasi.
-2. **Attention (Pancing Perhatian dengan 3 Problem):** Menunjukkan contoh konkret bahwa tanpa verifikasi, pembaca bisa menelan klaim penulis yang tidak selaras dengan tabelnya sendiri—misalnya klaim *"Embedding-based retrieval consistently outperforms BM25"* padahal **SPECTER** (`0,515 / 0,668`) kalah dari **BM25** (`0,522 / 0,673`) di Tabel 1 *Sci-Surf*.
-3. **Interest (Bangun Minat dengan Alur 7 Langkah `02.02.01`):** Memperagakan protokol anti-halusinasi: baca mandiri dulu (*Three-Pass* & *Five Cs*, Keshav 2007) → prompt terstruktur `P-R01` → **Langkah 5 Verifikasi Klaim** dengan 5 urutan prioritas dan 5 label status eksplisit (*Cocok*, *Cocok dengan catatan*, *Salah / perlu dikoreksi*, *Tidak ditemukan*, *Tidak didukung*).
-4. **Desire (Tunjukkan Nilai Nyata & Batas Jujur):** Memperlihatkan 4 temuan kritis hasil verifikasi nyata pada *Sci-Surf* (Tabel 1 retrieval, durasi evaluasi Abstract vs. Bagian 3.1.2, `+10,4 poin persentase` vs. ~55% relatif di Tabel 2, serta status preprint & interpretasi $\kappa = 0,45$), sambil bersikap jujur memisahkan bukti terverifikasi dari skenario (`U01–U03`) dan status `draft`.
-5. **Action (Ajakan Aksi Terukur):** Mengajak audiens/reviewer lintas tim (Tim 04) mencoba alur 7 langkah `S-R01` pada satu paper nyata mereka sendiri, memberi umpan balik substantif pada PR `#13`, dan ikut memvalidasi artefak menuju *Quality Gate*.
+1. **Target:** Mendorong adopsi protokol pembacaan kritis dan verifikasi klaim anti-halusinasi `S-R01` sebelum mengutip ringkasan paper ilmiah berbantuan AI, berangkat dari **3 Problem** (*Problem yang penting*, *Problem akademik*, *Problem kontribusi*).
+2. **Audience:** Mahasiswa, asisten, dan peneliti pengguna *KIPP Triune Academic Commons* yang membaca literatur ilmiah berbantuan LLM di tengah lonjakan publikasi (jurnal CS naik dari ~20.000 pada 2000 menjadi >120.000 pada 2023; Guo dkk., 2026, Hal. 1).
+3. **Intent:** Mengubah pola baca pasif (*paste-and-trust*) menjadi praktik verifikasi sadar bukti berprinsip bahwa **AI membantu struktur dan kecepatan, sedangkan manusia bertanggung jawab penuh atas kebenaran bukti**.
+4. **Design:** Memperagakan alur 7 langkah `S-R01` (*Three-Pass* & *Five Cs* Keshav 2007 → prompt `P-R01` → **Langkah 5 Verifikasi Klaim** dengan 5 prioritas dan 5 label status eksplisit) bersama 4 temuan kritis nyata hasil audit PDF *Sci-Surf* (`SPECTER` `0,515/0,668` < `BM25` `0,522/0,673` di Tabel 1; durasi Abstract vs. Nov 2025–Mei 2026; `+10,4 poin persentase` `18,9% → 29,3%` vs. ~55% relatif di Tabel 2 tanpa *p-value*/CI; status preprint & $\kappa = 0,45$).
+5. **Action:** Mengajak audiens menerapkan `S-R01` pada satu paper primer mereka sendiri, serta mengajak reviewer lintas tim (`[TODO – Keisha]`, Tim 04) dan pengguna eksternal meninjau serta menguji **PR `#13`** menuju *Quality Gate*.
 
 ## Ringkasan Tiga Lapisan Masalah (*3 Problem*) yang Disajikan
 

@@ -21,12 +21,12 @@ Dokumen berikut merangkum kontribusi tim dan individual pada artefak `02.02.01` 
 3. [Showcase dan Hasil](03-showcase.qmd) — Struktur **Pesan TAIDA**, 3 Problem, peran **II, CI, dan AI**, peragaan hasil verifikasi nyata *Sci-Surf*, serta ruang catatan tanya-jawab showcase.
 4. [Refleksi Individual](04-refleksi-individual.qmd) — Refleksi jujur kontribusi, komunikasi & kolaborasi tim, integritas AI, dan langkah perbaikan terukur.
 
-## Bagian 2 — Penugasan Individu: Pesan TAIDA & 3 Problem
+## Bagian 2 — Penugasan Individu: Pesan TAIDA (*Target, Audience, Intent, Design, Action*) & 3 Problem
 
-Mengangkat tema yang sama dengan kelompok (*AI for Literature Research*, studi kasus verifikasi langsung *Sci-Surf* `arXiv:2608.11973v2`), penugasan individu disusun dalam dua bentuk utama:
+Mengangkat tema yang sama dengan kelompok (*AI for Literature Research*, studi kasus verifikasi langsung *Sci-Surf* `arXiv:2608.11973v2`), penugasan individu mempromosikan artefak `S-R01` (`02.02.01`) dalam dua bentuk utama:
 
-- [Paper Kontribusi Individu (`paper.qmd`)](paper.qmd) — Naskah lengkap berbasis **Pesan TAIDA** dan **3 Problem** (*a. Problem yang penting*, *b. Problem akademik*, *c. Problem kontribusi*).
-- [Slides Presentasi 8 Slide (`slides.qmd`)](slides.qmd) — Dek RevealJS untuk penyajian showcase berbasis **Pesan TAIDA** dan **3 Problem**.
+- [Paper TAIDA — 2 Halaman (`paper.qmd`)](paper.qmd) — Paper akademik ringkas berbasis **TAIDA (*Target, Audience, Intent, Design, Action*)**, **3 Problem** (*a. Problem yang penting*, *b. Problem akademik*, *c. Problem kontribusi*), dan diagram Mermaid alur verifikasi.
+- [Slide 5 Menit — 5 Slide (`slides.qmd`)](slides.qmd) — Dek RevealJS tepat **5 slide untuk 5 menit** berbasis **TAIDA**, mencakup **3 Problem**, dan dilengkapi diagram Mermaid pada setiap slide.
 - [Catatan Bukti (`bukti/README.md`)](bukti/README.md) — Panduan penelusuran bukti kolaboratif dan lampiran individual.
 
 ## Pemeriksaan Submisi
