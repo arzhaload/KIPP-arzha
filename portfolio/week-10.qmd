@@ -24,6 +24,8 @@ Menemukan kesenjangan antara keinginan dan tindakan (*desire–action gap*), mem
 
 ## Konteks performance
 
+**Status bukti:** Skenario simulasi / kasus fiktif lanjutan dari Bab 9 (disusun untuk melatih prinsip *Action*, *Agreement Formula*, dan *Commitment Loop* Bab 10; bukan kontrak atau pelaksanaan lapangan empiris).
+
 **Tanggal dan setting:** Jumat pagi, 7 Agustus 2026, pukul 09.30–11.00 WIB. Diskusi penutupan kesepakatan operasional (*Agreement Meeting*) bertempat di area selasar Kios Soto Kantin GKU Kampus ITB Jatinangor, dilanjutkan dengan sesi formalisasi dokumen komitmen bersama rekan simulasi (Owen sebagai Ibu Titin / operator kios, D sebagai Pak Bambang / perwakilan Sarpras K3L kampus, dan F sebagai perwakilan pembeli mahasiswa).
 
 **Persons dan relationship:**
@@ -191,6 +193,13 @@ Pelacakan komunikasi lingkar tertutup (*closed-loop communication*) untuk memast
 | **Agreement/action** | Penandatanganan nota kesepakatan operasional pilot 10–14 Agustus 2026, serah terima 30 kartu nomor silikon, dan pemasangan stiker alur di etalase kios [Bab 10.9, 10.15]. |
 | **Relationship outcome** | Terbentuknya kolaborasi lintas peran yang harmonis dan solid antara mahasiswa, pelaku usaha mikro kampus, dan birokrasi sarpras. Tingkat saling percaya (*mutual trust*) berada pada titik tertinggi [Bab 10.11, 10.16]. |
 
+### Pendalaman Prinsip, Alternatif Konteks, dan Batas Bukti
+
+- **Ketepatan konsep & batasnya:** *Action* menjembatani *Desire–Action gap* melalui kesepakatan eksplisit (*Who, What, When, Done, Stop Rule, Review*) dan lingkar komitmen tertutup (*Commitment Loop*). Batasnya: presisi klausul tidak boleh berubah menjadi birokrasi kaku atau tekanan legalistik yang menggerus rasa aman mitra.
+- **Kondisi berlaku, pengecualian & konsekuensi:** *Interest-based negotiation* dan *Stop Rule* eksplisit sangat efektif untuk kemitraan sukarela yang memiliki ketimpangan sumber daya (mahasiswa vs. pedagang mikro). Pengecualiannya: pada pengadaan bernilai finansial tinggi atau berisiko hukum besar, kesepakatan lisan/1 halaman saja tidak cukup dan tetap memerlukan kontrak formal legal; sebaliknya, memaksakan kontrak bermeterai di kios kantin berkonsekuensi memicu ketakutan dan pembatalan kerja sama.
+- **Perbandingan alternatif pada konteks berbeda:** Alternatif *commitment loop* berbasis *checkpoint* fisik singkat 5 menit (foto & tanda terima sederhana) lebih cocok untuk konteks UMKM kantin dibanding alternatif pelaporan *dashboard* digital harian yang menambah beban administratif operator. Namun pada tim pengembangan perangkat lunak jarak jauh, alternatif *issue tracker* dan PR berbasis Git jauh lebih efektif untuk menutup lingkar komitmen.
+- **Kekuatan, batas bukti & ketidakpastian:** Skenario simulasi ini membuktikan perancangan klausul bebas ambigu, penolakan denda tidak etis, dan mekanisme *Stop Rule* yang melindungi mitra. Batasnya: kesepakatan dalam skenario fiktif belum menguji disiplin eksekusi aktual selama 5 hari kerja, perubahan jadwal mendadak, atau dinamika emosi saat *Stop Rule* benar-benar harus dipicu.
+
 ---
 
 ## Penggunaan AI (AI Statement) [14.15, E.7]
@@ -200,7 +209,7 @@ AI (Gemini) digunakan secara terarah pada tahap pra-negosiasi untuk menguji keta
 1. **Audit Ketajaman Klausul (*Ambiguity Audit*):** Saya memasukkan draf awal formula kesepakatan ke AI dan meminta AI mengidentifikasi frasa-frasa yang berpotensi menimbulkan salah tafsir (*loophole*). Hasilnya, AI menandai frasa *"seusai jam makan siang"* yang multitafsir, sehingga saya revisi menjadi jam eksak *"pukul 12.50 WIB"*.
 2. **Perancangan Batas Berhenti (*Stop Rule Generator*):** AI membantu menyimulasikan skenario terburuk kegagalan sistem antrean di tempat umum, yang mendasari perumusan klausul penghentian darurat jika kartu hilang > 3 buah dalam 2 hari.
 3. **Output AI yang Ditolak:** AI sempat menyarankan pembuatan dokumen hukum formal bermeterai lengkap dengan ancaman denda perdata wanprestasi. Saya **menolak mentah-mentah rekomendasi ini** karena sangat tidak etis, merusak relasi personal kemitraan dengan pedagang kantin, dan melanggar prinsip kebebasan bernalar yang humanis Bab 10.
-4. **Batas Kepemilikan Manusia:** Penyelarasan batin kepentingan di meja warung, proses pembersihan kaca etalase, dan rasa saling percaya antarpribadi dieksekusi 100% oleh manusia secara autentik di lapangan.
+4. **Batas Kepemilikan Manusia:** Penyelarasan kepentingan di dalam skenario, perancangan detail teknis pemasangan, dan penolakan terhadap saran kontrak denda legalistik sepenuhnya merupakan keputusan etis mahasiswa.
 
 ---
 

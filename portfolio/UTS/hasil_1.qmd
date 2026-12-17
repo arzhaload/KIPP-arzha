@@ -27,30 +27,33 @@ execute:
 
 ## Kasus dan tujuan tindakan
 
-- **Kasus:** Menghadapi hambatan kejenuhan (*information overload*) dan distraksi gawai saat melakukan *self-directed learning* atas materi jurnal/laporan teknis yang rumit.
-- **Tujuan Tindakan:** Mengembangkan kemampuan *Self-Directed Learning* & Sintesis Informasi Cepat.
-- **Indikator Keberhasilan:** Mampu memahami dan menyusun ringkasan tuntas dari 1 jurnal/makalah/laporan teknis rumit dalam waktu < 45 menit, serta menjelaskan ulang poin intinya secara lugas tanpa melihat catatan.
+- **Kasus:** Menghadapi konflik antara dua tuntutan yang saling menarik saat *self-directed learning* atas jurnal/laporan teknis rumit: menjaga ketuntasan pemahaman berstandar tinggi vs. mencegah kejenuhan kognitif (*information overload*) dan impuls distraksi gawai (HP/medsos).
+- **Tujuan Tindakan:** Mengembangkan kemampuan *Self-Directed Learning* & Sintesis Informasi Cepat dengan menyeimbangkan ketelitian pemahaman dan batas stamina kognitif.
+- **Indikator Keberhasilan Operasional (dan Penyesuaiannya):**
+  1. Menyelesaikan sintesis 1 bagian inti jurnal/laporan teknis (target awal: 1 makalah < 45 menit; disesuaikan saat *overload* menjadi minimal 3 poin tertulis per halaman padat agar mutu pemahaman tidak dikorbankan demi kecepatan).
+  2. Menjelaskan ulang 3 poin inti tersebut secara lugas dengan bahasa sendiri tanpa melihat catatan.
+  3. Menahan impuls membuka HP selama blok fokus (25 menit atau blok mikro 10 menit saat macet), dengan batas evaluasi yang dicatat secara jujur.
 
 ## Profil awal komunikator
 
 | Unsur | Laporan/dugaan awal | Bukti | Tingkat kepastian |
 |---|---|---|---|
-| SWOT subjektif | Kekuatan: Rasa ingin tahu tinggi, cepat tangkap pola.<br>Kelemahan: Rentan jenuh, kurang disiplin eksekusi rutin.<br>Peluang: Akses AI/repositori ilmu.<br>Ancaman: Distraksi digital (notifikasi/medsos) & pemahaman dangkal. | U002 | Laporan Diri (Sementara) |
-| Attitude | Antusias terhadap hal baru, namun perlu lebih sabar/konsisten saat bosan. | U002 | Laporan Diri |
-| Knowledge | Punya kerangka analitis dasar, tahu sumber informasi terpercaya. | U002 | Laporan Diri |
-| Skill | Terampil merangkum, namun perlu asah manajemen waktu (Pomodoro). | U002 | Laporan Diri |
-| Preferensi/MBTI | INTJ-T (Laporan diri mahasiswa: analitis, berpikir sistemik, terstruktur, standar tinggi/perfeksionis, rentan self-criticism transaksional saat fokus terdistraksi) | U002 | Laporan Diri |
-| Karakter, peran, kultur/ko-kultur | Mahasiswa yang rentan paparan *dopamine hit* instan akibat medsos. | U003 | Laporan Diri |
+| SWOT subjektif | Kekuatan: Rasa ingin tahu tinggi, cepat menangkap pola.<br>Kelemahan: Rentan jenuh saat teks padat, perfeksionisme memicu *self-criticism* keras.<br>Peluang: Akses literatur digital & metode *micro-stepping*.<br>Ancaman: Distraksi notifikasi HP & pemahaman dangkal akibat terburu-buru. | U002 | Laporan Diri (Sementara) |
+| Attitude | Antusias pada hal baru, namun cenderung keras dan transaksional pada diri sendiri ketika fokus mulai menurun. | U002 | Laporan Diri |
+| Knowledge | Memahami kerangka analitis dasar dan *time-boxing* (Pomodoro), namun belum membedakan lelah kognitif dari "kurang disiplin". | U002 | Laporan Diri |
+| Skill | Terampil merangkum saat kondisi segar, tetapi belum memiliki prosedur pemulihan fokus saat macet di paragraf rumit. | U002 | Laporan Diri |
+| Preferensi/MBTI | INTJ-T (Laporan diri mahasiswa: analitis, berpikir sistemik, terstruktur, standar tinggi, rentan menuntut diri secara kaku saat terdistraksi). | U002 | Laporan Diri |
+| Karakter, peran, kultur/ko-kultur | Mahasiswa yang terbiasa paparan umpan balik cepat dari gawai sehingga sensitif terhadap friksi bacaan panjang. | U003 | Laporan Diri |
 
 ## Dugaan awal profil target dan rencana (Diri Sendiri)
 
 | TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
 |---|---|---|---|---|
-| Target | *Self-Directed Learning* cepat. | K & S: Pemanfaatan waktu terukur. | Teknik memecah bacaan & *time-boxing*. | Ringkasan tuntas < 45 menit. |
-| Thought | Menganggap jenuh sbg wajar, bkn gagal. | A: Validasi perasaan. | Penyadaran internal. | Penurunan kepanikan mental. |
-| Attention | Godaan layar digital tinggi. | S: Menyingkirkan distraksi fisik. | Mode *Do Not Disturb*. | Fokus pada 1 prioritas topik. |
-| Interpretation | Menganggap materi sulit. | K: Memecah kepingan kecil. | Analisis hambatan sbg teka-teki. | Membaca per paragraf/poin. |
-| Decision & Action | Perlu taktik durasi. | S: Eksekusi Pomodoro. | Sesi 25 menit tanpa henti. | Bertahan belajar s/d waktu habis. |
+| Target | *Self-Directed Learning* tuntas tanpa mengorbankan mutu pemahaman. | K & S: Menyeimbangkan kecepatan baca dan kedalaman sintesis. | Pemecahan bacaan (*micro-stepping*) + *time-boxing*. | 3 poin sintesis tertulis per halaman padat & ringkasan < 45 menit. |
+| Attention | Godaan meraih HP tinggi pada menit ke-15. | S: Memutus pemicu fisik sebelum bernegosiasi dengan batin. | Menelungkupkan HP & menjauhkan minimal 2 meter (mode *Do Not Disturb*). | Tangan tetap di meja, tidak membuka layar selama blok fokus. |
+| Interest | Menganggap lelah kognitif sebagai tanda gagal/malas. | A: Validasi beban kognitif tanpa melabeli diri gagal. | Koreksi asumsi internal (*reframing* rasa berat sebagai sinyal kerja otak). | Penurunan resistensi batin untuk tetap di halaman kerja. |
+| Desire | Khawatir memperlambat bacaan akan menurunkan standar mutu. | K: Memahami bahwa pemecahan mikro justru melindungi akurasi pemahaman. | Memecah 1 halaman menjadi 3 poin inti + alternatif baca gambar/simpulan jika macet. | Diri menerima langkah kecil tanpa merasa menurunkan standar. |
+| Action | Perlu protokol konkret saat hambatan baru muncul. | S: Eksekusi blok 10 menit + cek 3 poin tertulis + istirahat 5 menit tanpa layar. | Cek indikator tertulis setelah blok selesai sebelum istirahat. | 3 poin tertulis selesai & dapat dijelaskan ulang tanpa catatan. |
 
 # C) Skrip Percakapan
 
@@ -64,160 +67,192 @@ II2100 Komunikasi Interpersonal dan Publik K-01
 teks
 
 **AI001 (Simulator):**
-Data identitas terkonfirmasi. --- Tahap B: Kasus dan Tujuan ---
-Brief Kasus 1: Pilih satu kemampuan yang ingin Anda kembangkan agar lebih berguna dalam kuliah, kerja atau kehidupan...
-1. Tujuan: Apa satu kemampuan spesifik yang ingin Anda kembangkan...
-2. Dugaan Profil Diri (Status Awal): Bagaimana penilaian Anda terhadap diri sendiri...
-3. Rencana Awal (TAIDA): Bagaimana rencana Anda untuk memotivasi atau mengarahkan diri...
+Data identitas terkonfirmasi.
+--- Tahap B: Kasus dan Tujuan ---
+Brief Kasus 1: Pilih satu kemampuan yang ingin Anda kembangkan agar lebih berguna dalam kuliah, kerja atau kehidupan.
+1. Tujuan: Apa satu kemampuan spesifik yang ingin Anda kembangkan beserta indikator keberhasilan yang realistis?
+2. Dugaan Profil Diri (Status Awal): Bagaimana penilaian Anda terhadap diri sendiri (SWOT subjektif, preferensi/MBTI sebagai laporan diri, serta Attitude, Knowledge, Skill)?
+3. Rencana Awal (TAIDA): Bagaimana rencana Anda untuk memotivasi atau mengarahkan diri menghadapi hambatan belajar?
 
 **[Tahap B: Rencana dan Diagnosis]**
 
 **U002 (Mahasiswa):**
-1. Tujuan
-- Kemampuan Spesifik: Self-Directed Learning & Sintesis Informasi Cepat...
-- Indikator Keberhasilan Realistis: Mampu memahami dan menyusun ringkasan tuntas dari 1 jurnal/makalah/laporan teknis yang rumit dalam waktu kurang dari 45 menit...
+1. Tujuan dan Pengelolaan Konflik Tujuan
+- Kemampuan Spesifik: *Self-Directed Learning* & Sintesis Informasi Cepat untuk membaca jurnal atau laporan teknis yang rumit.
+- Konflik Tujuan yang Dikelola: Di satu sisi saya menuntut pemahaman teknis yang menyeluruh dan akurat; di sisi lain saya mengejar kecepatan (< 45 menit) dan rentan lelah kognitif. Jika saya memaksa kecepatan penuh tanpa jeda, pemahaman menjadi dangkal; jika saya terlalu perfeksionis di satu paragraf, saya jenuh dan kabur ke HP.
+- Indikator Keberhasilan Realistis (dengan Penyesuaian): (a) Menyusun ringkasan tuntas dari 1 makalah/bagian inti dalam < 45 menit; (b) Bila menghadapi bagian sangat padat, indikator disesuaikan menjadi 3 poin inti tertulis per halaman padat agar mutu tetap terjaga; (c) Mampu menjelaskan ulang poin inti secara lugas tanpa melihat catatan dan tanpa membuka HP selama blok fokus.
+
 2. Dugaan Profil Diri (Status Awal)
-- SWOT Subjektif: Kekuatan... Kelemahan... Peluang... Ancaman...
-- Preferensi/MBTI (Laporan Diri): INTJ-T (analitis, berpikir sistemik, terstruktur, standar tinggi/perfeksionis pada performa diri).
-- Elemen ASK (Attitude, Knowledge, Skill): Attitude... Knowledge... Skill...
+- SWOT Subjektif:
+  - Kekuatan: Rasa ingin tahu tinggi dan cepat menangkap pola konsep.
+  - Kelemahan: Rentan jenuh pada teks padat dan cenderung menghakimi diri secara keras ketika fokus turun.
+  - Peluang: Ketersediaan teknik *time-boxing* dan pemecahan tugas mikro (*micro-stepping*).
+  - Ancaman: Distraksi notifikasi HP dan dorongan mencari hiburan instan (*dopamine hit*).
+- Preferensi/MBTI (Laporan Diri): INTJ-T (analitis, berpikir sistemik, terstruktur, berstandar tinggi/perfeksionis terhadap performa diri).
+- Elemen ASK (Attitude, Knowledge, Skill):
+  - Attitude: Antusias di awal, namun tidak sabar dan cenderung menyalahkan diri sendiri saat mulai bosan.
+  - Knowledge: Mengetahui Pomodoro, namun masih berasumsi bahwa rasa jenuh berarti kurang disiplin/kurang niat.
+  - Skill: Terampil merangkum dalam kondisi segar, tetapi belum terlatih memulihkan fokus saat menghadapi kebuntuan teks teknis.
+
 3. Rencana Awal (TAIDA)
-- Thought (Pemikiran): Menyadari bahwa ketertinggalan pemahaman atau kejenuhan belajar adalah hal wajar...
-- Attention... Interpretation... Decision... Action...
+- Target: Menuntaskan sintesis bacaan teknis dengan keseimbangan mutu pemahaman dan stamina fokus.
+- Attention: Mengurangi pemicu distraksi dengan mengaktifkan mode *Do Not Disturb* dan menjauhkan HP dari jangkauan tangan.
+- Interest: Mengubah cara pandang atas rasa berat di kepala agar tidak ditafsirkan sebagai kegagalan diri.
+- Desire: Memecah target besar menjadi potongan kecil yang terasa mungkin diselesaikan tanpa menurunkan standar mutu.
+- Action: Menjalankan blok fokus terukur (25 menit, atau blok mikro 10 menit saat macet) lalu mengecek keluaran tertulis sebelum istirahat 5 menit tanpa layar.
 
 **[Tahap C: Simulasi Awal (Dialog Diri)]**
 
 **AI002 (Simulator):**
-Rencana awal beserta dugaan profil diri (SWOT dan ASK) Anda telah tercatat dengan baik...
+Rencana awal beserta dugaan profil diri (SWOT dan ASK) Anda telah tercatat dengan baik.
 --- Tahap C: Simulasi Awal (Dialog Diri) ---
-Mari kita mulai simulasi untuk memimpin diri sendiri. Bayangkan Anda sedang membaca sebuah jurnal atau laporan teknis yang cukup rumit. Baru 15 menit berjalan, Anda mulai merasakan information overload...
-1. Tuliskan pesan (self-talk) spesifik yang Anda ucapkan kepada diri Anda sendiri...
-2. Setelah menyampaikan pesan tersebut, jelaskan bagaimana respons jujur dari batin/diri Anda...
+Mari kita mulai simulasi untuk memimpin diri sendiri. Bayangkan Anda sedang membaca sebuah jurnal atau laporan teknis yang cukup rumit. Baru 15 menit berjalan, Anda mulai merasakan *information overload*, kepala terasa berat, dan tangan Anda secara refleks ingin meraih HP untuk membuka media sosial.
+1. Tuliskan pesan (*self-talk*) spesifik yang Anda ucapkan kepada diri Anda sendiri pada detik tersebut.
+2. Setelah menyampaikan pesan tersebut, jelaskan bagaimana respons jujur dari batin/diri Anda.
 
 **U003 (Mahasiswa):**
-Simulasi Dialog Diri
-1. Pesan (Self-Talk) Spesifik pada Detik Distraksi Datang
-"Stop dulu. Wajar kalau kepala rasanya berat dan mau jenuh, ini tanda otak lagi kerja keras memproses materi rumit. Tapi raih HP sekarang cuma pelarian sesaat yang bikin fokus pecah total dan makin males lanjutin. Kasih waktu 10 menit lagi buat bertahan di paragraf ini. Pecah materinya jadi poin paling kecil. Kalau 10 menit ini beres, baru boleh istirahat sejenak."
-2. Respons Jujur dari Batin / Diri Sendiri
-Di detik-detik awal, pasti muncul penolakan dan tawar-menawar dari batin...
-Namun, karena self-talk di atas memberi batasan yang konkrit... otak mau menerima kompromi kecil itu karena menganggap target 10 menit masih realistis dan ada bayangan "hadiah" istirahat setelahnya.
+Simulasi Dialog Diri — Putaran Awal
+1. Pesan (*Self-Talk*) Spesifik pada Detik Distraksi Datang:
+"Stop dulu. Wajar kalau kepala rasanya berat dan mulai jenuh, ini tanda otak lagi kerja keras memproses materi rumit, bukan tanda aku gagal. Tapi meraih HP sekarang cuma pelarian sesaat yang bikin fokus pecah total dan makin malas lanjut. Kasih waktu 10 menit lagi buat bertahan di paragraf ini. Pecah materinya jadi poin paling kecil. Kalau 10 menit ini beres, baru boleh istirahat sejenak."
 
-**[Tahap C: Simulasi Pembanding - Budi]**
+2. Respons Jujur dari Batin / Diri Sendiri (Hasil Observasi Internal):
+Di detik-detik awal, muncul penolakan dan tawar-menawar dari batin: *"Cuma cek notif 1 menit doang kok, lagian paragraf ini ruwet banget dan nanti juga gak paham."* Saya menyadari bahwa nada *"kalau 10 menit beres baru boleh istirahat"* masih terasa transaksional dan agak menekan, seolah saya sedang menghukum diri sendiri. Meski begitu, karena batas 10 menit terasa masih terjangkau, resistensi mulai turun sebagian—namun batin masih ragu apakah memecah materi menjadi poin kecil tidak akan membuat pemahaman saya jadi dangkal.
+
+**[Tahap C: Simulasi Pembanding — Budi]**
 
 **AI003 (Simulator):**
-Langkah diagnosis dan eksekusi pesan pada diri sendiri yang sangat baik...
+Langkah diagnosis dan eksekusi pesan pada diri sendiri sudah memperlihatkan ketegangan batin yang jujur.
 --- Segmen Tokoh Pembanding ---
-Sekarang, kita akan menggunakan tokoh pembanding fiktif... Budi adalah tipe orang yang sangat menghargai prosedur dan keteraturan.
+Sekarang, kita akan menggunakan tokoh pembanding fiktif, Budi (K1-02). Budi adalah tipe orang yang sangat menghargai prosedur, konsistensi, dan keteraturan.
 Budi berkata kepada Anda: "Cara sekarang sudah jelas. Mengapa harus berubah?"
-Silakan tuliskan balasan Anda...
+Silakan tuliskan balasan Anda kepada Budi.
 
 **U004 (Mahasiswa):**
 "Gua ngerti banget alasan lu, Bud. Kalau cara yang sekarang udah terbukti aman, teratur, dan hasil yang lu dapat selalu konsisten sesuai standar lu, wajar banget kalau lu merasa gak ada urgensi buat ubah apa-apa.
-Gua sama sekali gak minta lu buang atau ganti cara belajar lu yang udah rapi itu. Cara baru ini sifatnya bukan buat menggantikan, tapi cuma sebagai alat tambahan yang bisa lu pakai saat kondisi kepepet...
-Biar lu gak merasa berisiko atau merusak standar lu, gimana kalau lu tes dulu cara ini di satu materi kecil yang skalanya ringan?..."
+
+Gua sama sekali gak minta lu buang atau ganti cara belajar lu yang udah rapi itu. Cara baru ini sifatnya bukan buat menggantikan prosedur utama lu, tapi cuma sebagai alat tambahan saat kondisi kepepet—misalnya ketika materinya jauh lebih padat dari biasanya dan waktunya mepet, supaya lu tetap bisa menjaga standar ketelitian tanpa kelelahan di tengah jalan.
+
+Biar lu gak merasa berisiko atau merusak sistem yang udah jalan, gimana kalau lu tes dulu cara ini di satu bagian kecil yang skalanya ringan—cukup 1 halaman saja selama 10 menit—dan lu bebas balik penuh ke cara awal kapan pun kalau memang gak cocok? Menurut lu, bagian mana dari prosedur lu yang paling penting buat tetap dijaga kalau mau coba tes kecil itu?"
 
 **[Tahap D & E: Evaluasi Sementara dan Uji Ulang]**
 
 **AI004 (Simulator):**
-[Budi merespons]: "Kalau fungsinya hanya sebagai alat tambahan saat terdesak dan saya bebas kembali ke prosedur awal kapan saja, itu masuk akal..."
+[Budi merespons]: "Kalau fungsinya hanya sebagai alat tambahan saat terdesak, tidak mengganti prosedur utama saya, dan saya bebas kembali ke prosedur awal kapan saja, itu masuk akal. Yang paling penting bagi saya adalah jangan sampai ada definisi atau syarat penting yang terlewat hanya karena ingin cepat."
 --- Tahap D & E: Evaluasi Sementara & Uji Ulang Diri ---
-Budi merespons dengan keterbukaan... Namun, ia masih menunjukkan kebutuhan akan kejelasan prosedur (Knowledge/Skill).
+Budi merespons dengan keterbukaan karena standarnya dihormati, sembari menegaskan kekhawatiran agar detail penting tidak terlewat.
 Sekarang, mari kita kembali fokus pada target utama asesmen ini: Diri Anda sendiri.
-1. Refleksi Gaya Komunikasi: Apa perbedaan utama antara cara Anda memberikan instruksi pada diri sendiri dengan cara Anda meyakinkan Budi?
-2. Uji Ulang Diri: Bayangkan pada kesempatan belajar berikutnya... hambatan serupa berupa information overload... muncul lagi. Tuliskan pesan self-talk atau respons konkret yang akan Anda jalankan sekarang...
+1. Refleksi Gaya Komunikasi & Koreksi Dugaan: Apa perbedaan utama antara cara Anda meyakinkan Budi dan cara Anda berbicara pada diri sendiri di U003? Dugaan awal apa tentang diri Anda yang ternyata keliru?
+2. Uji Ulang Diri pada Hambatan Baru: Bayangkan pada sesi belajar berikutnya, Anda sudah menyingkirkan HP dan mencoba memecah 1 halaman menjadi 3 poin. Namun di paragraf kedua, Anda kembali mentok pada notasi/istilah teknis yang padat dan dorongan menyerah muncul lagi. Peragakan pesan *self-talk* revisi Anda, jelaskan respons jujur batin Anda setelahnya, dan periksa apakah indikator keberhasilan tercapai.
 
 **U005 (Mahasiswa):**
-Tahap D & E: Evaluasi Sementara & Uji Ulang Diri
-1. Refleksi Gaya Komunikasi
-- Perbedaan Utama: Saat bicara pada Budi, gaya komunikasiku sangat empatis, diplomatis, dan meminimalkan risiko... Namun saat bicara pada diri sendiri, komunikasiku cenderung transaksional dan berbasis negosiasi ketat...
-- Hal yang Perlu Disesuaikan pada Diri Sendiri: Aku perlu membawa sedikit gaya komunikasi "empati Budi" ke dalam self-talk... menegaskan bahwa pemahaman bertahap (potongan kecil) tidak akan menurunkan kualitas/standar belajar...
-2. Uji Ulang Diri (Respon Konkret Sesi Berikutnya)
-Tepat saat rasa jenuh dan godaan meraih ponsel itu muncul kembali minggu depan, aku akan langsung menjalankan 2 langkah konkret berikut:
-- Tindakan Fisik Instan: Layar HP diposisikan telungkup (face down) dan dijauhkan minimal 2 meter...
-- Pesan Self-Talk Spesifik: "Stop. Tangan balik ke meja. Gue sadar otak mulai jenuh karena materi ini berat, tapi buka HP bukan solusinya... Sekarang, breakdown 1 halaman ini jadi 3 poin utama aja. Tulis poin itu di kertas. Setelah 3 poin itu kelar, tutup bukunya, berdiri dari kursi, dan boleh jalan/ambil minum selama 5 menit tanpa pegang HP..."
+Tahap D & E: Evaluasi Sementara, Koreksi Dugaan, dan Uji Ulang Diri
+
+1. Refleksi Gaya Komunikasi & Koreksi Dugaan Keliru:
+- Perbedaan Utama: Saat bicara dengan Budi (U004), saya empatis, menghormati otonomi, dan melindungi standar mutunya agar tidak merasa terancam. Sebaliknya, pada diri sendiri (U003), saya masih bersikap transaksional (*barter 10 menit vs. izin istirahat*) dan tidak menjawab rasa takut batin soal penurunan mutu.
+- Koreksi Dugaan Awal (mempertimbangkan ketidakpastian): Di U002 saya sempat menduga hambatan utama saya adalah "kurang disiplin/kurang niat", sehingga obatnya adalah memaksa diri lebih keras. Respons batin di U003 dan cermin dari Budi di U004 membuktikan dugaan itu keliru: pemicu utamanya justru **kecemasan perfeksionis atas standar mutu** saat menghadapi beban kognitif tinggi. Saya juga sadar masih ada ketidakpastian—taktik 10 menit bisa tetap gagal bila kondisi fisik sudah terlalu lelah atau istilah prasyaratnya memang belum saya kuasai, sehingga saya perlu alternatif repertoar selain sekadar "bertahan di paragraf yang sama".
+
+2. Uji Ulang Diri pada Hambatan Baru (Simulasi Eksekusi, Respons, dan Cek Indikator):
+- **Tindakan Fisik & Urutan Repertoar (Saat Mentok di Paragraf Kedua):**
+  1. Pastikan HP tetap telungkup minimal 2 meter di luar jangkauan tangan (*physical barrier*).
+  2. Alih-alih memaksa menamatkan paragraf padat secara linear, aktifkan repertoar alternatif: baca judul subbab dan contoh/gambar terlebih dahulu, lalu catat maksimal 2 istilah asing yang mengganjal di pinggir kertas.
+- **Pesan *Self-Talk* Revisi (Jelas, Peduli, dan Tetap Tegas pada Mutu):**
+  "Stop sebentar, tarik napas, tangan tetap di meja. Wajar kalau paragraf kedua ini bikin buntu—ini bukan tanda aku malas atau tidak mampu, memang ada dua istilah prasyarat yang belum jelas. Sama seperti aku tidak memaksa Budi membuang standarnya, memecah halaman ini jadi langkah kecil bukan berarti aku menurunkan mutu. Fokus sekarang bukan paham 100% dalam sekali baca: cukup tulis 2 istilah yang belum kupahami di margin, baca contoh/kesimpulan subbab ini selama 8 menit, lalu rangkum 3 poin inti halaman ini dengan bahasaku sendiri. Kalau 3 poin tertulis itu selesai dan bisa kujelaskan ulang tanpa melihat teks, aku berhenti 5 menit, berdiri ambil minum tanpa memegang HP. Kalau setelah 8 menit masih buntu total karena kurang prasyarat, aku tandai sebagai pertanyaan untuk dicek di referensi dasar—bukan kabur ke media sosial."
+- **Respons Jujur Batin Setelah Pesan Revisi (dalam Simulasi):**
+  Dorongan meraih HP mereda lebih cepat dibanding U003 karena beban "harus langsung paham sempurna satu paragraf" dicabut dan diganti jalur keluar yang jelas (tulis 2 istilah + baca contoh/kesimpulan). Batin tidak lagi merasa dihukum, justru merasa standarnya tetap aman karena istilah yang belum dipahami dicatat eksplisit, bukan dilewati sembarangan.
+- **Pemeriksaan Indikator Uji Ulang (dalam Simulasi):**
+  - Indikator 1 (3 poin inti tertulis dari 1 halaman padat): Terpenuhi dalam skenario uji ulang; 2 istilah asing dicatat terpisah agar tidak memalsukan pemahaman.
+  - Indikator 2 (menjelaskan ulang tanpa catatan): Diuji secara mandiri di akhir blok 8–10 menit sebelum berdiri istirahat.
+  - Catatan batas: Pemeriksaan ini adalah respons dan cek indikator di dalam simulasi teks; ketahanan konsistensinya pada beban kuliah nyata tetap perlu diuji pada sesi belajar sungguhan.
 
 **[Tahap F & G: Evaluasi Akhir dan Konfirmasi]**
 
 **AI005 (Simulator):**
-Refleksi yang sangat tajam dan mendalam!...
+Koreksi dugaan dan uji ulang pada hambatan baru sudah memperlihatkan adaptasi repertoar dan pemeriksaan indikator yang jelas.
 --- Tahap F & G: Hasil/Refleksi dan Konfirmasi ---
 Pertanyaan Refleksi Akhir:
-1. Perubahan SWOT & ASK...
-2. Pencapaian & Tindak Lanjut...
-Konfirmasi Data Laporan:
-Nama: Ammar Zharif Fakhrudin...
+1. Perubahan SWOT & ASK apa yang teramati dalam simulasi ini, dan mana yang masih berupa rencana/hipotesis?
+2. Apa *lesson learned* utama Anda, bagaimana transfernya pada orang atau situasi berbeda, dan apa batas penerapannya?
+3. Konfirmasi data laporan Anda.
 
 **U006 (Mahasiswa):**
 Tahap F & G: Hasil/Refleksi dan Konfirmasi
-1. Perubahan Status SWOT & ASK
-- SWOT (Pembaruan):
-  - Threat (Ancaman): Berubah dari ancaman pasif menjadi variabel yang dapat dikontrol secara terukur melalui manajemen lingkungan fisik...
-  - Weakness (Kelemahan): Berkurang karena fokus ditransformasi dari menyelesaikan seluruh durasi/materi menjadi pemecahan target mikroskopis...
-- ASK (Attitude, Knowledge, Skill):
-  - Attitude: Lebih berempati pada kondisi mental diri sendiri; memvalidasi rasa jenuh sebagai proses wajar...
-  - Knowledge: Memahami pentingnya memadukan kompromi durasi dengan perlindungan standar kualitas.
-  - Skill: Bertambahnya taktik konkret gabungan antara physical barrier dan cognitive breaking.
-2. Pencapaian & Tindak Lanjut
-- Lesson Learned Utama: Cara kita berbicara kepada orang lain (Budi) yang penuh empati... sering kali jauh lebih bijak daripada cara kita menuntut diri sendiri secara transaksional...
-- Tindak Lanjut Konkret: Menerapkan metode ini pada 3 sesi belajar mandiri berikutnya selama 1 minggu ke depan. Evaluasi dilakukan dengan mencatat berapa kali impulse meraih HP muncul...
-Konfirmasi Data Laporan
-Data sudah benar... Silakan generate kode lengkap untuk file hasil_1_18225007.qmd.
+
+1. Perubahan Status SWOT & ASK (Membedakan Bukti Simulasi vs. Rencana Nyata):
+- **SWOT:** Ancaman distraksi HP yang semula pasif kini memiliki protokol mitigasi lingkungan (*physical barrier* 2 meter); kelemahan perfeksionisme kaku kini dikenali pemicunya dan dipasangkan dengan *micro-stepping* serta alternatif baca contoh/catat istilah. *(Batas: perubahan ini baru terbukti sebagai kesadaran dan desain protokol dalam simulasi, belum terbukti sebagai kebiasaan permanen di luar sesi).*
+- **ASK:**
+  - *Attitude:* Bergeser dari *self-talk* transaksional/menghakimi (U003) menjadi validasi empatis yang tetap menjaga ketegasan standar (U005).
+  - *Knowledge:* Mengoreksi asumsi awal bahwa rasa jenuh = kurang disiplin; memahami bahwa ketegangan antara kecepatan dan mutu perlu dikelola lewat pemisahan "poin inti" vs. "istilah prasyarat yang perlu ditunda".
+  - *Skill:* Memperagakan urutan repertoar hibrida (*physical barrier* → validasi empati → *cognitive breaking* 3 poin → alternatif saat buntu → cek indikator sebelum istirahat) pada U005.
+
+2. *Lesson Learned*, Transfer Lintas Orang/Situasi, dan Batas Penerapan:
+- **Episode & Pelajaran Utama:** Dari perbandingan U003 (keras pada diri sendiri), U004 (empatis dan protektif terhadap standar Budi), dan U005 (uji ulang saat mentok paragraf kedua), saya belajar bahwa cara kita berkomunikasi dengan rekan yang kritis seperti Budi—menghargai otonomi, melindungi standar mutu, dan menawarkan eksperimen berisiko rendah—jauh lebih efektif diterapkan pada dialog diri dibanding ancaman disiplin yang kaku.
+- **Transfer ke Orang & Situasi Berbeda:**
+  - *Konteks berbeda (diri sendiri saat mendekati tenggat ujian/proyek):* Prinsip *micro-stepping* dan mencatat istilah/hambatan di margin dapat dipakai saat debugging kode atau membaca spesifikasi proyek; bedanya, pada situasi tenggat ketat, durasi blok perlu dipadatkan dan bantuan eksternal (bertanya ke teman/asisten) harus dimasukkan lebih awal agar tidak terjebak terlalu lama.
+  - *Orang berbeda (misalnya rekan tim yang mudah cemas/defensif vs. rekan prosedural seperti Budi):* Pada rekan prosedural (seperti Budi), pintu masuk utamanya adalah jaminan tidak merusak standar dan kejelasan urutan tes; sedangkan pada rekan yang sedang kewalahan emosional, validasi beban kerja harus didahulukan sebelum menawarkan kerangka teknis apa pun.
+- **Batas Penerapan & Batas Bukti:**
+  - Pendekatan *self-talk* dan *micro-stepping* ini tidak cukup bila sumber kebuntuan adalah kelelahan fisik berat (kurang tidur) atau kekurangan materi prasyarat yang mendasar—dalam kondisi itu, memaksa blok baca baru justru kontraproduktif dan keputusan terbaik adalah istirahat penuh atau mencari sumber dasar terlebih dahulu.
+  - Bukti pada sesi ini hanya mencakup demonstrasi dialog diri berbasis teks (sub-CPMK 2.1); sesi ini tidak membuktikan performa lisan/nonverbal, perubahan kebiasaan jangka panjang di dunia nyata, maupun konteks keluarga/sahabat.
+
+3. Tindak Lanjut Konkret:
+- Menguji protokol hibrida ini pada 3 sesi belajar mandiri selama 7 hari ke depan, mencatat jumlah impuls membuka HP, jumlah halaman yang berhasil diringkas menjadi 3 poin, serta momen ketika alternatif "catat istilah & pindah ke contoh" perlu dipakai.
+
+Konfirmasi Data Laporan:
+Data identitas dan transkrip Sesi 1 sudah benar dan lengkap.
 
 # D) Hasil, Evaluasi, dan Refleksi
 
 ## Hasil tujuan dan perubahan SWOT/ASK
 
-*Tujuan asesmen tercapai dengan kuat. Mahasiswa berhasil memperbaiki taktik kepemimpinan dirinya melalui perbandingan dengan tokoh Budi.*
+*Tujuan asesmen tercapai dalam konteks simulasi dialog diri. Mahasiswa berhasil mengelola konflik tujuan (mutu vs. kecepatan), mengoreksi dugaan awal yang keliru tentang penyebab distraksi, dan memperagakan adaptasi repertoar pada hambatan baru di uji ulang.*
 
-| Unsur | Awal | Akhir | Bukti giliran | Jenis bukti dan batas |
+| Unsur | Awal | Akhir (dalam Simulasi) | Bukti giliran | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Kesimpulan SWOT | Ancaman distraksi tinggi, kelemahan pada eksekusi konsisten panjang. | Ancaman menjadi variabel terukur & terkontrol; kelemahan diatasi dgn *micro-stepping*. | U006 | Laporan/Refleksi diri mahasiswa. |
-| Attitude | Menuntut disiplin secara transaksional (barter waktu vs istirahat). | Lebih berempati pada mental sendiri, memvalidasi jenuh sebagai hal wajar bkn gagal. | U006 | Laporan/Refleksi diri mahasiswa. |
-| Knowledge | Mengetahui konsep *time-boxing* (Pomodoro) dasar. | Pemahaman baru mengkombinasikan kompromi durasi dengan pelestarian mutu/standar. | U006 | Laporan/Refleksi diri mahasiswa. |
-| Skill | Hanya fokus pada negosiasi batas waktu. | Taktik hybrid: *physical barrier* (menjauhkan HP 2m) + *cognitive breaking* (3 poin/hal). | U005 | Demonstrasi ucapan pd uji ulang (Klaim niat untuk dunia nyata). |
+| Kesimpulan SWOT | Distraksi HP bersifat pasif; perfeksionisme memicu *self-criticism* keras. | Distraksi dipasangkan *physical barrier*; perfeksionisme dikelola lewat *micro-stepping* & catat istilah. | U002 → U005, U006 | Demonstrasi simulasi & refleksi; belum bukti kebiasaan jangka panjang. |
+| Attitude | Transaksional dan cenderung menghakimi diri saat jenuh (U003). | Validasi empatis terhadap beban kognitif sambil tetap tegas pada standar mutu. | U003 → U005 | Perubahan ujaran *self-talk* aktual dalam simulasi. |
+| Knowledge | Mengira rasa jenuh semata-mata kurang disiplin/niat. | Mengoreksi dugaan: mengenali kecemasan mutu & perlunya memisahkan prasyarat dari poin inti. | U002 → U005, U006 | Koreksi eksplisit berbasis respons U003 & U004. |
+| Skill | Hanya mengandalkan negosiasi durasi 10 menit di paragraf yang sama. | Menerapkan urutan *physical barrier* + *cognitive breaking* 3 poin + alternatif saat buntu + cek indikator. | U005 | Demonstrasi uji ulang simulasi; implementasi nyata masih rencana tindak lanjut. |
 
 ## Evaluasi stimulus–respons dan diagnosis profil
 
 | Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons | Perubahan ASK/SWOT | Adaptasi |
 |---|---|---|---|---|---|
-| Dialog Diri 1 (U003) | Jenuh materi, godaan HP sangat tinggi (A rendah, ancaman distraksi). | "Stop dulu. Wajar kepala rasanya berat... Kasih waktu 10 menit lagi..." | Batin menolak sesaat, lalu menerima krn kompromi 10 mnt msk akal. | A mulai stabil akibat *time-limit* pendek. | Perlu evaluasi krn terlalu transaksional (disadari setelah dialog Budi). |
-| Dialog Budi (U004) | Budi defensif menolak cara baru krn standar sudah mapan (A rendah, S butuh prosedur). | "Gua ngerti bgt... gak minta buang cara lu... tes di materi kecil..." | Defensivitas Budi turun, minta kejelasan prosedur (S/K). | Attitude Budi lbh terbuka/aman melihat peluang eksperimen. | Mahasiswa belajar validasi empati standar. |
+| Dialog Diri 1 (U003) | Jenuh materi menit ke-15, godaan HP tinggi, batin menawar *"cek notif 1 menit"* & ragu mutu turun. | Validasi singkat + kompromi durasi 10 menit agar bertahan di paragraf yang sama. | Batin menolak sesaat lalu menerima sebagian, tetapi nada masih terasa transaksional & kekhawatiran mutu belum terjawab. | A mulai stabil sementara, namun akar perfeksionisme belum tersentuh. | Disadari melalui cermin dialog Budi (U004) bahwa perlindungan standar mutu wajib dimasukkan. |
+| Dialog Budi (U004) | Budi defensif: *"Cara sekarang sudah jelas. Mengapa harus berubah?"* | Validasi keberhasilan prosedur Budi, posisikan cara baru sebagai alat tambahan berisiko rendah (tes 1 halaman 10 menit), tanyakan standar yang ingin ia jaga. | Budi terbuka mencoba dan menyatakan syarat utamanya: jangan sampai definisi/syarat penting terlewat. | Attitude Budi bergeser dari defensif ke kooperatif bersyarat. | Mahasiswa mentransfer pola "empati + lindungi standar" ke dialog diri (U005). |
+| Uji Ulang Diri (U005) | Hambatan baru: mentok istilah teknis di paragraf kedua setelah HP disingkirkan. | Urutan *physical barrier* → validasi tanpa label gagal → alternatif catat 2 istilah di margin + baca contoh/simpulan 8 menit → 3 poin tertulis + cek tanpa catatan. | Dorongan meraih HP mereda lebih cepat; standar mutu terasa tetap aman karena istilah asing dicatat eksplisit, bukan dilewati. | K & S meningkat dalam simulasi: ada jalur cadangan saat buntu & pemeriksaan indikator. | Menetapkan batas kapan berhenti (istirahat/rujuk referensi dasar) jika tetap buntu. |
 
 ## Pengaruh pesan personal dan kualitas relasi
 
 | Episode/ID | Pesan personal/kepedulian | Respons yang teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
 |---|---|---|---|---|
-| K1 (Budi) | "Gua ngerti banget alasan lu, Bud. Kalau cara yang sekarang udah terbukti aman... wajar banget..." (U004) | Budi merespons positif: "Kalau fungsinya hanya sebagai alat tambahan... itu masuk akal." | Sedang → Tinggi (Budi merasa standarnya tdk dirusak/diancam). | Mendorong *Action* percobaan uji materi, meski butuh panduan prosedural. |
-| Diri Sendiri | Validasi empati internal: "Wajar kalau kepala rasanya berat..." & "Gue sadar otak mulai jenuh..." (U005) | Perlawanan kognitif mereda tanpa menurunkan tuntutan mutu. | Sedang → Tinggi (Diri mhs lbh mau kompromi/koperasi). | Memunculkan kesadaran utk memadukan bahasa empati di dlm *self-talk*. |
+| K1 — Budi (U004) | *"Gua sama sekali gak minta lu buang atau ganti cara belajar lu... bagian mana dari prosedur lu yang paling penting buat tetap dijaga?"* | Budi: *"Kalau fungsinya hanya sebagai alat tambahan... itu masuk akal."* | Sedang → Tinggi (otonomi dan standar Budi dihormati). | Membuka kesiapan uji coba skala kecil dalam simulasi. |
+| Diri Sendiri (U005) | *"Wajar kalau paragraf kedua ini bikin buntu—ini bukan tanda aku malas... memecah halaman ini jadi langkah kecil bukan berarti aku menurunkan mutu."* | Resistensi kognitif dan tawar-menawar membuka HP mereda lebih cepat dibanding U003. | Sedang → Tinggi (ketegasan tetap terjaga tanpa menghakimi diri). | Mengganti pola transaksional menjadi kooperasi internal; ketahanan nyata baru diuji pascasimulasi. |
 
 ## Uji ulang dan pembelajaran
 
-Uji ulang direspons dengan penguatan eksekusi yang nyata (U005): Tidak sekadar negosiasi batin lagi, melainkan mahasiswa menciptakan prosedur konkret ganda. Pertama, adaptasi *Skill* melalui *physical barrier* (menelungkupkan HP 2 meter dari jarak pandang). Kedua, *cognitive breaking* dengan limitasi ringkasan spesifik ("3 poin per halaman") yang memodifikasi *knowledge* tentang standar pencapaian belajar tanpa menurunkan mutunya, persis seperti penawaran kepada Budi.
+Pada uji ulang (U005), mahasiswa menghadapi hambatan baru berupa kebuntuan istilah teknis di paragraf kedua meskipun HP sudah disingkirkan. Alih-alih mengulang instruksi lama ("bertahan saja 10 menit di paragraf yang sama"), mahasiswa mengoreksi dugaan awal (mengakui pemicu perfeksionisme dan kemungkinan kurang prasyarat), lalu memperagakan urutan repertoar yang luwes: mempertahankan *physical barrier* 2 meter, memberi validasi empatis yang tetap tegas pada standar mutu, mengaktifkan alternatif (catat 2 istilah asing di margin + baca contoh/kesimpulan subbab selama 8 menit), dan memeriksa ketercapaian indikator (3 poin inti tertulis yang diuji tanpa melihat catatan sebelum istirahat 5 menit tanpa layar).
 
 ## Penilaian enam dimensi
 
 | Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan |
 |---|---|---|---|
-| Tujuan dan konteks | 4 | U002: "Mampu memahami... < 45 menit, serta mampu menjelaskan ulang... lugas tanpa melihat catatan." | Indikator ditetapkan sangat spesifik, terukur, dan batas waktu konkrit (SMART). |
-| Persepsi dan validasi profil/status | 4 | U005: "Aku perlu membawa sedikit gaya komunikasi 'empati Budi' ke dalam self-talk." | Mampu membaca bahwa batinnya sama seperti karakter profil Budi: perlu keamanan atas standar. |
-| Pemilihan dan urutan repertoar | 4 | U005: "Layar HP diposisikan telungkup... Stop. Tangan balik ke meja... breakdown 1 halaman ini jadi 3 poin..." | Mengurutkan pemutusan stimulus instan (HP jauh) kmd intervensi pemikiran (poin), urutan tepat. |
-| Eksekusi jelas, peduli dan konsisten | 4 | U004: "Gua sama sekali gak minta lu buang atau ganti cara belajar lu... sifatnya bukan buat menggantikan..." | Pesan asertif namun dipenuhi penghormatan atas pilihan & preferensi target (baik diri maupun Budi). |
-| Evaluasi dan adaptasi | 4 | U005: "Daripada hanya memaksakan durasi bertahan, aku perlu menegaskan bahwa pemahaman bertahap (potongan kecil) tidak akan menurunkan kualitas..." | Mampu menyeberangkan pelajaran *handling* karakter lain (Budi) ke taktik manajemen dirinya sendiri secara sadar. |
-| Refleksi dan lesson learned | 4 | U006: "Cara kita berbicara kepada orang lain... sering kali jauh lebih bijak daripada cara kita menuntut diri sendiri secara transaksional." | *Lesson learned* sangat mendalam, memutarbalikkan asumsi bahwa disiplin diri hrs kejam. |
+| Tujuan dan konteks | 4 | U002: *"Di satu sisi saya menuntut pemahaman teknis yang menyeluruh... di sisi lain saya mengejar kecepatan (< 45 menit)... indikator disesuaikan menjadi 3 poin inti tertulis per halaman padat."* | Mengelola konflik tujuan (mutu vs. kecepatan/stamina) dan menyesuaikan indikator operasional dengan alasan jelas. |
+| Persepsi dan validasi profil/status | 4 | U005: *"Di U002 saya sempat menduga hambatan utama saya adalah kurang disiplin... Respons batin di U003 dan cermin dari Budi di U004 membuktikan dugaan itu keliru... masih ada ketidakpastian bila kondisi fisik sudah terlalu lelah."* | Menemukan dan mengoreksi dugaan keliru berbasis respons aktual sekaligus mempertimbangkan ketidakpastian. |
+| Pemilihan dan urutan repertoar | 4 | U005: *physical barrier* 2m → validasi tanpa label gagal → alternatif catat 2 istilah & baca contoh/simpulan 8 menit → 3 poin tertulis → istirahat 5 menit tanpa HP. | Urutan tepat dan luwes memilih alternatif repertoar ketika kondisi berubah (mentok istilah di paragraf kedua). |
+| Eksekusi jelas, peduli dan konsisten | 4 | U004 & U005: menghormati otonomi Budi (*"bebas balik penuh ke cara awal"*) dan menjaga ketegasan yang peduli pada diri sendiri saat buntu (*"bukan tanda aku malas... fokus cukup tulis 2 istilah"*). | Konsisten jelas, peduli, tidak menghakimi, namun tetap tegas menjaga mutu di bawah tekanan kebuntuan. |
+| Evaluasi dan adaptasi | 4 | U005: mengubah pendekatan dari barter durasi (U003) ke alternatif pemecahan istilah + cek indikator 3 poin tertulis tanpa catatan serta jalur keluar bila tetap buntu. | Menguji ulang dan memperbaiki pendekatan pada hambatan baru lengkap dengan respons batin dan pemeriksaan indikator. |
+| Refleksi dan lesson learned | 4 | U006: menghubungkan episode U003–U005, membandingkan transfer ke konteks tenggat/debugging serta tipe orang berbeda (prosedural vs. kewalahan emosional), dan menyatakan batas penerapan (kelelahan fisik/kurang prasyarat) serta batas bukti simulasi. | Transfer lintas konteks/orang dan batas penerapan ditunjukkan secara spesifik dan proporsional. |
 
-*(Catatan: Penilaian di atas adalah usulan sistem (AI) berdasarkan observasi dialog (skor 24/24). Nilai usulan: 100. Nilai akhir tetap mengacu pada moderasi dan kalibrasi Dosen Pengampu).*
+*(Catatan: Penilaian di atas adalah usulan sistem berdasarkan observasi simulasi. Nilai resmi tetap mengacu pada moderasi dan kalibrasi Dosen Pengampu).*
 
 ## Refleksi dan lesson learned mahasiswa
 
-Sebagai mahasiswa dengan profil INTJ-T, kecenderungan alami saya adalah menuntut performa sistemik yang tinggi pada diri sendiri, sehingga ketika terjadi kegagalan fokus (information overload), respons batin refleks saya cenderung menghakimi secara keras dan transaksional. Dialog dengan tokoh pembanding Budi (ISTJ) menyadarkan saya bahwa kedisiplinan yang berkelanjutan justru membutuhkan validasi empati dan pelestarian standar lewat langkah-langkah mikro yang terstruktur.
-
-
-Pelajaran utama mahasiswa (U006) adalah bahwa *"Cara kita berbicara kepada orang lain yang penuh empati, validasi, dan penawaran risiko rendah sering kali jauh lebih bijak daripada cara kita menuntut diri sendiri secara transaksional."* Mahasiswa menyadari bahwa mengintegrasikan bahasa empati ke dalam *self-talk* justru membuat diri sendiri jauh lebih mau diajak berkooperasi (kompromi belajar) tanpa harus merendahkan atau mengorbankan standar mutu dari materi yang dikerjakan.
+Sebagai mahasiswa dengan laporan diri profil INTJ-T, kecenderungan awal saya saat fokus menurun adalah menekan diri secara keras dan transaksional karena mengira rasa jenuh berarti kurang disiplin. Membandingkan respons batin di U003 dengan dialog empatis bersama Budi di U004 mengoreksi asumsi tersebut: akar hambatannya adalah kecemasan perfeksionis atas standar mutu saat beban kognitif memuncak. Pelajaran utamanya adalah menggabungkan validasi empatis, perlindungan standar, *physical barrier*, dan alternatif pemecahan masalah saat buntu. Saya menyadari prinsip ini perlu disesuaikan untuk konteks berbeda (misalnya tenggat ketat memerlukan eskalasi bertanya lebih awal) dan orang berbeda (rekan prosedural butuh jaminan standar, sedangkan rekan yang kelelahan emosional butuh validasi beban terlebih dahulu), serta memiliki batas jelas jika hambatan bersumber dari kelelahan fisik berat atau ketiadaan materi prasyarat.
 
 ## Tindak lanjut dan batas bukti
 
-- **Langkah & Waktu:** Menerapkan metode hibrida (menjauhkan HP 2 meter & teknik 3 poin ringkasan) pada 3 sesi belajar mandiri berikutnya selama 1 minggu ke depan (U006).
-- **Indikator & Evaluasi:** Mencatat jumlah godaan/impuls untuk kembali meraih HP serta mengecek apakah target ringkasan 3 poin per halaman tereksekusi utuh dengan standar baik (U006).
-- **Batas Bukti:** Asesmen teks di lingkungan simulasi ini mendemonstrasikan perubahan pola pikir kognitif (*Knowledge/Attitude*) dan penyusunan skenario *Skill*, namun ketahanan implementasinya yang sejati baru dapat dibuktikan dalam kehidupan nyata satu minggu ke depan.
+- **Langkah & Waktu:** Menguji protokol hibrida ini pada 3 sesi belajar mandiri selama 7 hari ke depan (U006).
+- **Indikator & Evaluasi:** Mencatat jumlah impuls membuka HP, jumlah halaman padat yang berhasil diringkas menjadi 3 poin tertulis dan dijelaskan ulang tanpa catatan, serta frekuensi penggunaan jalur alternatif catat istilah.
+- **Batas Bukti:** Sesi ini merupakan simulasi dialog diri berbasis teks (sub-CPMK 2.1). Hasil ini membuktikan perancangan protokol, koreksi dugaan, dan adaptasi ujaran di dalam simulasi, bukan bukti perubahan kebiasaan jangka panjang di dunia nyata, performa lisan/nonverbal, maupun komunikasi dalam konteks keluarga/sahabat.
 
 ## Bobot dan nilai akhir UTS
 

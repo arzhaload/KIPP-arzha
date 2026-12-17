@@ -379,20 +379,20 @@ window.Quarto = {
 </section>
 <section id="struktur-pesan-taida-dalam-penyajian-showcase" class="level2">
 <h2 class="anchored" data-anchor-id="struktur-pesan-taida-dalam-penyajian-showcase">Struktur Pesan TAIDA dalam Penyajian Showcase</h2>
-<p>Penyajian showcase dirancang mengikuti kerangka resmi <strong>TAIDA (<em>Target, Audience, Intent, Design, Action</em>)</strong> untuk mempromosikan artefak <code>S-R01</code> (<code>02.02.01</code>):</p>
+<p>Penyajian showcase dirancang mengikuti kerangka resmi <strong>TAIDA (<em>Target, Attention, Interest, Desire, Action</em>)</strong> untuk mempromosikan artefak <code>S-R01</code> (<code>02.02.01</code>):</p>
 <ol type="1">
-<li><strong>Target:</strong> Mendorong adopsi protokol pembacaan kritis dan verifikasi klaim anti-halusinasi <code>S-R01</code> sebelum mengutip ringkasan paper ilmiah berbantuan AI, berangkat dari <strong>3 Problem</strong> (<em>Problem yang penting</em>, <em>Problem akademik</em>, <em>Problem kontribusi</em>).</li>
-<li><strong>Audience:</strong> Mahasiswa, asisten, dan peneliti pengguna <em>KIPP Triune Academic Commons</em> yang membaca literatur ilmiah berbantuan LLM di tengah lonjakan publikasi (jurnal CS naik dari ~20.000 pada 2000 menjadi &gt;120.000 pada 2023; Guo dkk., 2026, Hal. 1).</li>
-<li><strong>Intent:</strong> Mengubah pola baca pasif (<em>paste-and-trust</em>) menjadi praktik verifikasi sadar bukti berprinsip bahwa <strong>AI membantu struktur dan kecepatan, sedangkan manusia bertanggung jawab penuh atas kebenaran bukti</strong>.</li>
-<li><strong>Design:</strong> Memperagakan alur 7 langkah <code>S-R01</code> (<em>Three-Pass</em> &amp; <em>Five Cs</em> Keshav 2007 → prompt <code>P-R01</code> → <strong>Langkah 5 Verifikasi Klaim</strong> dengan 5 prioritas dan 5 label status eksplisit) bersama 4 temuan kritis nyata hasil audit PDF <em>Sci-Surf</em> (<code>SPECTER</code> <code>0,515/0,668</code> &lt; <code>BM25</code> <code>0,522/0,673</code> di Tabel 1; durasi Abstract vs.&nbsp;Nov 2025–Mei 2026; <code>+10,4 poin persentase</code> <code>18,9% → 29,3%</code> vs.&nbsp;~55% relatif di Tabel 2 tanpa <em>p-value</em>/CI; status preprint &amp; <span class="math inline">\(\kappa = 0,45\)</span>).</li>
-<li><strong>Action:</strong> Mengajak audiens menerapkan <code>S-R01</code> pada satu paper primer mereka sendiri, serta mengajak reviewer lintas tim (<code>[TODO – Keisha]</code>, Tim 04) dan pengguna eksternal meninjau serta menguji <strong>PR <code>#13</code></strong> menuju <em>Quality Gate</em>.</li>
+<li><strong>Target:</strong> Audiens pengguna <em>Academic Commons</em> yang memegang PDF primer dan memakai LLM untuk meringkas paper, dengan keluaran operasional berupa tabel audit ≥ 5 klaim berlabel status, ringkasan 5–7 kalimat berbahasa sendiri, dan indikator 0 kutipan angka tanpa cek halaman/tabel PDF.</li>
+<li><strong>Attention:</strong> Dibuka dengan kontras bukti nyata yang langsung dapat diperiksa pada halaman 4 PDF <em>Sci-Surf</em>: narasi Bagian 3.1.1 mengklaim <em>“Embedding-based retrieval consistently outperforms BM25”</em>, padahal di Tabel 1 <code>SPECTER</code> (<code>0,515 / 0,668</code>) lebih rendah daripada <code>BM25</code> (<code>0,522 / 0,673</code>), di tengah lonjakan paper CS (~20.000 pada 2000 → &gt;120.000 pada 2023).</li>
+<li><strong>Interest:</strong> Membandingkan tiga alternatif (<em>paste-and-trust</em> ~2 menit yang rawan salah, baca manual penuh 60–90 menit yang lambat, vs.&nbsp;alur 7 langkah <code>S-R01</code> dengan tambahan 10–15 menit audit) beserta mekanisme Langkah 5 (verifikasi 5 prioritas + 5 label status).</li>
+<li><strong>Desire:</strong> Memperjelas nilai manfaat lewat 4 temuan kritis nyata pada 1 paper 5 halaman (<code>SPECTER &lt; BM25</code>, durasi <em>month-long</em> vs.&nbsp;Nov 2025–Mei 2026, <code>+10,4 poin persentase</code> vs.&nbsp;~55% relatif tanpa <em>p-value</em>/CI, status preprint &amp; <span class="math inline">\(\kappa = 0,45\)</span>), disertai <em>trade-off</em> jujur (+10–15 menit, wajib PDF asli) dan batas bukti (<code>U01–U03</code> masih skenario, status tetap <code>Draft</code>).</li>
+<li><strong>Action:</strong> Langkah spesifik dengan pemicu waktu (<em>“pada paper berikutnya minggu ini sebelum menyitasi, luangkan 15 menit”</em>), keluaran terukur, pemeriksaan (<code>check_artifacts.py</code>), dan jalur respons pada komentar <strong>PR <code>#13</code></strong> (review lintas tim Keisha — Tim 04 &amp; uji lapangan ≥ 2 mahasiswa luar Tim 03).</li>
 </ol>
 </section>
 <section id="ringkasan-tiga-lapisan-masalah-3-problem-yang-disajikan" class="level2">
 <h2 class="anchored" data-anchor-id="ringkasan-tiga-lapisan-masalah-3-problem-yang-disajikan">Ringkasan Tiga Lapisan Masalah (<em>3 Problem</em>) yang Disajikan</h2>
 <ul>
 <li><strong>a. Problem yang penting:</strong> Ledakan literatur ilmiah mendorong pemakaian LLM untuk meringkas paper, tetapi pemakaian tanpa disiplin verifikasi menghasilkan kesalahan fakta dan kutipan.</li>
-<li><strong>b. Problem akademik:</strong> Kesalahan tidak hanya bersumber dari halusinasi LLM, melainkan juga dari narasi penulis yang tidak konsisten dengan tabel data (SPECTER vs.&nbsp;BM25), perbedaan keterangan durasi evaluasi, pencampuran poin persentase dengan perubahan relatif, ketiadaan <em>p-value</em>/CI, dan status preprint yang belum <em>peer-reviewed</em>.</li>
+<li><strong>b. Problem akademik:</strong> Kesalahan tidak hanya bersumber dari halusinasi LLM, melainkan juga dari narasi penulis yang tidak konsisten dengan tabel data (<code>SPECTER</code> vs.&nbsp;<code>BM25</code>), perbedaan keterangan durasi evaluasi, pencampuran poin persentase dengan perubahan relatif, ketiadaan <em>p-value</em>/CI, dan status preprint yang belum <em>peer-reviewed</em>.</li>
 <li><strong>c.&nbsp;Problem kontribusi:</strong> Artefak <code>02.02.01</code> (<code>S-R01</code>) mengisi celah panduan literatur berbantuan AI dengan contoh audit primer nyata pada <em>Sci-Surf</em>, tabel verifikasi berstatus eksplisit, ringkasan 6 kalimat terverifikasi, dan validasi struktural (<code>PASS: 42 artifacts, 6 learning paths</code>).</li>
 </ul>
 </section>
@@ -416,7 +416,7 @@ window.Quarto = {
 </tr>
 <tr class="even">
 <td><strong>Collective Intelligence (CI)</strong></td>
-<td>Membangun di atas fondasi kerangka awal 7 langkah yang dirintis Kezia Josephine Manik (Tim 03, 5–6 Des 2026), menyelaraskan struktur artefak dengan standar <em>Triune Academic Commons</em> (<code>check_artifacts.py</code>), dan membuka PR <code>#13</code> untuk ditinjau lintas tim oleh Keisha (Tim 04) serta diuji oleh mahasiswa di luar Tim 03.</td>
+<td>Membangun di atas fondasi kerangka awal 7 langkah yang dirintis Kezia Josephine Manik (Tim 03, 5–6 Des 2026), menyelaraskan status lintas artefak (<code>LP02</code> &amp; <code>PR #70</code>) dengan standar <em>Triune Academic Commons</em> (<code>check_artifacts.py</code>), serta membuka jalur review terstruktur pada PR <code>#13</code> untuk Tim 04 dan uji pengguna eksternal.</td>
 </tr>
 <tr class="odd">
 <td><strong>Artificial Intelligence (AI)</strong></td>
@@ -432,7 +432,7 @@ window.Quarto = {
 <li><strong>Keterbatasan yang diakui secara terbuka:</strong> Peer review lintas tim (<code>[TODO – Keisha]</code>, Tim 04) dan uji pengguna lapangan nyata di luar Tim 03 belum selesai; data <code>U01–U03</code> masih berupa skenario; Gambar 1 dan tautan GitHub eksternal <em>Sci-Surf</em> tidak diaudit secara grafis/daring.</li>
 <li><strong>Catatan pertanyaan, saran tim lain, jawaban, dan tindak lanjut showcase:</strong>
 <ul>
-<li><em>Belum terisi — akan dicatat secara jujur setelah sesi showcase kelas dan review lintas tim bersama Tim 04 dilaksanakan.</em></li>
+<li><em>Belum terisi — akan dicatat secara jujur setelah sesi showcase kelas dan review lintas tim bersama Tim 04 dilaksanakan pada PR <code>#13</code>.</em></li>
 </ul></li>
 </ul>
 

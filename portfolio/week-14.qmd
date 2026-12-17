@@ -24,6 +24,8 @@ Memilih dan membatasi peran AI secara etis sambil menjaga kompetensi manusia (*h
 
 ## Konteks performance
 
+**Status bukti:** Skenario simulasi / kasus fiktif (disusun untuk melatih prinsip peran kopilot AI, matriks lampu lalu lintas risiko, dan *bounded prompting* Bab 14; bukan audit operasional lapangan empiris).
+
 **Tanggal dan setting:** Rabu, 26 Agustus 2026, pukul 13.00–15.30 WIB. Perancangan dan audit sistem komunikasi termediasi AI bertempat di Laboratorium Rekayasa Perangkat Lunak STI ITB dan selasar Kantin GKU Jatinangor. Fokus kegiatan adalah menyusun *Panduan Komunikasi Operasional & Penanganan Keluhan Publik* (FAQ publik, panduan respon keluhan kasir, dan protokol eskalasi insiden) pasca-evaluasi uji coba sistem antrean.
 
 **Persons, Characters, Objective, dan State:**
@@ -168,6 +170,13 @@ Sebagai komunikator profesional, saya secara sadar **menolak memperluas pengguna
 | **Response & adaptation** | Mengidentifikasi 3 halusinasi kritis keluaran AI (jam buka salah, pencatutan rektorat, denda uang); langsung mengadaptasi naskah melalui revisi manusia total tanpa kompromi [Bab 14.9, 14.12]. |
 | **Agreement/action** | Pengesahan dokumen FAQ operasional oleh Ibu Titin dan Pak Bambang pasca-koreksi manusia, penempelan materi informasi bersih di mading selasar, serta penegakan protokol sanitasi kartu [Bab 14.10, 14.14]. |
 | **Relationship outcome** | Hubungan kemitraan dengan pedagang dan sarpras semakin kokoh karena terbukti terlindungi dari potensi masalah hukum dan sosial yang sempat dipicu oleh teks mentah AI. Kredibilitas tim terjaga utuh [Bab 14.11, 14.16]. |
+
+### Pendalaman Prinsip, Alternatif Konteks, dan Batas Bukti
+
+- **Ketepatan konsep & batasnya:** Model *AI sebagai Kopilot* menempatkan AI pada fungsi bantu (ekstraksi pola, draf struktur, perapian ejaan — zona hijau/kuning), sementara verifikasi fakta, empati relasional, dan keputusan etis/hukum (zona merah) tetap 100% tanggung jawab manusia. Batasnya: *bounded prompt* mengurangi risiko halusinasi, tetapi **tidak pernah** menghilangkan kewajiban verifikasi manusia baris-per-baris.
+- **Kondisi berlaku, pengecualian & konsekuensi:** Matriks lampu lalu lintas risiko dan audit revisi manusia sangat krusial saat materi menyangkut aturan publik, biaya, atau pihak rentan (seperti pedagang kantin). Pengecualiannya: untuk draf internal berisiko sangat rendah (misalnya *brainstorming* pribadi yang tidak dipublikasikan), prosedur *Final Gate* formal bisa disederhanakan; sebaliknya, meloloskan keluaran AI mentah ke ruang publik berkonsekuensi menimbulkan disinformasi, konflik sosial, atau pelanggaran etika.
+- **Perbandingan alternatif pada konteks berbeda:** Dibandingkan dengan alternatif otomatisasi penuh (*chatbot* keluhan otomatis 24 jam) yang memutus sentuhan manusia, pendekatan kopilot berpagar (AI menyusun draf FAQ tertulis yang diaudit manusia, sementara keluhan tetap ditangani manusia) jauh lebih aman bagi relasi pedagang–mahasiswa. Namun pada layanan informasi statis berskala ribuan kueri berulang per jam (misalnya cek jadwal kereta/status tiket baku), alternatif sistem otomatis berbasis basis data terverifikasi (bukan generatif bebas) lebih sesuai selama tetap memiliki jalur eskalasi ke manusia.
+- **Kekuatan, batas bukti & ketidakpastian:** Skenario simulasi ini mendemonstrasikan identifikasi 3 jenis halusinasi kritis (jam buka, pencatutan rektorat, denda sepihak) dan penegakan *Final Gate*. Batasnya: hasil ini berasal dari skenario simulasi terkendali; dalam penggunaan nyata, variasi *prompt* dan pembaruan model AI tetap membawa ketidakpastian perilaku sehingga audit manusia harus dilakukan berulang di setiap keluaran baru.
 
 ---
 

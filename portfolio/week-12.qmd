@@ -24,6 +24,8 @@ Memfasilitasi komunikasi komunitas (*community deliberation*) melintasi perbedaa
 
 ## Konteks performance
 
+**Status bukti:** Skenario simulasi / kasus fiktif (disusun untuk melatih prinsip deliberasi komunitas, *reframing*, dan *sufficient agreement* Bab 12; bukan berita acara musyawarah RW empiris).
+
 **Tanggal dan setting:** Sabtu malam, 15 Agustus 2026, pukul 19.30–21.30 WIB. Musyawarah warga dan mahasiswa (*Community Town Hall Meeting*) bertempat di Gazebo Taman Bersama RW 03 Desa Cikeruh/Sayang, kawasan pemukiman padat kos mahasiswa sekitar Kampus ITB Jatinangor.
 
 **Identitas Simulasi & Peran yang Terlibat:**
@@ -160,6 +162,13 @@ AI (Gemini) dimanfaatkan oleh fasilitator dalam fase persiapan pra-deliberasi de
 | **Response & adaptation** | Mengadaptasi jalannya musyawarah ketika Mang Asep menceritakan nafkah obat keluarganya: menghentikan wacana gembok gerbang dan mengalihkan fokus ke zonasi desibel suara dan posisi gerobak [Bab 12.11]. |
 | **Agreement/action** | Perumusan nota kesepakatan pilot 14 hari (17–30 Agustus 2026), pembagian peran presisi, dan penetapan 5 butir aturan pengaman (*safeguards*) [Bab 12.12, 12.14]. |
 | **Relationship outcome** | Modal sosial komunitas meningkat signifikan. Terbentuk kohesi sosial baru antara mahasiswa pendatang dan warga asli pemukiman sekitar kampus ITB Jatinangor [Bab 12.13, 12.16]. |
+
+### Pendalaman Prinsip, Alternatif Konteks, dan Batas Bukti
+
+- **Ketepatan konsep & batasnya:** Deliberasi komunitas memisahkan secara tegas **fakta**, **interpretasi**, dan **nilai**, lalu menggeser polarisasi melalui *Shared Care Frame* menuju *sufficient agreement* (kesepakatan cukup dengan 5 *safeguards* dan pencatatan *dissent*). Batasnya: *sufficient agreement* bukan berarti seluruh konflik nilai lenyap, melainkan cukup aman untuk diuji dalam pilot berbatas waktu.
+- **Kondisi berlaku, pengecualian & konsekuensi:** Prinsip *power equalizer* (mengangkat suara rentan seperti pedagang kaki lima di hadapan tokoh formal) sangat efektif ketika konflik bersumber dari kesalahpahaman ruang bersama. Pengecualiannya: jika terdapat ancaman kekerasan fisik atau intimidasi aktif di forum, fasilitator tidak boleh memaksakan debat terbuka dan harus menghentikan forum atau melibatkan mediasi pihak berwenang; membiarkan suara dominan memonopoli forum berkonsekuensi melahirkan aturan yang menindas kelompok rentan.
+- **Perbandingan alternatif pada konteks berbeda:** Dibandingkan dengan alternatif pemungutan suara mayoritas (*voting* sederhana), deliberasi komunitas dipilih agar kelompok minoritas (pedagang kecil & anak kos) tidak otomatis kalah suara tanpa perlindungan nafkah. Namun pada keputusan administratif rutin tanpa konflik nilai (misalnya memilih tanggal kerja bakti), alternatif *voting* cepat jauh lebih efisien.
+- **Kekuatan, batas bukti & ketidakpastian:** Skenario simulasi ini mendemonstrasikan pemisahan fakta–interpretasi–nilai, uji tiga bingkai, dan perancangan *safeguards* yang manusiawi. Batasnya: karena ini skenario fiktif, kepatuhan aktual warga dan mahasiswa pada pilot 14 hari serta potensi gesekan baru di luar forum tetap menjadi ketidakpastian yang hanya dapat diverifikasi di komunitas nyata.
 
 ---
 

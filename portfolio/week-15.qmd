@@ -29,6 +29,8 @@ Mengintegrasikan seluruh spektrum komunikasi berpusat pada manusia (*person-cent
 
 ## Konteks performance
 
+**Status bukti:** Skenario simulasi / kasus fiktif integratif penutup perkuliahan (disusun untuk menyintesis seluruh kompetensi Bab 1–14 pada *Capstone* Bab 15; data pilot 14 hari dan notulensi rapat merupakan pemodelan skenario simulasi, bukan pelaksanaan lapangan empiris).
+
 **Tanggal dan setting:** Senin, 31 Agustus 2026, pukul 14.00–15.30 WIB. Bertempat di Ruang Rapat Fasilitas dan Sarana Prasarana (Sarpras) Gedung Kuliah Umum (GKU) Lantai 1, ITB Kampus Jatinangor. Pertemuan ini merupakan *Pleno Evaluasi Akhir dan Serah Terima Operasional Sistem Antrean Kantin GKU* setelah masa uji coba rintisan (*pilot project*) berlangsung selama 14 hari kerja.
 
 **Persons dan Relationship:**
@@ -260,6 +262,13 @@ Sebagai pertanggungjawaban final, berikut adalah status verifikasi Daftar Periks
 | **Response & adaptation** | Melakukan *decisive adaptation* krusial: mencabut seketika proposal ekspansi ke 8 stan kios saat mendengar keberatan Pak Joko dan Ibu Titin; mengalihkan fokus ke stabilisasi Kios Soto [Bab 15.6]. |
 | **Agreement/action** | Perjanjian serah terima 40 kartu fisik, penempatan rak piring mandiri Sarpras per 3 September 2026, dan batas akhir peran pendamping mahasiswa per 4 September 2026 [Bab 15.7]. |
 | **Relationship outcome** | Terciptanya modal sosial (*social capital*) yang kokoh: pedagang merasa dihargai kedaulatannya, mahasiswa dipandang sebagai mitra solutif yang bertanggung jawab hingga tuntas, dan Sarpras memperoleh keteraturan koridor tanpa konflik sosial [Bab 15.7]. |
+
+### Pendalaman Prinsip, Alternatif Konteks, dan Batas Bukti
+
+- **Ketepatan konsep & batasnya:** *Capstone* integratif menghubungkan seluruh siklus komunikasi interpersonal–publik (karakter, *discovery*, TAIDA, kesepakatan presisi, negosiasi banyak pihak, tata kelola AI, dan *decisive adaptation*). Batasnya: adaptasi tegas (*decisive adaptation*) berarti berani memangkas ambisi solusi sendiri demi menjaga keberlanjutan relasi dan kelayakan operasional, bukan menyerah tanpa kriteria evaluasi.
+- **Kondisi berlaku, pengecualian & konsekuensi:** Menunda ekspansi dan mencatat *preserved specific disagreement* secara jujur efektif ketika data pilot menunjukkan kesiapan operasional belum merata di seluruh pemangku kepentingan. Pengecualiannya: jika penundaan justru membiarkan bahaya keselamatan atau kerugian mendesak berlanjut, tindakan korektif segera tetap wajib diambil; sebaliknya, memaksakan perluasan skala tanpa kesiapan operator berkonsekuensi meruntuhkan kepercayaan lintas pihak.
+- **Perbandingan alternatif pada konteks berbeda:** Dibandingkan dengan alternatif *big-bang rollout* (langsung menerapkan sistem ke seluruh kantin berdasarkan satu keputusan pimpinan), pendekatan bertahap dengan evaluasi 14 hari dan penundaan ekspansi selektif jauh lebih menjaga kohesi sosial di kampus. Sebaliknya, pada kebijakan standar keamanan TI atau kepatuhan regulasi yang seragam, alternatif penerapan serentak dengan pendampingan terpusat lebih relevan.
+- **Kekuatan, batas bukti & ketidakpastian:** Skenario simulasi *capstone* ini menunjukkan koherensi antar-bab, kemampuan mengelola *dissent*, dan kedewasaan memilih adaptasi tegas. Batasnya: karena data pilot 14 hari dan dinamika rapat merupakan simulasi fiktif, keberhasilan nyata di lapangan tetap bergantung pada konsistensi perilaku seluruh pemangku kepentingan, perubahan manajemen, dan kondisi operasional yang tidak terprediksi.
 
 ---
 

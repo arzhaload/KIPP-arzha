@@ -24,6 +24,8 @@ Memfasilitasi deliberasi banyak pihak (*multi-person negotiation*) dengan *objec
 
 ## Konteks performance
 
+**Status bukti:** Skenario simulasi / kasus fiktif (disusun untuk melatih prinsip negosiasi dan deliberasi banyak pihak Bab 11; bukan notulensi rapat lapangan empiris).
+
 **Tanggal dan setting:** Jumat siang, 14 Agustus 2026, pukul 13.30–15.15 WIB. Pertemuan meja bundar deliberasi pemangku kepentingan (*Multi-Stakeholder Round-Table*) bertempat di Ruang Diskusi Terbuka Lantai 1 Gedung Kuliah Umum (GKU) ITB Jatinangor pasca-selesainya uji coba rintisan 5 hari di Kios Soto. Sesi dihadiri oleh 5 perwakilan pihak terkait yang disimulasikan secara tatap muka oleh rekan kelompok.
 
 **Identitas Simulasi & Peran yang Terlibat:**
@@ -169,6 +171,13 @@ Terakhir, keberanian untuk mempertahankan catatan keberatan spesifik (*specific 
 | **Response & adaptation** | Merespons kemarahan Pak Joko bukan dengan pembelaan data, melainkan dengan membelokkan arah antrean ke dinding kiri; merespons keberatan piring Mbak Rini dengan pengadaan rak piring inventaris bekas [Bab 11.10, 11.11]. |
 | **Agreement/action** | Penandatanganan matriks komitmen 5 pihak, penataan fisik stiker lantai dua warna, instalasi rak piring mandiri, dan jadwal evaluasi resmi 1 bulan [Bab 11.12, 11.15]. |
 | **Relationship outcome** | Lingkungan sosial kantin menjadi harmonis dan saling mendukung. Tidak ada residu permusuhan antar-pedagang, hierarki sosial mencair, dan terbentuk budaya saling peduli antarwarga kampus [Bab 11.13, 11.16]. |
+
+### Pendalaman Prinsip, Alternatif Konteks, dan Batas Bukti
+
+- **Ketepatan konsep & batasnya:** Negosiasi banyak pihak (*multi-stakeholder negotiation*) membedakan **posisi** (tuntutan permukaan) dari **kepentingan tersembunyi** (*hidden interests*) serta mencatat keberatan yang dipertahankan (*preserved dissent*). Batasnya: konsensus bulat 100% jarang tercapai dalam forum banyak pihak, sehingga memaksakan keseragaman justru membungkam pihak minoritas.
+- **Kondisi berlaku, pengecualian & konsekuensi:** Fasilitasi meja bundar dan *brainstorming sandbox* efektif ketika seluruh pihak memiliki ketergantungan timbal balik pada ruang bersama (kantin kampus). Pengecualiannya: jika terdapat konflik kepentingan berat atau pelanggaran keselamatan/etika mendasar, kompromi di meja runding tidak berlaku dan keputusan otoritas/regulasi harus ditegakkan; mengabaikan *preserved dissent* berkonsekuensi memicu sabotase pasif pascarapat.
+- **Perbandingan alternatif pada konteks berbeda:** Dibandingkan dengan alternatif *shuttle diplomacy* (melobi tiap pihak secara terpisah satu per satu), forum meja bundar dipilih agar transparansi antar-pihak terbangun dan rumor berkurang. Namun pada situasi polarisasi emosional ekstrem di mana pihak yang berkonflik menolak duduk satu ruangan, alternatif *shuttle diplomacy* terlebih dahulu justru lebih aman sebelum pertemuan gabungan.
+- **Kekuatan, batas bukti & ketidakpastian:** Skenario simulasi ini memperlihatkan pemetaan pemangku kepentingan, penggalian kepentingan tersembunyi, dan pencatatan *dissent* secara adil. Batasnya: dalam simulasi fiktif, emosi, tekanan kuasa riil, dan potensi perubahan sikap pemangku kepentingan setelah meninggalkan ruang rapat tetap merupakan ketidakpastian yang hanya bisa diuji pada forum nyata.
 
 ---
 

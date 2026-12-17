@@ -337,7 +337,7 @@ window.Quarto = {
     <h2 id="toc-title">Di halaman ini</h2>
    
   <ul>
-  <li><a href="#pemisahan-tegas-bukti-nyata-vs.-skenario-status-menunggu" id="toc-pemisahan-tegas-bukti-nyata-vs.-skenario-status-menunggu" class="nav-link active" data-scroll-target="#pemisahan-tegas-bukti-nyata-vs.-skenario-status-menunggu">Pemisahan Tegas: Bukti Nyata vs.&nbsp;Skenario &amp; Status Menunggu</a></li>
+  <li><a href="#pemisahan-tegas-bukti-nyata-vs.-skenario-koordinasi-revisi" id="toc-pemisahan-tegas-bukti-nyata-vs.-skenario-koordinasi-revisi" class="nav-link active" data-scroll-target="#pemisahan-tegas-bukti-nyata-vs.-skenario-koordinasi-revisi">Pemisahan Tegas: Bukti Nyata vs.&nbsp;Skenario &amp; Koordinasi Revisi</a></li>
   <li><a href="#sumber-primer-acuan-yang-diperiksa" id="toc-sumber-primer-acuan-yang-diperiksa" class="nav-link" data-scroll-target="#sumber-primer-acuan-yang-diperiksa">Sumber Primer &amp; Acuan yang Diperiksa</a></li>
   <li><a href="#deklarasi-penggunaan-ai-transparan" id="toc-deklarasi-penggunaan-ai-transparan" class="nav-link" data-scroll-target="#deklarasi-penggunaan-ai-transparan">Deklarasi Penggunaan AI (Transparan)</a></li>
   </ul>
@@ -367,12 +367,12 @@ window.Quarto = {
 
 <p><a href="../../portfolio/UAS/index.html">Indeks UAS</a> · <a href="../../portfolio/UAS/paper.html">Paper Individu</a> · <a href="../../portfolio/UAS/slides.html">Slides Individu</a> · <a href="https://azral1962.github.io/kipp-students/examples/UAS/02-review-dan-uji.html" target="_blank">Contoh</a></p>
 <ul>
-<li><strong>ID artefak &amp; PR:</strong> <code>02.02.01</code> / <code>S-R01</code> (<code>02-02-01-s-r01.qmd</code>) · PR <code>#13</code></li>
+<li><strong>ID artefak &amp; PR:</strong> <code>02.02.01</code> / <code>S-R01</code> (<code>02-02-01-s-r01.qmd</code>) · PR <code>#13</code> · Penyelarasan <em>learning path</em> <code>LP02</code> (PR <code>#70</code>)</li>
 <li><strong>Hasil validasi struktural:</strong> <code>python3 scripts/check_artifacts.py</code> → <strong><code>PASS: 42 artifacts, 6 learning paths</code></strong></li>
-<li><strong>Status Quality Gate:</strong> <strong><code>Draft</code></strong> <em>(belum final karena peer review lintas tim dan uji pengguna lapangan nyata masih menunggu pelaksanaan)</em></li>
+<li><strong>Status Quality Gate:</strong> <strong><code>Draft</code></strong> <em>(belum dinaikkan ke <code>Siap dinilai</code> karena peer review lintas tim dan uji pengguna lapangan nyata masih menunggu pelaksanaan)</em></li>
 </ul>
-<section id="pemisahan-tegas-bukti-nyata-vs.-skenario-status-menunggu" class="level2">
-<h2 class="anchored" data-anchor-id="pemisahan-tegas-bukti-nyata-vs.-skenario-status-menunggu">Pemisahan Tegas: Bukti Nyata vs.&nbsp;Skenario &amp; Status Menunggu</h2>
+<section id="pemisahan-tegas-bukti-nyata-vs.-skenario-koordinasi-revisi" class="level2">
+<h2 class="anchored" data-anchor-id="pemisahan-tegas-bukti-nyata-vs.-skenario-koordinasi-revisi">Pemisahan Tegas: Bukti Nyata vs.&nbsp;Skenario &amp; Koordinasi Revisi</h2>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -385,24 +385,31 @@ window.Quarto = {
 </thead>
 <tbody>
 <tr class="odd">
+<td><strong>Adaptasi terhadap draf awal rekan satu tim (bukti koordinasi nyata)</strong></td>
+<td><strong>Selesai (7 Des 2026)</strong></td>
+<td>Draf awal 7 langkah oleh Kezia Josephine Manik (5–6 Des 2026) memuat kerangka alur yang baik, namun contoh kasus dan catatan pengguna <code>U01–U03</code> masih bersifat skenario belum terverifikasi ke paper primer.</td>
+<td>Mempertahankan kerangka 7 langkah Kezia beserta atribusi eksplisit, lalu mengganti contoh &amp; latihan pada <code>02-02-01-s-r01.qmd</code> dengan hasil audit primer 8 klaim PDF <em>Sci-Surf</em> serta menandai <code>U01–U03</code> secara tegas sebagai <strong>skenario</strong> agar tidak menyesatkan evaluator.</td>
+<td>Kezia Josephine Manik (kerangka awal) &amp; Ammar Zharif Fakhrudin (revisi primer) — PR <code>#13</code></td>
+</tr>
+<tr class="even">
 <td><strong>Verifikasi primer internal (bukti nyata)</strong></td>
 <td><strong>Selesai (7 Des 2026)</strong></td>
 <td>Pemeriksaan langsung 8 klaim pada PDF <em>Sci-Surf</em> (<code>arXiv:2608.11973v2</code>) menemukan 4 isu kritis: (1) klaim retrieval vs.&nbsp;Tabel 1 (<code>SPECTER</code> <code>0,515/0,668</code> &lt; <code>BM25</code> <code>0,522/0,673</code>); (2) perbedaan durasi evaluasi Abstract (<em>month-long</em>) vs.&nbsp;Bagian 3.1.2 (Nov 2025–Mei 2026); (3) klarifikasi <code>+10,4 poin persentase</code> vs.&nbsp;~55% relatif (Tabel 2); (4) status preprint placeholder, interpretasi <span class="math inline">\(\kappa = 0,45\)</span>, serta ketiadaan <em>p-value</em>/CI dan detail reranker.</td>
-<td>Mengganti contoh dan latihan mandiri pada <code>02-02-01-s-r01.qmd</code> dengan studi kasus primer <em>Sci-Surf</em> yang terverifikasi baris-per-baris, menyusun ringkasan 6 kalimat bahasa sendiri, dan menjalankan validasi <code>python3 scripts/check_artifacts.py</code> (<code>PASS: 42 artifacts, 6 learning paths</code>).</td>
-<td>Ammar Zharif Fakhrudin — PR <code>#13</code>, <a href="../../portfolio/UAS/paper.html">paper.qmd</a></td>
+<td>Menyusun tabel verifikasi berstatus eksplisit, ringkasan 6 kalimat berbahasa sendiri, jawaban acuan latihan mandiri, menyelaraskan tautan/status lintas artefak pada <code>LP02</code> (PR <code>#70</code>), dan memastikan <code>python3 scripts/check_artifacts.py</code> lulus (<code>PASS: 42 artifacts, 6 learning paths</code>).</td>
+<td>Ammar Zharif Fakhrudin — PR <code>#13</code>, PR <code>#70</code>, <a href="../../portfolio/UAS/paper.html">paper.qmd</a></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><strong>Review lintas tim</strong></td>
 <td><strong>Menunggu pelaksanaan</strong></td>
 <td>Belum ada komentar review substantif yang masuk; slot reviewer lintas tim masih tercatat sebagai <code>[TODO – Keisha]</code> (Tim 04).</td>
-<td>Status artefak dipertahankan sebagai <code>draft</code> dan belum dinaikkan menjadi <code>Siap dinilai</code> sampai masukan substantif dari reviewer lintas tim diterima dan ditindaklanjuti.</td>
+<td>Mempertahankan status <code>Draft</code> dan menyiapkan 3 pertanyaan panduan review pada PR <code>#13</code>: (1) kejelasan batas label 5 status klaim, (2) keterbacaan alur 7 langkah bagi pembaca non-CS, dan (3) kecukupan transparansi batas bukti.</td>
 <td>Reviewer target: Keisha (Tim 04) · Penanggung jawab tindak lanjut: Ammar (Tim 03)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><strong>Uji pengguna di luar tim</strong></td>
 <td><strong>Belum dilaksanakan (uji lapangan nyata)</strong></td>
-<td>Catatan pengguna <code>U01–U03</code> yang tercantum pada draf awal Kezia Josephine Manik adalah <strong>skenario</strong>, bukan hasil uji lapangan nyata terhadap pengguna eksternal pascarevisi.</td>
-<td>Dinyatakan secara eksplisit sebagai skenario agar tidak menyesatkan evaluator; direncanakan uji pengguna lapangan nyata oleh minimal 2 mahasiswa di luar Tim 03 setelah review lintas tim selesai.</td>
+<td>Catatan pengguna <code>U01–U03</code> pada draf awal adalah <strong>skenario</strong>, bukan hasil uji lapangan nyata terhadap pengguna eksternal pascarevisi.</td>
+<td>Dinyatakan eksplisit sebagai skenario; disiapkan protokol uji singkat 15 menit bagi ≥ 2 mahasiswa di luar Tim 03 untuk mencoba Langkah 5 pada 1 paper pilihan mereka, mencatat waktu tempuh aktual, kendala istilah, serta revisi yang muncul di PR <code>#13</code>.</td>
 <td>Skenario awal: Kezia Josephine Manik (5–6 Des 2026) · Rencana uji lapangan pascarevisi: Tim 03</td>
 </tr>
 </tbody>

@@ -13,18 +13,18 @@ title: "Showcase dan Hasil"
 
 ## Struktur Pesan TAIDA dalam Penyajian Showcase
 
-Penyajian showcase dirancang mengikuti kerangka resmi **TAIDA (*Target, Audience, Intent, Design, Action*)** untuk mempromosikan artefak `S-R01` (`02.02.01`):
+Penyajian showcase dirancang mengikuti kerangka resmi **TAIDA (*Target, Attention, Interest, Desire, Action*)** untuk mempromosikan artefak `S-R01` (`02.02.01`):
 
-1. **Target:** Mendorong adopsi protokol pembacaan kritis dan verifikasi klaim anti-halusinasi `S-R01` sebelum mengutip ringkasan paper ilmiah berbantuan AI, berangkat dari **3 Problem** (*Problem yang penting*, *Problem akademik*, *Problem kontribusi*).
-2. **Audience:** Mahasiswa, asisten, dan peneliti pengguna *KIPP Triune Academic Commons* yang membaca literatur ilmiah berbantuan LLM di tengah lonjakan publikasi (jurnal CS naik dari ~20.000 pada 2000 menjadi >120.000 pada 2023; Guo dkk., 2026, Hal. 1).
-3. **Intent:** Mengubah pola baca pasif (*paste-and-trust*) menjadi praktik verifikasi sadar bukti berprinsip bahwa **AI membantu struktur dan kecepatan, sedangkan manusia bertanggung jawab penuh atas kebenaran bukti**.
-4. **Design:** Memperagakan alur 7 langkah `S-R01` (*Three-Pass* & *Five Cs* Keshav 2007 → prompt `P-R01` → **Langkah 5 Verifikasi Klaim** dengan 5 prioritas dan 5 label status eksplisit) bersama 4 temuan kritis nyata hasil audit PDF *Sci-Surf* (`SPECTER` `0,515/0,668` < `BM25` `0,522/0,673` di Tabel 1; durasi Abstract vs. Nov 2025–Mei 2026; `+10,4 poin persentase` `18,9% → 29,3%` vs. ~55% relatif di Tabel 2 tanpa *p-value*/CI; status preprint & $\kappa = 0,45$).
-5. **Action:** Mengajak audiens menerapkan `S-R01` pada satu paper primer mereka sendiri, serta mengajak reviewer lintas tim (`[TODO – Keisha]`, Tim 04) dan pengguna eksternal meninjau serta menguji **PR `#13`** menuju *Quality Gate*.
+1. **Target:** Audiens pengguna *Academic Commons* yang memegang PDF primer dan memakai LLM untuk meringkas paper, dengan keluaran operasional berupa tabel audit ≥ 5 klaim berlabel status, ringkasan 5–7 kalimat berbahasa sendiri, dan indikator 0 kutipan angka tanpa cek halaman/tabel PDF.
+2. **Attention:** Dibuka dengan kontras bukti nyata yang langsung dapat diperiksa pada halaman 4 PDF *Sci-Surf*: narasi Bagian 3.1.1 mengklaim *"Embedding-based retrieval consistently outperforms BM25"*, padahal di Tabel 1 `SPECTER` (`0,515 / 0,668`) lebih rendah daripada `BM25` (`0,522 / 0,673`), di tengah lonjakan paper CS (~20.000 pada 2000 → >120.000 pada 2023).
+3. **Interest:** Membandingkan tiga alternatif (*paste-and-trust* ~2 menit yang rawan salah, baca manual penuh 60–90 menit yang lambat, vs. alur 7 langkah `S-R01` dengan tambahan 10–15 menit audit) beserta mekanisme Langkah 5 (verifikasi 5 prioritas + 5 label status).
+4. **Desire:** Memperjelas nilai manfaat lewat 4 temuan kritis nyata pada 1 paper 5 halaman (`SPECTER < BM25`, durasi *month-long* vs. Nov 2025–Mei 2026, `+10,4 poin persentase` vs. ~55% relatif tanpa *p-value*/CI, status preprint & $\kappa = 0,45$), disertai *trade-off* jujur (+10–15 menit, wajib PDF asli) dan batas bukti (`U01–U03` masih skenario, status tetap `Draft`).
+5. **Action:** Langkah spesifik dengan pemicu waktu (*"pada paper berikutnya minggu ini sebelum menyitasi, luangkan 15 menit"*), keluaran terukur, pemeriksaan (`check_artifacts.py`), dan jalur respons pada komentar **PR `#13`** (review lintas tim Keisha — Tim 04 & uji lapangan ≥ 2 mahasiswa luar Tim 03).
 
 ## Ringkasan Tiga Lapisan Masalah (*3 Problem*) yang Disajikan
 
 - **a. Problem yang penting:** Ledakan literatur ilmiah mendorong pemakaian LLM untuk meringkas paper, tetapi pemakaian tanpa disiplin verifikasi menghasilkan kesalahan fakta dan kutipan.
-- **b. Problem akademik:** Kesalahan tidak hanya bersumber dari halusinasi LLM, melainkan juga dari narasi penulis yang tidak konsisten dengan tabel data (SPECTER vs. BM25), perbedaan keterangan durasi evaluasi, pencampuran poin persentase dengan perubahan relatif, ketiadaan *p-value*/CI, dan status preprint yang belum *peer-reviewed*.
+- **b. Problem akademik:** Kesalahan tidak hanya bersumber dari halusinasi LLM, melainkan juga dari narasi penulis yang tidak konsisten dengan tabel data (`SPECTER` vs. `BM25`), perbedaan keterangan durasi evaluasi, pencampuran poin persentase dengan perubahan relatif, ketiadaan *p-value*/CI, dan status preprint yang belum *peer-reviewed*.
 - **c. Problem kontribusi:** Artefak `02.02.01` (`S-R01`) mengisi celah panduan literatur berbantuan AI dengan contoh audit primer nyata pada *Sci-Surf*, tabel verifikasi berstatus eksplisit, ringkasan 6 kalimat terverifikasi, dan validasi struktural (`PASS: 42 artifacts, 6 learning paths`).
 
 ## Peran II, CI, dan AI dalam Kontribusi Ini
@@ -32,7 +32,7 @@ Penyajian showcase dirancang mengikuti kerangka resmi **TAIDA (*Target, Audience
 | Dimensi | Peran Nyata pada Kontribusi `02.02.01` (`S-R01`) |
 |---|---|
 | **Individual Intelligence (II)** | Membaca kritis PDF primer dengan *Three-Pass* & *Five Cs*, menilai kecocokan angka dan narasi pada Tabel 1 & Tabel 2, mengidentifikasi inkonsistensi metodologis, dan mengambil keputusan akhir atas seluruh klaim yang ditulis. |
-| **Collective Intelligence (CI)** | Membangun di atas fondasi kerangka awal 7 langkah yang dirintis Kezia Josephine Manik (Tim 03, 5–6 Des 2026), menyelaraskan struktur artefak dengan standar *Triune Academic Commons* (`check_artifacts.py`), dan membuka PR `#13` untuk ditinjau lintas tim oleh Keisha (Tim 04) serta diuji oleh mahasiswa di luar Tim 03. |
+| **Collective Intelligence (CI)** | Membangun di atas fondasi kerangka awal 7 langkah yang dirintis Kezia Josephine Manik (Tim 03, 5–6 Des 2026), menyelaraskan status lintas artefak (`LP02` & `PR #70`) dengan standar *Triune Academic Commons* (`check_artifacts.py`), serta membuka jalur review terstruktur pada PR `#13` untuk Tim 04 dan uji pengguna eksternal. |
 | **Artificial Intelligence (AI)** | Berperan sebagai alat bantu ekstraksi teks PDF lokal (PDFKit), penyusunan draf ringkasan/tabel verifikasi, dan perapian redaksi—bukan penentu kebenaran fakta dan tidak diberi wewenang mengarang angka maupun hasil uji. |
 
 ## Dampak, Keterbatasan, dan Catatan Tanya-Jawab Showcase
@@ -40,4 +40,4 @@ Penyajian showcase dirancang mengikuti kerangka resmi **TAIDA (*Target, Audience
 - **Hasil terverifikasi saat ini:** 8 klaim kunci pada *Sci-Surf* (`arXiv:2608.11973v2`) teraudit dengan 4 temuan kritis konkret; struktur artefak lulus `python3 scripts/check_artifacts.py` (`PASS: 42 artifacts, 6 learning paths`).
 - **Keterbatasan yang diakui secara terbuka:** Peer review lintas tim (`[TODO – Keisha]`, Tim 04) dan uji pengguna lapangan nyata di luar Tim 03 belum selesai; data `U01–U03` masih berupa skenario; Gambar 1 dan tautan GitHub eksternal *Sci-Surf* tidak diaudit secara grafis/daring.
 - **Catatan pertanyaan, saran tim lain, jawaban, dan tindak lanjut showcase:**
-  - *Belum terisi — akan dicatat secara jujur setelah sesi showcase kelas dan review lintas tim bersama Tim 04 dilaksanakan.*
+  - *Belum terisi — akan dicatat secara jujur setelah sesi showcase kelas dan review lintas tim bersama Tim 04 dilaksanakan pada PR `#13`.*

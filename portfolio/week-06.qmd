@@ -24,6 +24,8 @@ Memilih target person yang tepat, membaca konteks dan tingkat wewenangnya, serta
 
 ## Konteks performance
 
+**Status bukti:** Skenario simulasi / kasus fiktif berbasis pengamatan umum lingkungan Kantin GKU ITB Jatinangor (disusun untuk melatih dan memperagakan prinsip Bab 6; bukan laporan uji lapangan empiris).
+
 **Tanggal dan setting:** Selasa, 28 Juli 2026, pukul 13.00–14.30 WIB. Observasi lapangan dilakukan di area selasar dan pujasera Kantin Gedung Kuliah Umum (GKU) Kampus ITB Jatinangor saat pergantian jam kuliah siang (12.00–13.00 WIB). Sesi simulasi tatap muka 90 detik dan *peer feedback* dilaksanakan berpasangan di ruang diskusi bersama rekan kelas (F, Owen, dan D).
 
 **Persons dan relationship:**
@@ -175,6 +177,13 @@ Simulasi percakapan tatap muka selama 90 detik dilakukan berpasangan untuk mengu
 | **Response & adaptation** | Ketika pelaksana kios mengoreksi bahwa penyebab antrean adalah kerumunan orang memilih menu (bukan kecepatan memasak), saya langsung mengadaptasi tujuan percakapan: menahan usulan solusi dan beralih meminta izin melakukan observasi alur sirkulasi menu [214]. |
 | **Agreement/action** | Disepakatinya izin observasi pemetaan titik antrean menu selama 15 menit pada hari Kamis siang di jam sibuk tanpa mengganggu aktivitas transaksi kios [214]. |
 | **Relationship outcome** | Hubungan relasi dengan pelaksana dan rekan simulasi tetap terjaga hangat dan profesional. Pelaksana merasa dihargai karena beban kerjanya diakui, bukan disalahkan atas penumpukan antrean [217, 246]. |
+
+### Pendalaman Prinsip, Alternatif Konteks, dan Batas Bukti
+
+- **Ketepatan konsep & batasnya:** *Target* bukan sekadar label demografis ("mahasiswa/pedagang"), melainkan pemetaan peran kuasa, beban, dan minat spesifik; *Attention* yang etis membuka relevansi masalah secara jujur tanpa *fear-mongering* atau urgensi palsu. Batasnya: *pitch* 45 kata hanya berfungsi membuka pintu percakapan, bukan menggantikan negosiasi rinci.
+- **Kondisi berlaku, pengecualian & konsekuensi:** Prinsip *multi-party pitching* efektif ketika satu masalah melibatkan tiga kepentingan berbeda (pengguna, operator, pengambil keputusan). Pengecualiannya: pada situasi darurat keselamatan atau instruksi kepatuhan wajib, pembukaan yang terlalu diplomatis justru memperlambat aksi; sebaliknya, menyamaratakan satu *pitch* untuk ketiga pihak berkonsekuensi menimbulkan penolakan instan dari operator atau birokrasi.
+- **Perbandingan alternatif pada konteks berbeda:** Dibandingkan dengan pendekatan *top-down* langsung ke pengambil keputusan (Sarpras) terlebih dahulu, urutan **Operator → Pengguna → Pengambil Keputusan** dipilih karena operator memegang kunci kelayakan harian di lapangan. Namun pada proyek sistem TI korporat dengan anggaran besar, alternatif *top-down* ke sponsor eksekutif lebih dulu justru diperlukan agar operator memiliki mandat resmi untuk meluangkan waktu.
+- **Kekuatan, batas bukti & ketidakpastian:** Skenario simulasi 90 detik ini membuktikan kemampuan menyusun tiga bingkai perhatian yang kontras dan bebas jargon, tetapi belum membuktikan respons aktual pedagang, mahasiswa, maupun Sarpras di dunia nyata—kepatuhan di jam sibuk dan penerimaan jangka panjang tetap merupakan ketidakpastian yang hanya bisa diuji pada implementasi riil.
 
 ---
 

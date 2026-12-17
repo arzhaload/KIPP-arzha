@@ -24,6 +24,8 @@ Mengomunikasikan gagasan inti (*core meaning*) kepada publik luas secara sederha
 
 ## Konteks performance
 
+**Status bukti:** Skenario simulasi / kasus fiktif (disusun untuk melatih prinsip komunikasi publik *Satu Gagasan, Empat Bahasa Publik* dan *Detoks Jargon* Bab 13; bukan hasil publikasi lapangan empiris).
+
 **Tanggal dan setting:** Rabu, 19 Agustus 2026, pukul 10.00–12.00 WIB. Publikasi dan pengujian artefak komunikasi publik bertempat di papan pengumuman selasar Kantin GKU ITB Jatinangor serta kanal media sosial himpunan mahasiswa (*Instagram Carousel & Poster Fisik*). Sesi uji pemahaman publik dilakukan bersama perwakilan mahasiswa lintas jurusan, staf kantin, dan pengunjung umum kampus.
 
 **Public Character, Target, dan Objective:**
@@ -180,6 +182,13 @@ Diuji coba kepada rekan kelas lain yang bertindak sebagai panelis publik umum no
 | **Response & adaptation** | Merespons tanggapan kritis publik soal higienitas kartu nomor secara terbuka; menerbitkan klarifikasi protokol sanitasi harian tanpa bersikap defensif [Bab 13.11, 13.15]. |
 | **Agreement/action** | Publik mengadopsi adab tiga langkah: mengambil nomor secara mandiri, duduk tertib di bangku selasar, dan mengembalikan mangkok ke rak piring mandiri [Bab 13.12]. |
 | **Relationship outcome** | Reputasi inisiatif terjaga bersih, terpercaya, dan kredibel di mata mahasiswa, dosen, serta pedagang kantin. Menghindari bahaya *context-collapse* secara bertanggung jawab [Bab 13.11, 13.16]. |
+
+### Pendalaman Prinsip, Alternatif Konteks, dan Batas Bukti
+
+- **Ketepatan konsep & batasnya:** Prinsip *Satu Gagasan, Empat Bahasa Publik* menuntut keutuhan makna inti (*core meaning integrity*) di seluruh format (lisan 30 detik, lisan 3 menit, tulisan 200 kata, visual) sambil menyesuaikan tingkat jargon dan struktur dengan medium serta audiens. Batasnya: penyederhanaan bahasa (*detoks jargon*) tidak boleh memangkas syarat atau batasan penting hingga mengubah makna klaim.
+- **Kondisi berlaku, pengecualian & konsekuensi:** Pengemasan multi-format efektif saat satu gagasan publik harus menjangkau audiens dengan waktu dan literasi berbeda (mahasiswa terburu-buru di selasar vs. pimpinan/Sarpras yang membaca ringkasan tertulis). Pengecualiannya: pada dokumen standar operasional teknis atau publikasi ilmiah *peer-reviewed*, terminologi teknis baku tetap wajib dipertahankan demi presisi; menghilangkan istilah baku di konteks ilmiah justru berkonsekuensi menimbulkan ambiguitas.
+- **Perbandingan alternatif pada konteks berbeda:** Di selasar kantin yang bising dan berdurasi baca < 15 detik, Format D (visual/diagram langkah) dan Format A (lisan 30 detik) jauh lebih efektif dibanding alternatif surat edaran teks panjang. Sebaliknya, untuk pengajuan kebijakan formal ke pengelola kampus, Format C (ringkasan tertulis 200 kata yang terukur) dan Format B (penjelasan mekanis 3 menit) lebih tepat sebagai dasar keputusan.
+- **Kekuatan, batas bukti & ketidakpastian:** Skenario simulasi ini membuktikan konsistensi makna inti lintas empat format publik dan disiplin detoks jargon. Batasnya: keterbacaan visual di jarak pandang nyata, retensi pesan audiens di keramaian kantin, dan respons panelis publik pada skenario ini masih bersifat simulasi sehingga efektivitas nyatanya perlu diuji langsung ke audiens eksternal.
 
 ---
 

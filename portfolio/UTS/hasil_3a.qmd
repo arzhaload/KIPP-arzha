@@ -27,33 +27,34 @@ execute:
 
 ## Kasus dan tujuan tindakan
 
-- **Konteks Kasus:** Elsa adalah pengelola usaha yang menghadapi penumpukan pertanyaan pelanggan berulang (menu, harga, alamat) di jam sibuk (11.00–13.00 & 16.00–19.00) dan pesanan tercecer. Elsa sangat menjaga kualitas layanan dan khawatir penerapan AI/TI justru menyulitkan pelanggan atau staf senior yang kurang terampil menggunakan teknologi.
-- **Tujuan Tindakan:** Melakukan *discovery call* yang berfokus pada *pain points* operasional Elsa, meredakan keraguan terhadap teknologi AI dengan memaparkan nilai praktis yang proporsional (*human handoff*), serta mengarahkan percakapan menuju kesepakatan uji coba (*pilot project*/demo) tanpa risiko finansial.
-- **Indikator Keberhasilan:**
-  1. Elsa bersedia menceritakan alur penanganan pesanan dan titik kemacetan operasionalnya secara rinci tanpa merasa tertekan oleh istilah teknis.
-  2. Elsa memahami nilai konkret dari otomatisasi (penghematan jam kerja dan eliminasi risiko pesanan tercecer di jam sibuk).
-  3. Elsa menyepakati langkah konkret berupa peragaan produk (*demo session* 5 menit) dan uji coba skala kecil (*pilot run*) dalam kurun 3–5 hari ke depan.
+- **Konteks Kasus:** Elsa adalah pengelola usaha yang menghadapi penumpukan pertanyaan pelanggan berulang (menu, harga, alamat) di jam sibuk serta risiko pesanan terlewat, namun ia sangat menjaga kehangatan layanan dan khawatir perubahan sistem TI/AI justru menyulitkan pelanggan maupun staf senior.
+- **Pengelolaan Konflik Tujuan:** Ada ketegangan antara menawarkan otomatisasi untuk mengurangi antrean chat jam sibuk vs. menjaga sentuhan personal layanan, kenyamanan staf senior, dan kejujuran klaim (tidak menjanjikan persentase efisiensi tanpa data baseline).
+- **Tujuan Tindakan:** Melakukan *discovery* operasional yang empatis untuk memverifikasi titik kemacetan nyata Elsa, menjelaskan mekanisme *human handoff* secara proporsional tanpa overclaim, dan menyepakati peragaan singkat 5 menit serta kriteria uji coba berisiko rendah (*low-risk pilot*) yang dapat dibatalkan kapan saja.
+- **Indikator Keberhasilan Operasional (dan Penyesuaiannya):**
+  1. Elsa bersedia menjelaskan alur pesanan, jam sibuk, dan kekhawatiran utamanya terhadap pelanggan/staf tanpa merasa ditekan.
+  2. Elsa memahami batas otomatisasi (pertanyaan rutin vs. pengalihan ke manusia) secara akurat tanpa janji persentase yang belum terukur.
+  3. Elsa menyepakati peragaan 5 menit dan skema uji coba terbatas lengkap dengan kriteria uji staf senior dan tombol kembali ke mode manual jika dirasa menyulitkan.
 
 ## Profil awal komunikator
 
 | Unsur | Laporan/dugaan awal | Bukti | Tingkat kepastian |
 |---|---|---|---|
-| SWOT subjektif | Kekuatan: Empati pada kenyamanan customer & kepedulian staf.<br>Kelemahan: Risiko penolakan jika menyajikan istilah teknis rumit.<br>Peluang: Efisiensi tinggi di jam sibuk usahanya.<br>Ancaman: *Skeptisisme* akan hilangnya sentuhan personal. | U002 | Laporan Diri |
-| Attitude | Empatis, berfokus pada solusi bisnis yang praktis, suportif, dan transparan. | U002 | Laporan Diri |
-| Knowledge | Memahami arsitektur otomatisasi TI/AI, alur *human handoff*, dan manajemen operasional UMKM. | U002 | Laporan Diri |
-| Skill | Mampu melakukan *discovery call*, merancang *low-risk demo*, dan menyusun mitigasi kendala operasional staf. | U002 | Laporan Diri |
-| Preferensi/MBTI | INTJ-T (Laporan diri mahasiswa: berorientasi solusi sistemik/arsitektur teknologi) | U002 | Laporan Diri |
-| Karakter, peran, kultur/ko-kultur | Mahasiswa pemberi solusi teknologi yang mengutamakan kepedulian manusia (*human-centric technology*). | U002 | Laporan Diri |
+| SWOT subjektif | Kekuatan: Empati pada kenyamanan pelanggan & kepedulian terhadap staf.<br>Kelemahan: Risiko tergoda memaparkan jargon teknis atau angka efisiensi spekulatif.<br>Peluang: Pertanyaan berulang di jam sibuk berpotensi dibantu otomatisasi terbatas.<br>Ancaman: Skeptisisme akan hilangnya sentuhan personal atau beban belajar staf senior. | U002 | Laporan Diri |
+| Attitude | Empatis, transparan tentang batas sistem, dan menghormati keputusan pemilik usaha. | U002 | Laporan Diri |
+| Knowledge | Memahami konsep *human handoff* dan pengujian bertahap, namun belum mengetahui volume dan jenis chat aktual usaha Elsa. | U002 | Laporan Diri |
+| Skill | Mampu melakukan *discovery call*, merancang demo singkat, dan menyusun protokol uji staf yang aman. | U002 | Laporan Diri |
+| Preferensi/MBTI | INTJ-T (Laporan diri mahasiswa: berorientasi solusi sistemik, perlu menahan dorongan melompat ke fitur sebelum menggali kebutuhan manusia). | U002 | Laporan Diri |
+| Karakter, peran, kultur/ko-kultur | Mahasiswa pemberi solusi teknologi yang berupaya menempatkan kenyamanan pengguna dan akurasi klaim di atas promosi berlebihan. | U002 | Laporan Diri |
 
 ## Dugaan awal profil target dan rencana
 
 | TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
 |---|---|---|---|---|
-| Target | Mengadopsi solusi otomatisasi & menjaga mutu layanan. | A: Validasi empati layanan manusia. | Sapaan ramah & apresiasi mutu usaha. | Keterbukaan menceritakan jam sibuk. |
-| Attention | Khawatir pelanggan/staf kesulitan (*Threat*). | A: Penyelarasan prinsip "teknologi tak terlihat". | "Teknologi itu seharusnya mempermudah..." | Penurunan kecemasan awal. |
-| Interest | Kewalahan di jam sibuk (11-13 & 16-19). | K: Penjelasan *Human Handoff* & pesan ramah. | Penguraian 2 solusi: Gaya ramah & deteksi otomatis. | Persetujuan peragaan 5 menit. |
-| Desire | Khawatir staf senior bingung sistem baru. | S: Skema mitigasi beban staf (Sistem 1-klik). | Opsi *Dashboard 1-klik*, *Cheatsheet*, & simulasi 10 mnt. | Rasa tenang & persetujuan *pilot project*. |
-| Action | Siap uji coba skala kecil minggu ini. | S: Pendampingan *live* hari pertama. | Penjadwalan *pilot run* bersama tim. | Kesepakatan jadwal uji coba. |
+| Target | Menyepakati demo 5 menit & uji coba berisiko rendah yang menjaga mutu layanan. | A: Validasi kepedulian pada pelanggan & staf. | Sapaan empatis + pertanyaan *discovery* sebelum menawarkan fitur. | Elsa menceritakan jam sibuk & kekhawatiran spesifik. |
+| Attention | Khawatir perubahan justru menyulitkan orang lain. | A: Mengakui risiko perubahan secara jujur. | Menegaskan pelanggan tetap memakai alur chat biasa tanpa instal aplikasi. | Penurunan defensivitas awal. |
+| Interest | Kewalahan di jam sibuk, tapi khawatir pesan kaku & kasus khusus terganggu. | K: Penjelasan nada pesan terkurasi + *human handoff* dengan batas jelas. | Menjelaskan alur pengalihan ke staf tanpa mengklaim persentase otomatis tanpa data. | Persetujuan mencoba peragaan 5 menit. |
+| Desire | Khawatir staf senior kesulitan mengoperasikan sistem baru. | S: Uji coba terkendali (*dry-run* 3 skenario) + *fallback* kembali ke manual. | *Dashboard* 1-klik, kartu panduan visual 1 halaman, uji coba 3 skenario bersama staf, & tombol jeda instan. | Elsa merasa syarat pengujian aman dan realistis. |
+| Action | Siap menjadwalkan uji coba terbatas dengan evaluasi terukur. | S: Menyepakati metrik evaluasi berbasis data baseline selama *pilot*. | Mengukur proporsi chat rutin & kenyamanan staf secara nyata pada hari uji coba. | Kesepakatan jadwal demo/uji coba bersyarat. |
 
 # C) Skrip Percakapan
 
@@ -69,143 +70,171 @@ teks
 **AI001 (Simulator):**
 Data identitas Anda untuk Sesi 3a terkonfirmasi.
 --- Tahap B: Kasus dan Tujuan ---
-Brief Kasus 3a (Kasus 3: Menawarkan Solusi TI dan AI — Target: Elsa)...
-Silakan lengkapi perencanaan Anda dengan menjawab tiga pertanyaan...
+Brief Kasus 3a (Kasus 3: Menawarkan Solusi TI dan AI — Target: Elsa): Elsa adalah pengelola usaha yang menghadapi penumpukan pertanyaan pelanggan berulang serta pesanan tercecer, namun khawatir teknologi menyulitkan pelanggan dan staf.
+Silakan lengkapi perencanaan Anda: (1) Tujuan & indikator keberhasilan, (2) Dugaan profil target Elsa, dan (3) Rencana awal TAIDA.
 
 **[Tahap B: Rencana dan Diagnosis]**
 
 **U002 (Mahasiswa):**
 Tahap B: Kasus dan Tujuan (Kasus 3a)
-1. Tujuan & Indikator Keberhasilan...
-2. Dugaan Profil Target — Elsa (Status Awal)...
-3. Rencana Awal (TAIDA)...
+
+1. Tujuan, Konflik Tujuan, dan Indikator Keberhasilan:
+- Konflik Tujuan: Di satu sisi saya ingin menunjukkan manfaat praktis otomatisasi untuk mengurangi antrean chat; di sisi lain saya harus menghormati prinsip kehangatan layanan Elsa, kenyamanan staf senior, dan akurasi klaim (tidak menjanjikan angka penghematan sebelum ada data baseline usahanya).
+- Tujuan Tindakan: Melakukan *discovery* operasional terlebih dahulu untuk memverifikasi kendala aktual Elsa, lalu menawarkan peragaan 5 menit dan uji coba terbatas yang aman dihentikan kapan saja.
+- Indikator Keberhasilan: (a) Elsa terbuka menjelaskan jam sibuk dan kekhawatiran utamanya; (b) Elsa memahami batas otomatisasi dan mekanisme pengalihan ke staf secara proporsional; (c) Disepakati demo 5 menit dan kriteria uji coba staf senior yang terukur.
+
+2. Dugaan Profil Target — Elsa (Status Awal, masih dugaan sementara):
+- Dugaan SWOT/ASK: Dugaan awal saya, keraguan Elsa terutama terkait biaya atau kerumitan instalasi teknologi baru (*Threat*). Namun saya belum tahu pasti apakah kekhawatirannya ada pada sisi pelanggan, staf, atau hilangnya keramahan layanan, sehingga saya perlu menggali langsung lewat pertanyaan terbuka.
+
+3. Rencana Awal (TAIDA):
+- Target: Kesepakatan demo 5 menit dan uji coba berisiko rendah.
+- Attention: Memvalidasi kepedulian Elsa agar ia tidak merasa dipaksa berubah.
+- Interest: Menggali jam sibuk dan jenis pertanyaan, lalu memaparkan *human handoff* tanpa overclaim.
+- Desire: Menyusun mitigasi konkret untuk staf senior lengkap dengan kriteria uji kelayakan dan jalur mundur ke mode manual.
+- Action: Menyepakati jadwal demo dan parameter evaluasi berbasis data nyata selama uji coba.
 
 **[Tahap C: Simulasi Awal]**
 
 **AI002 (Simulator):**
 Rencana awal dan dugaan profil Elsa (SWOT dan ASK) telah dicatat dengan baik.
 --- Tahap C: Simulasi Awal ---
-Elsa adalah pengelola usaha yang menghadapi penumpukan pertanyaan pelanggan berulang serta pesanan yang rentan tercecer...
+Elsa adalah pengelola usaha yang menghadapi penumpukan pertanyaan pelanggan berulang serta pesanan yang rentan tercecer di jam sibuk. Anda sedang melakukan percakapan awal dengannya.
 Elsa: "Saya khawatir orang lain justru kesulitan kalau kita mengubah ini."
 
 **U003 (Mahasiswa):**
-"Kekhawatiran Ibu Elsa sangat bisa saya pahami dan justru menunjukkan betapa Ibu sangat peduli dengan kenyamanan pelanggan serta kestabilan kerja tim operasional. Saya sangat setuju: teknologi itu seharusnya mempermudah, bukan malah membebankan atau mengubah kebiasaan yang sudah nyaman.
-Prinsip utama yang kami pegang adalah teknologi yang baik itu idealnya 'tidak terlihat' oleh pelanggan. Dari sisi pelanggan, cara mereka memesan atau bertanya tetap sama persis seperti biasa—misalnya tinggal kirim chat WhatsApp tanpa perlu mengunduh aplikasi baru atau mempelajari alur yang rumit. Sementara untuk tim Ibu, sistem ini hanya bekerja di balik layar untuk membereskan pekerjaan administratif yang berulang.
-Supaya kita bisa melihat gambaran yang lebih rinci dan pas, boleh saya tahu sedikit alur operasional Ibu saat ini? Biasanya pada jam-jam berapa penumpukan chat pesanan itu paling sering terjadi, dan proses apa yang paling banyak menyita waktu serta energi staf Ibu setiap harinya?"
+"Kekhawatiran Ibu Elsa sangat bisa saya pahami dan justru menunjukkan betapa Ibu menjaga kenyamanan pelanggan serta kestabilan kerja tim. Saya setuju: kalau teknologi malah menyulitkan pelanggan atau membebani staf, lebih baik jangan dipaksakan.
+
+Prinsip yang kami pegang adalah pelanggan tidak perlu mengubah kebiasaan mereka—misalnya tetap mengirim chat WhatsApp seperti biasa tanpa mengunduh aplikasi baru. Sementara untuk tim Ibu, kita hanya ingin memeriksa apakah bagian administratif yang berulang memang bisa dibantu di balik layar.
+
+Supaya saya tidak asal menebak, boleh saya tahu sedikit alur operasional Ibu saat ini? Di jam berapa saja penumpukan chat paling terasa, pertanyaan apa yang paling sering berulang, dan bagian mana yang paling Ibu khawatirkan kalau ada perubahan?"
 
 **AI003 (Simulator):**
 Elsa: "Terima kasih ya sudah memahami kekhawatiran saya, Mas Ammar. Kalau soal penumpukan, biasanya terjadi pas jam makan siang (11.00–13.00) dan sore hari menjelang tutup (16.00–19.00). Pertanyaan yang masuk itu sebenarnya hampir sama semua: menanyakan daftar menu, harga, ketersediaan stok, dan alamat. Staf saya harus mengetik balasan yang sama berulang kali sambil mencatat pesanan satu per satu secara manual. Kalau lagi ramai banget, respons jadi lambat dan kadang ada pesanan yang ketumpuk atau terlewat. Nah, kalau dari penjelasan Mas Ammar tadi kan sistemnya bekerja di balik layar. Tapi yang masih bikin saya penasaran, bagaimana caranya supaya pesan otomatis itu tetap terasa ramah dan tidak kaku seperti robot? Lalu kalau pelanggan menanyakan hal khusus yang butuh penanganan manusia, bagaimana alur pengalihannya ke staf saya?"
 
 **U004 (Mahasiswa):**
-"Pertanyaan yang sangat krusial, Bu Elsa! Ini memang kunci utama agar otomatisasi tidak merusak hubungan baik dengan pelanggan yang sudah Ibu bangun.
-Untuk dua pertanyaan Ibu tadi, begini alur praktis yang dirancang khusus untuk usaha Ibu:
-1. Menjaga Pesan Tetap Ramah dan Personal
-- Gaya Bahasa Disesuaikan: Sistem tidak menggunakan kalimat kaku seperti call center. Gaya sapaan, penggunaan panggilan, dan nada bicara akan disesuaikan penuh dengan karakter toko Ibu yang ramah dan hangat.
-- Pemahaman Konteks: Sistem berbasis AI dapat memahami variasi bahasa sehari-hari pelanggan (bukan sekadar menu pilih angka). Pesan juga secara otomatis menyebut nama pelanggan agar terasa personal.
-2. Alur Pengalihan ke Staf (Human Handoff)
-- Deteksi Otomatis: Ketika ada pertanyaan khusus—seperti permintaan pesanan kustom, katering, alergi, atau keluhan—sistem secara otomatis mengenali bahwa ini membutuhkan keputusan manusia.
-- Notifikasi Instan: Sistem langsung mengirimkan pemberitahuan ke dashboard atau HP staf Ibu, lengkap dengan ringkasan singkat kendala pelanggan.
-- Peralihan Mulus: Staf Ibu bisa langsung mengambil alih obrolan di percakapan yang sama. Pelanggan tidak perlu mengulang ceritanya dari awal karena staf sudah membaca ringkasannya.
-Dengan kombinasi ini, sekitar 80% pertanyaan rutin dan pencatatan pesanan teratasi otomatis di jam sibuk (11.00–13.00 & 16.00–19.00). Staf Ibu bisa lebih tenang, tidak kelelahan mengetik hal yang sama, dan bisa fokus menjaga kualitas makanan serta melayani pelanggan di lokasi.
-Bagaimana kalau kita buatkan contoh peragaan singkat selama 5 menit menggunakan beberapa contoh menu dan pertanyaan pelanggan Ibu yang paling sering masuk, supaya Ibu dan staf bisa mencobanya langsung dari ponsel?"
+"Terima kasih, Bu Elsa—penjelasan Ibu meluruskan dugaan awal saya. Ternyata kekhawatiran utamanya bukan soal instalasi semata, melainkan menjaga kehangatan interaksi pelanggan dan kepastian penanganan kasus khusus saat jam sibuk (11.00–13.00 dan 16.00–19.00).
+
+Untuk dua hal itu, begini mekanisme praktisnya sekaligus batas jujurnya:
+1. **Menjaga Nada Pesan Tetap Ramah (dengan Batas yang Jelas):**
+   - Draf sapaan dan balasan untuk pertanyaan rutin (menu, harga, alamat, stok dasar) disusun bersama Ibu menggunakan gaya bahasa toko Ibu sendiri, bukan kalimat kaku ala *call center*.
+   - Batasnya: sistem tidak kami biarkan mengarang jawaban untuk permintaan di luar daftar menu/stok yang disepakati, agar tidak terjadi salah janji ke pelanggan.
+2. **Alur Pengalihan ke Staf (*Human Handoff*):**
+   - Setiap kali pelanggan menanyakan hal khusus—seperti pesanan kustom, katering, alergi, atau keluhan—sistem langsung menahan balasan otomatis dan mengirim notifikasi ke layar/HP staf Ibu beserta ringkasan chat terakhir.
+   - Staf Ibu langsung mengambil alih di percakapan yang sama sehingga pelanggan tidak perlu mengulang ceritanya dari awal.
+
+Saya belum bisa menjanjikan berapa persen chat yang pasti teratasi otomatis sebelum kita melihat sampel riwayat chat harian Ibu—itu justru yang akan kita ukur bersama secara objektif. Bagaimana kalau kita mulai dari peragaan singkat 5 menit memakai 5 contoh pertanyaan asli pelanggan Ibu (termasuk 1 kasus pesanan kustom), supaya Ibu sendiri yang menilai apakah bahasanya terasa cukup ramah dan alur pengalihannya nyaman?"
 
 **[Tahap D & E: Evaluasi Sementara dan Uji Ulang]**
 
 **AI004 (Simulator):**
-Elsa: "Penjelasan alur pengalihannya jelas sekali, Mas Ammar. Kalau ada notifikasi instan dan staf bisa langsung mengambil alih tanpa pelanggan harus mengulang cerita dari awal, itu sangat menenangkan buat saya. Saya setuju untuk mencoba peragaan singkat 5 menit itu. Kalau tampilannya memang ramah dan tidak kaku, kita bisa lanjut bahas uji coba skala kecil minggu ini."
+Elsa: "Saya menghargai kejujuran Mas Ammar yang tidak langsung menjanjikan angka muluk sebelum lihat chat kami. Penjelasan alur pengalihannya juga jelas. Saya setuju mencoba peragaan singkat 5 menit dengan contoh pertanyaan asli pelanggan kami. Kalau nadanya pas, kita bisa bahas uji coba terbatas."
 --- Tahap D & E: Evaluasi Sementara & Uji Ulang ---
-1. Evaluasi Status & Adaptasi...
-2. Skenario Uji Ulang: Bayangkan saat peragaan 5 menit berlangsung... Elsa mengajukan kendala operasional baru terkait staf senior...
+1. Evaluasi Status & Adaptasi: Jelaskan koreksi dugaan Anda dan evaluasi perubahan status Elsa berdasarkan respons aktualnya.
+2. Skenario Uji Ulang: Bayangkan saat peragaan 5 menit berlangsung, Elsa menyukai gaya balasannya, tetapi ia mengajukan kendala operasional baru: dua staf seniornya tidak terbiasa dengan aplikasi baru dan ia khawatir mereka panik saat jam sibuk jika diminta mengelola pengalihan chat. Tuliskan respons konkret Anda beserta cara menguji apakah pendampingan tersebut benar-benar berhasil bagi staf senior sebelum dipakai di jam sibuk.
 
 **U005 (Mahasiswa):**
 Evaluasi & Skenario Uji Ulang (Kasus 3a)
-1. Evaluasi Status & Adaptasi Elsa
-- Perubahan Status: Elsa bertransformasi dari ragu-ragu dan khawatir akan hilangnya personal touch menjadi bersedia mencoba peragaan/uji coba...
-- Efektivitas Pendekatan pada ASK & SWOT: Attitude skeptis jd kooperatif; Knowledge paham back-office support; Skill paham human handoff; SWOT ancaman jd peluang.
-2. Respons Konkret pada Skenario Uji Ulang
-"Ibu Elsa tenang saja, kekhawatiran Ibu sangat wajar dan memang sering menjadi pertanyaan utama pengelola usaha. Kami sudah merancang sistem ini khusus agar staf senior maupun yang tidak terbiasa dengan teknologi bisa langsung paham dalam hitungan menit tanpa perlu membaca buku panduan tebal.
-Berikut 3 bentuk pendampingan dan panduan praktis yang kami sediakan untuk staf Ibu:
-- Tampilan Dashboard Ultra-Simpel (Sistem 1-Klik): Tampilan di ponsel atau tablet staf dibuat sangat bersih. Saat ada notifikasi pengalihan, layar hanya menampilkan nama pelanggan, ringkasan pesan, dan satu tombol hijau besar bertuliskan 'Ambil Alih'. Cukup tekan tombol itu, staf langsung tersambung.
-- Kartu Panduan Visual 1 Halaman (Cheatsheet): Kami sediakan lembar petunjuk bergambar seukuran kartu menu yang bisa ditempel di dekat kasir/area kerja. Isinya hanya 3 langkah bergambar yang sangat mudah diingat.
-- Sesi UTS Simulasi 10 Menit & Pendampingan Live: Sebelum sistem diaktifkan di jam sibuk, kami akan memandu staf Ibu melakukan simulasi tes kirim pesan selama 10 menit. Selain itu, tim teknis kami siap mendampingi secara standby di hari pertama agar staf merasa tenang dan memiliki tempat bertanya jika ragu.
-Dengan pendekatan ini, staf senior Ibu tidak perlu menghafal hal rumit—cukup menekan satu tombol saat notifikasi muncul. Bagaimana Bu Elsa, apakah bentuk pendampingan ini cukup membuat Ibu tenang untuk memulai uji coba bersama staf minggu ini?"
+
+1. Evaluasi Status & Koreksi Dugaan:
+- Koreksi Dugaan Awal: Dugaan awal saya di U002 bahwa hambatan utama adalah biaya/kerumitan teknis terbukti kurang tepat; kekhawatiran inti Elsa adalah hilangnya kehangatan layanan (AI003) dan kecemasan beban kognitif pada dua staf seniornya di jam sibuk (AI004).
+- Ketidakpastian yang Diwaspadai: Menyediakan panduan visual saja belum menjamin staf senior benar-benar nyaman mengoperasikannya di bawah tekanan; efektivitasnya harus diuji dulu di luar jam sibuk dan dilengkapi tombol kembali ke manual.
+
+2. Respons Konkret pada Skenario Uji Ulang (Mitigasi + Uji Kelayakan Nyata + Jalur Mundur):
+"Kekhawatiran Ibu soal dua staf senior sangat wajar—mereka ujung tombak pelayanan Ibu, jadi sistem tidak boleh membuat mereka panik di jam ramai. Karena itu, saya tidak akan langsung mengaktifkan sistem di jam sibuk hanya bermodal penjelasan.
+
+Kita bisa terapkan 3 lapisan kemudahan sekaligus **tes kelayakan wajib** sebelum masuk jam sibuk:
+1. **Tampilan 1-Tombol & Kartu Panduan 1 Halaman:** Di layar staf hanya muncul nama pelanggan, ringkasan 1 baris, dan satu tombol besar *'Ambil Alih'*, didampingi kartu panduan bergambar 3 langkah yang ditempel di dekat kasir.
+2. **Simulasi *Dry-Run* 10 Menit di Jam Sepi (Dengan Kriteria Lulus):** Sebelum dipakai ke pelanggan asli, kita latih dua staf senior dengan 3 skenario tes (1 pertanyaan menu rutin, 1 pesanan kustom yang dialihkan, 1 keluhan). Kita baru lanjut ke uji coba jam sibuk **hanya jika** kedua staf bisa menekan *'Ambil Alih'* dan membalas 3 skenario tes tersebut dengan nyaman tanpa bingung dan tanpa dibantu terus-menerus.
+3. **Pendampingan *Standby* & Tombol Jeda Instan (*Manual Fallback*):** Pada hari pertama uji coba terbatas, saya siap mendampingi *standby*, dan Ibu/staf memegang satu tombol *'Matikan Otomatis'* yang kapan saja bisa ditekan jika staf merasa tidak nyaman—langsung kembali 100% ke cara manual tanpa mengganggu WhatsApp biasa.
+
+Apakah syarat lulus *dry-run* 3 skenario di jam sepi dan tombol jeda instan ini sudah cukup aman menurut Ibu untuk kita jadwalkan bersama dua staf senior?"
 
 **[Tahap F & G: Evaluasi Akhir dan Konfirmasi]**
 
 **AI005 (Simulator):**
-Elsa: "Pendampingan dengan tombol 1-klik dan kartu panduan visual di dekat kasir itu ide yang luar biasa, Mas Ammar!... Baik, mari kita jadwalkan uji coba skala kecil ini bersama tim minggu ini!"
+Elsa: "Adanya tes *dry-run* 3 skenario di jam sepi dan tombol 'Matikan Otomatis' kapan saja itu membuat saya jauh lebih tenang, Mas Ammar—jadi staf senior saya tidak dijadikan kelinci percobaan di jam ramai. Baik, kita jadwalkan sesi *dry-run* 10 menit bersama dua staf saya di jam sepi minggu ini, dan baru lanjut uji coba kalau mereka memang nyaman."
 --- Tahap F & G: Hasil/Refleksi dan Konfirmasi ---
 Pertanyaan Refleksi Akhir:
-1. Perubahan SWOT & ASK...
-2. Pencapaian & Lesson Learned...
-3. Tindak Lanjut Konkret...
+1. Perubahan SWOT & ASK apa yang teramati dalam simulasi, dan apa batas pembuktiannya?
+2. Apa *lesson learned* utama Anda, bagaimana transfernya ke klien/situasi berbeda, dan apa batas penerapannya?
+3. Apa tindak lanjut konkret dan konfirmasi data laporan Anda?
 
 **U006 (Mahasiswa):**
 Tahap F & G: Hasil/Refleksi dan Konfirmasi Data (Kasus 3a)
-1. Perubahan Status SWOT & ASK (Penilaian Akhir Elsa)
-- Relasional & SWOT: Rasa Aman & Kepercayaan meningkat drastis... Sinergi otomatisasi AI dgn operasional usaha.
-- Elemen ASK: Attitude optimis & siap pilot run; Knowledge paham AI sbg asisten back-office; Skill percaya diri memandu staf senior.
-2. Pencapaian & Lesson Learned: Kunci penawaran AI ke UMKM adalah Validasi Kekhawatiran (Empathy First) & Jaminan Kemudahan Eksekusi Lapangan (Simplicity & Support)...
-3. Tindak Lanjut Konkret & Cara Evaluasi: Low-Risk Demo Package & evaluasi 7 hari dgn 3 metrik utama.
-Konfirmasi Data Laporan Sesi 3a: Data sudah benar dan terkonfirmasi...
+
+1. Perubahan Status SWOT & ASK (Membedakan Bukti Simulasi vs. Hasil Lapangan):
+- **Relasional & SWOT:** Dalam simulasi, sikap Elsa bergeser dari khawatir perubahan akan menyulitkan (AI002) menjadi bersedia menjadwalkan *dry-run* bersyarat bersama staf senior (AI005).
+- **Elemen ASK (menjaga batas bukti):**
+  - *Attitude:* Teramati peningkatan keterbukaan dan rasa aman Elsa dalam dialog setelah kekhawatirannya divalidasi dan tidak diberi janji angka spekulatif.
+  - *Knowledge:* Elsa memahami batas antara balasan rutin dan *human handoff* serta syarat lulus *dry-run* sebelum dipakai di jam sibuk.
+  - *Skill:* Kesepakatan *dry-run* di AI005 **belum** membuktikan bahwa dua staf senior benar-benar mampu mengoperasikan sistem dengan lancar di lapangan; hal itu baru teruji saat *dry-run* dan *pilot* nyata dilaksanakan.
+
+2. *Lesson Learned*, Transfer Lintas Orang/Situasi, dan Batas Penerapan:
+- **Episode & Pelajaran Utama:** Dari U003 (menggali alur sebelum menawar), U004 (menahan diri untuk tidak mengklaim angka efisiensi tanpa baseline dan membatasi wewenang AI), hingga U005 (menambahkan syarat lulus *dry-run* 3 skenario dan tombol kembali manual), saya belajar bahwa bagi pengelola usaha yang mengutamakan kehangatan layanan, kejujuran batas teknologi dan jaminan keselamatan operasional (*rollback*) jauh lebih membangun kepercayaan daripada klaim efisiensi tinggi.
+- **Transfer ke Orang & Situasi Berbeda:**
+  - *Orang berbeda:* Pendekatan bertahap dan empatis ini tepat untuk pemilik usaha berorientasi layanan dan kenyamanan staf seperti Elsa. Sebaliknya, bila menghadapi pengelola usaha yang sangat pragmatis dan diburu waktu (seperti profil pelaksana lapangan cepat), pembukaan harus jauh lebih ringkas dan langsung menyorot titik hemat waktu terukur sebelum masuk ke detail mekanisme—meski tetap tanpa janji tanpa baseline.
+  - *Situasi berbeda (implementasi sistem internal kampus/organisasi):* Pola *dry-run* bersyarat di jam sepi dan mekanisme *manual fallback* dapat ditransfer saat memperkenalkan alat digital baru ke panitia atau pengguna non-teknis.
+- **Batas Penerapan:** Solusi otomatisasi chat tetap tidak tepat diterapkan apabila sebagian besar transaksi usaha bersifat konsultatif/kustom (bukan pertanyaan rutin) atau volume chat hariannya terlalu kecil sehingga biaya belajar staf lebih besar dari manfaatnya. Selain itu, bukti simulasi teks ini tidak menguji akurasi model AI aktual, kenyamanan nyata staf senior, maupun komunikasi lisan/nonverbal.
+
+3. Tindak Lanjut Konkret & Evaluasi:
+- Menjalankan *dry-run* 10 menit (3 skenario) di jam sepi bersama dua staf senior dan mencatat hasil lulus/tidaknya; jika lulus, baru masuk uji coba terbatas 3–5 hari untuk mengukur data baseline vs. sesudah (proporsi pertanyaan rutin, waktu respons, dan umpan balik staf).
+
+Konfirmasi Data Laporan Sesi 3a:
+Data identitas dan transkrip Sesi 3a sudah benar dan lengkap.
 
 # D) Hasil, Evaluasi, dan Refleksi
 
 ## Hasil tujuan dan perubahan SWOT/ASK
 
-*Tujuan asesmen tercapai sepenuhnya. Klien yang awalnya ragu dan defensif berhasil diubah menjadi mitra yang antusias menyetujui uji coba skala kecil (pilot run) minggu ini.*
+*Tujuan asesmen tercapai dalam konteks simulasi teks: kebutuhan operasional diverifikasi, batas otomatisasi disampaikan jujur tanpa overclaim, dan kesepakatan *dry-run* bersyarat beserta *manual fallback* disetujui.*
 
-| Unsur | Awal | Akhir | Bukti giliran | Jenis bukti dan batas |
+| Unsur | Awal | Akhir (dalam Simulasi) | Bukti giliran | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Kesimpulan SWOT | Merasa terancam perubahan sistem (*Threat*), ragu staf mampu. | Merasa tenang (*Strength*), melihat efisiensi jam sibuk (*Opportunity*). | U004, U006 | Laporan simulasi & refleksi. |
-| Attitude | Skeptis, cemas akan hilangnya *personal touch* & kebingungan staf. | Optimis, kooperatif, dan siap berkomitmen menjalankan *pilot run*. | U003 → U005 | Bukti perubahan tuturan Elsa. |
-| Knowledge | Menganggap AI rumit, kaku seperti robot, dan memutus alur manusia. | Memahami fungsi AI sebagai *back-office support* & mekanisme *human handoff*. | U004 | Penjelasan arsitektur sistem. |
-| Skill | Bingung mengarahkan staf senior mengoperasikan sistem baru. | Mampu memandu staf menggunakan *Dashboard 1-Klik* & *Cheatsheet*. | U005 | Solusi uji ulang yang disetujui. |
+| Kesimpulan SWOT | Khawatir perubahan menyulitkan pelanggan & staf senior. | Bersedia menguji kelayakan secara aman lewat *dry-run* 3 skenario & tombol jeda. | U004, U005 | Kesepakatan simulasi; hasil uji lapangan belum terjadi. |
+| Attitude | Defensif dan cemas perubahan merusak kenyamanan layanan. | Terbuka menjadwalkan *dry-run* bersyarat di jam sepi. | AI002 → AI005 | Perubahan tuturan Elsa dalam simulasi. |
+| Knowledge | Belum mengetahui cara menjaga keramahan pesan & alur *handoff*. | Memahami batas balasan rutin, mekanisme *human handoff*, dan kriteria lulus *dry-run*. | U004, U005 | Penjelasan & konfirmasi dalam dialog. |
+| Skill | Khawatir staf senior panik di jam sibuk. | Menyetujui prosedur *dry-run* 3 skenario sebelum aktivasi. | AI005 | Komitmen simulasi; **belum** bukti kecakapan nyata staf senior. |
 
 ## Evaluasi stimulus–respons dan diagnosis profil
 
 | Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons | Perubahan ASK/SWOT | Adaptasi |
 |---|---|---|---|---|---|
-| Pembuka (U003) | Elsa khawatir orang lain justru kesulitan kalau sistem diubah. | Validasi kepedulian Elsa & paparkan prinsip "teknologi tak terlihat". | Elsa terbuka menceritakan jam sibuk (11-13 & 16-19) & kendala staf. | A: Defensivitas luluh krn kecemasan divalidasi. | Menggali detail penumpukan *chat* di jam sibuk. |
-| Solution Pitch (U004) | Elsa penasaran cara menjaga pesan tetap ramah & alur pengalihan. | Paparkan 2 alur: Gaya ramah personal & *Human Handoff* otomatis + Demo 5 mnt. | Elsa setuju peragaan 5 menit & bahas *pilot project*. | K: Memahami cara kerja AI yang aman dan ramah. | Menawarkan *low-risk demo* 5 menit. |
-| Uji Ulang (U005) | Elsa khawatir staf senior bingung mengoperasikan sistem baru. | Solusi 3 tingkat: *Dashboard 1-klik*, *Cheatsheet* visual, & pendampingan *live*. | Elsa sangat tenang & sepakat jadwalkan *pilot run* minggu ini. | S: Keyakinan eksekusi lapangan meningkat drastis. | Mengamankan kesepakatan *Action*. |
+| Pembuka (U003) | Elsa khawatir perubahan menyulitkan orang lain (AI002). | Memvalidasi kepedulian Elsa, menegaskan pelanggan tetap memakai WA biasa, dan menggali jam sibuk serta kekhawatiran spesifik. | Elsa terbuka menjelaskan jam sibuk (11–13 & 16–19), jenis pertanyaan berulang, serta menanyakan keramahan pesan & alur *handoff*. | A: Keterbukaan meningkat sehingga konteks nyata terungkap. | Mengoreksi dugaan awal (fokus pada keramahan & *handoff*, bukan sekadar instalasi). |
+| Solution Pitch (U004) | Elsa mempertanyakan keramahan pesan otomatis dan pengalihan kasus khusus (AI003). | Menjelaskan kurasi bahasa + batas AI tidak mengarang jawaban + *human handoff*, mengakui belum ada baseline persentase, dan menawarkan demo 5 menit dengan 5 contoh asli. | Elsa mengapresiasi kejujuran tanpa angka muluk dan menyetujui demo 5 menit. | K/A: Kepercayaan naik karena klaim proporsional dan berbatas. | Menghindari klaim persentase spekulatif; mengarahkan ke bukti demo nyata. |
+| Uji Ulang (U005) | Hambatan baru: dua staf senior tidak terbiasa aplikasi baru & dikhawatirkan panik di jam sibuk. | Menyusun tampilan 1-tombol + kartu 1 halaman + **syarat lulus *dry-run* 3 skenario di jam sepi** + pendampingan *standby* & tombol *'Matikan Otomatis'*. | Elsa merasa aman karena staf tidak diuji langsung di jam ramai, dan menyepakati jadwal *dry-run* bersyarat. | S/Relasi: Risiko operasional dimitigasi dengan uji dan jalur mundur jelas. | Memastikan hasil pelatihan diuji dulu sebelum aktivasi nyata. |
 
 ## Pengaruh pesan personal dan kualitas relasi
 
 | Episode/ID | Pesan personal/kepedulian | Respons yang teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
 |---|---|---|---|---|
-| U003 | "Kekhawatiran Ibu Elsa sangat bisa saya pahami dan justru menunjukkan betapa Ibu sangat peduli..." | Elsa: *"Terima kasih ya sudah memahami kekhawatiran saya, Mas Ammar."* | Rendah → Tinggi (Rasa terancam berubah jadi keterbukaan). | Mendorong Elsa menceritakan *bottleneck* jam sibuk. |
-| U005 | "Ibu Elsa tenang saja, kekhawatiran Ibu sangat wajar... Kami sediakan pendampingan live di hari pertama..." | Elsa: *"Pendampingan dengan tombol 1-klik... itu ide luar biasa... saya merasa sangat tenang."* | Sedang → Sangat Tinggi (*Trust* penuh pada jaminan layanan). | Mengubah kekhawatiran operasional menjadi komitmen uji coba. |
+| U003 & U004 | *"Kalau teknologi malah menyulitkan pelanggan atau membebani staf, lebih baik jangan dipaksakan... Saya belum bisa menjanjikan berapa persen chat yang pasti teratasi otomatis sebelum kita melihat sampel riwayat chat harian Ibu."* | Elsa: *"Saya menghargai kejujuran Mas Ammar yang tidak langsung menjanjikan angka muluk..."* | Rendah → Tinggi (merasa dihormati dan tidak dijual janji kosong). | Mendorong kesediaan mencoba demo 5 menit dalam simulasi. |
+| U005 | *"Kita baru lanjut ke uji coba jam sibuk hanya jika kedua staf bisa menekan 'Ambil Alih'... dan Ibu/staf memegang satu tombol 'Matikan Otomatis'."* | Elsa: *"Membuat saya jauh lebih tenang... jadi staf senior saya tidak dijadikan kelinci percobaan."* | Sedang → Tinggi (kendali penuh tetap di tangan pemilik usaha). | Mengamankan kesepakatan *dry-run* bersyarat; adopsi nyata baru diuji di lapangan. |
 
 ## Uji ulang dan pembelajaran
 
-Pada skenario uji ulang (U005), Elsa memunculkan hambatan realitas lapangan mengenai keterbatasan kapasitas teknis staf seniornya. Mahasiswa merespons dengan adaptasi *Skill* dan *Knowledge* yang sangat taktis: alih-alih memberikan janji muluk atau panduan tebal, mahasiswa menyajikan solusi mitigasi bertingkat yang berfokus pada kemudahan pengguna (*user-friendly design*), yaitu *Dashboard 1-Klik*, *Cheatsheet* visual 1 halaman, serta pendampingan *live* di hari pertama. Hal ini secara efektif membongkar barikade kecemasan Elsa.
+Pada uji ulang (U005), Elsa memunculkan kekhawatiran operasional baru mengenai dua staf seniornya. Mahasiswa tidak hanya menawarkan panduan/pelatihan satu arah, melainkan menetapkan **gerbang pengujian (*dry-run* 3 skenario di jam sepi dengan kriteria lulus tanpa bantuan terus-menerus)** serta **tombol jeda instan (*manual fallback*)** agar staf tidak menanggung risiko di jam ramai.
 
 ## Penilaian enam dimensi
 
 | Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan |
 |---|---|---|---|
-| Tujuan dan konteks | 4 | U002: "Melakukan discovery call... meredakan keraguan... mengarahkan menuju kesepakatan uji coba..." | Indikator bisnis & komunikasi terdefinisi dengan sangat matang. |
-| Persepsi dan validasi profil/status | 4 | U003: "Kekhawatiran Ibu... justru menunjukkan betapa Ibu sangat peduli..." | Mengakui nilai kepedulian Elsa terhadap pelanggan & staf secara akurat. |
-| Pemilihan dan urutan repertoar | 4 | U004 & U005: "1. Gaya Bahasa Disesuaikan... 2. Alur Pengalihan... Dashboard 1-Klik..." | Urutan penjelasan bergerak dari konsep nilai, mekanisme, hingga mitigasi teknis. |
-| Eksekusi jelas, peduli dan konsisten | 4 | U003, U004, U005: "Ibu Elsa tenang saja... teknologi itu seharusnya mempermudah..." | Bahasa sangat santun, empati tinggi, profesional, dan menenangkan klien. |
-| Evaluasi dan adaptasi | 4 | U005: "Berikut 3 bentuk pendampingan dan panduan praktis... Tampilan 1-klik..." | Sangat responsif menyusun solusi mitigasi operasional staf senior di lapangan. |
-| Refleksi dan lesson learned | 4 | U006: "Kunci utamanya bukan pada kecanggihan jargon teknis, melainkan pada Validasi Kekhawatiran..." | *Lesson learned* sangat aplikatif dalam dunia penjualan & konsultasi teknologi. |
+| Tujuan dan konteks | 4 | U002 & U004: mengelola konflik efisiensi jam sibuk vs. kehangatan layanan, kenyamanan staf senior, dan kejujuran klaim tanpa baseline. | Konflik tujuan dan indikator bersyarat dikelola secara eksplisit dan realistis. |
+| Persepsi dan validasi profil/status | 4 | U004 & U005: mengoreksi dugaan awal setelah AI003 (fokus kehangatan & *handoff*, bukan instalasi) dan mengakui ketidakpastian proporsi chat rutin serta kesiapan staf sebelum diuji. | Menemukan dan mengoreksi dugaan keliru berbasis respons aktual dengan mempertimbangkan ketidakpastian. |
+| Pemilihan dan urutan repertoar | 4 | U003 (*discovery* & validasi) → U004 (batas AI + *handoff* + demo 5 contoh asli) → U005 (1-tombol + *dry-run* 3 skenario + tombol *manual fallback*). | Urutan sangat sesuai kesiapan klien dan luwes menambah mekanisme uji/mundur saat hambatan staf muncul. |
+| Eksekusi jelas, peduli dan konsisten | 4 | U003–U005: santun, bebas jargon, jujur tidak mengklaim persentase tanpa data, dan menyerahkan kendali penuh (syarat lulus & tombol jeda) kepada Elsa. | Konsisten menjaga kepedulian, akurasi klaim, dan penghormatan otonomi klien. |
+| Evaluasi dan adaptasi | 4 | U005: merespons kecemasan staf senior dengan kriteria lulus *dry-run* 3 skenario di jam sepi dan *manual fallback*, lalu mengecek kesesuaiannya dengan Elsa. | Menguji ulang dan memperbaiki pendekatan pada hambatan baru lengkap dengan kriteria verifikasi hasil. |
+| Refleksi dan lesson learned | 4 | U006: membatasi bukti simulasi (staf belum benar-benar teruji), membandingkan transfer ke klien pragmatis vs. berorientasi layanan serta organisasi kampus, dan mencatat kapan otomatisasi tidak layak diterapkan. | Refleksi proporsional tanpa overclaim, menunjukkan transfer lintas orang/situasi dan batas penerapannya. |
 
-*(Catatan: Penilaian di atas adalah usulan sistem (AI) berdasarkan observasi simulasi (skor 24/24). Nilai usulan: 100. Nilai akhir tetap mengacu pada moderasi Dosen Pengampu).*
+*(Catatan: Penilaian di atas adalah usulan sistem berdasarkan observasi simulasi. Nilai resmi tetap mengacu pada moderasi dan kalibrasi Dosen Pengampu).*
 
 ## Refleksi dan lesson learned mahasiswa
 
-Menghadapi Elsa (ISFJ fiktif) menuntut saya sebagai INTJ-T untuk menekan dorongan memaparkan kecanggihan fitur AI, dan beralih mengutamakan nilai kepedulian manusiawi: menjaga stabilitas staf senior dan kesinambungan sentuhan layanan personal lewat mekanisme human handoff.
-
-
-Pelajaran terbesar mahasiswa adalah bahwa **saat menawarkan solusi teknologi AI/TI kepada pengelola usaha tradisional, kunci utamanya bukan terletak pada kecanggihan jargon teknis, melainkan pada Validasi Kekhawatiran (*Empathy First*) dan Jaminan Kemudahan Eksekusi Lapangan (*Simplicity & Support*)**. Pemilik usaha sangat menjaga reputasi dan kenyamanan stafnya. Dengan memberikan skema uji coba bebas risiko (*no-risk pilot*), peragaan visual, dan mitigasi beban staf (sistem 1-klik), defensivitas klien akan luluh secara alami.
+Melalui episode U003–U005 bersama Elsa, saya belajar bahwa kredibilitas saat menawarkan solusi TI/AI ke pemilik usaha yang menjaga kualitas layanan justru lahir dari kejujuran batas sistem—tidak mengklaim persentase efisiensi sebelum mengukur data baseline—dan memberi kendali penuh melalui syarat lulus *dry-run* di jam sepi serta tombol kembali manual. Pendekatan empatis bertahap ini perlu disesuaikan bila menghadapi klien pragmatis yang diburu waktu (lebih ringkas di pembukaan, tetap jujur soal baseline), dan tetap memiliki batas jelas: otomatisasi tidak layak dipaksakan jika sebagian besar pesanan bersifat kustom atau volume chat terlalu rendah.
 
 ## Tindak lanjut dan batas bukti
 
-- **Langkah Konkret:** Menyusun skema penawaran berbasis *Low-Risk Demo Package* yang mencakup peragaan 5 menit, kartu panduan visual 1 halaman (*cheatsheet*), dan pendampingan *live* hari pertama untuk setiap penawaran solusi TI/AI ke klien non-teknis.
-- **Cara Evaluasi:** Mengukur keberhasilan *pilot project* selama 7 hari dengan 3 metrik utama: (1) Otomatisasi pertanyaan rutin >75%, (2) *Handoff response time* < 2 menit, dan (3) Tingkat kenyamanan staf senior melalui survei singkat pasca-simulasi.
-- **Batas Bukti:** Simulasi interaksi ini mendemonstrasikan keahlian konsultasi dan negosiasi solusi bisnis yang prima, namun efektivitas teknologinya tetap bergantung pada performa sistem AI dan adopsi riil staf di lapangan.
+- **Langkah Konkret:** Melaksanakan *dry-run* 10 menit (3 skenario) bersama dua staf senior di jam sepi; hanya jika lulus, lanjut ke uji coba terbatas 3–5 hari untuk mengukur data baseline vs. sesudah.
+- **Batas Bukti:** Simulasi teks ini membuktikan kemampuan *discovery*, komunikasi klaim yang jujur, dan perancangan mitigasi uji coba dalam dialog, tetapi tidak membuktikan performa sistem AI aktual, keberhasilan adopsi staf senior di lapangan, maupun performa lisan/nonverbal.
 
 ## Bobot dan nilai akhir UTS
 

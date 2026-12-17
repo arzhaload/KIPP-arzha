@@ -323,7 +323,10 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#alasan-berhenti-menggunakan-ai-why-we-stopped-using-ai-bab-14.11" id="toc-alasan-berhenti-menggunakan-ai-why-we-stopped-using-ai-bab-14.11" class="nav-link" data-scroll-target="#alasan-berhenti-menggunakan-ai-why-we-stopped-using-ai-bab-14.11">7. Alasan Berhenti Menggunakan AI (<em>Why We Stopped Using AI</em>) [Bab 14.11]</a></li>
   <li><a href="#pernyataan-transparansi-ai-resmi-ai-statement-lampiran-e.7" id="toc-pernyataan-transparansi-ai-resmi-ai-statement-lampiran-e.7" class="nav-link" data-scroll-target="#pernyataan-transparansi-ai-resmi-ai-statement-lampiran-e.7">8. Pernyataan Transparansi AI Resmi (<em>AI Statement</em>) [Lampiran E.7]</a></li>
   </ul></li>
-  <li><a href="#analisis-komunikasi" id="toc-analisis-komunikasi" class="nav-link" data-scroll-target="#analisis-komunikasi">Analisis komunikasi</a></li>
+  <li><a href="#analisis-komunikasi" id="toc-analisis-komunikasi" class="nav-link" data-scroll-target="#analisis-komunikasi">Analisis komunikasi</a>
+  <ul class="collapse">
+  <li><a href="#pendalaman-prinsip-alternatif-konteks-dan-batas-bukti" id="toc-pendalaman-prinsip-alternatif-konteks-dan-batas-bukti" class="nav-link" data-scroll-target="#pendalaman-prinsip-alternatif-konteks-dan-batas-bukti">Pendalaman Prinsip, Alternatif Konteks, dan Batas Bukti</a></li>
+  </ul></li>
   <li><a href="#feedback-dan-tindak-lanjut" id="toc-feedback-dan-tindak-lanjut" class="nav-link" data-scroll-target="#feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</a></li>
   <li><a href="#self-assessment" id="toc-self-assessment" class="nav-link" data-scroll-target="#self-assessment">Self-assessment</a>
   <ul class="collapse">
@@ -380,6 +383,7 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="konteks-performance" class="level2">
 <h2 class="anchored" data-anchor-id="konteks-performance">Konteks performance</h2>
+<p><strong>Status bukti:</strong> Skenario simulasi / kasus fiktif (disusun untuk melatih prinsip peran kopilot AI, matriks lampu lalu lintas risiko, dan <em>bounded prompting</em> Bab 14; bukan audit operasional lapangan empiris).</p>
 <p><strong>Tanggal dan setting:</strong> Rabu, 26 Agustus 2026, pukul 13.00–15.30 WIB. Perancangan dan audit sistem komunikasi termediasi AI bertempat di Laboratorium Rekayasa Perangkat Lunak STI ITB dan selasar Kantin GKU Jatinangor. Fokus kegiatan adalah menyusun <em>Panduan Komunikasi Operasional &amp; Penanganan Keluhan Publik</em> (FAQ publik, panduan respon keluhan kasir, dan protokol eskalasi insiden) pasca-evaluasi uji coba sistem antrean.</p>
 <p><strong>Persons, Characters, Objective, dan State:</strong> * <strong>Komunikator / Arsitek Pesan:</strong> Ammar Zharif Fakhrudin (NIM 18225007), mahasiswa STI ITB yang bertindak sebagai <em>Human Communication Architect</em>, bertanggung jawab penuh atas kebenaran fakta dan integritas etis pesan. * <strong>Mitra Terdampak:</strong> Ibu Titin (Kios Soto) dan Pak Bambang (Sarpras K3L), pemilik otoritas sah operasional dan tata kelola gedung kampus. * <strong>Penerima Manfaat / Publik:</strong> Mahasiswa konsumen kantin yang menyampaikan 18 lembar formulir masukan, pertanyaan, dan keluhan anonim di kotak saran selasar. * <strong>Objective:</strong> Memanfaatkan AI (Gemini) sebagai <em>Kopilot Teknis</em> untuk memilah pola masukan anonim dan merapikan draf teks FAQ, sembari menegakkan batasan mutlak (<em>red lines</em>) bahwa AI <strong>dilarang menyentuh penanganan konflik personal, permohonan maaf, atau keputusan wewenang fasilitas</strong> [Bab 14.1, 14.6]. * <strong>State Awal:</strong> Risiko <em>AI creep</em>—godaan awal untuk menyerahkan seluruh perumusan jawaban keluhan kepada chatbot otomatis demi efisiensi waktu, yang berisiko menghasilkan respons dingin, halusinasi kebijakan kampus, dan merusak relasi saling percaya dengan pedagang.</p>
 <hr>
@@ -669,7 +673,16 @@ AI tidak diizinkan membuat evaluasi apakah Kios Soto <em>“berkinerja baik atau
 </tr>
 </tbody>
 </table>
+<section id="pendalaman-prinsip-alternatif-konteks-dan-batas-bukti" class="level3">
+<h3 class="anchored" data-anchor-id="pendalaman-prinsip-alternatif-konteks-dan-batas-bukti">Pendalaman Prinsip, Alternatif Konteks, dan Batas Bukti</h3>
+<ul>
+<li><strong>Ketepatan konsep &amp; batasnya:</strong> Model <em>AI sebagai Kopilot</em> menempatkan AI pada fungsi bantu (ekstraksi pola, draf struktur, perapian ejaan — zona hijau/kuning), sementara verifikasi fakta, empati relasional, dan keputusan etis/hukum (zona merah) tetap 100% tanggung jawab manusia. Batasnya: <em>bounded prompt</em> mengurangi risiko halusinasi, tetapi <strong>tidak pernah</strong> menghilangkan kewajiban verifikasi manusia baris-per-baris.</li>
+<li><strong>Kondisi berlaku, pengecualian &amp; konsekuensi:</strong> Matriks lampu lalu lintas risiko dan audit revisi manusia sangat krusial saat materi menyangkut aturan publik, biaya, atau pihak rentan (seperti pedagang kantin). Pengecualiannya: untuk draf internal berisiko sangat rendah (misalnya <em>brainstorming</em> pribadi yang tidak dipublikasikan), prosedur <em>Final Gate</em> formal bisa disederhanakan; sebaliknya, meloloskan keluaran AI mentah ke ruang publik berkonsekuensi menimbulkan disinformasi, konflik sosial, atau pelanggaran etika.</li>
+<li><strong>Perbandingan alternatif pada konteks berbeda:</strong> Dibandingkan dengan alternatif otomatisasi penuh (<em>chatbot</em> keluhan otomatis 24 jam) yang memutus sentuhan manusia, pendekatan kopilot berpagar (AI menyusun draf FAQ tertulis yang diaudit manusia, sementara keluhan tetap ditangani manusia) jauh lebih aman bagi relasi pedagang–mahasiswa. Namun pada layanan informasi statis berskala ribuan kueri berulang per jam (misalnya cek jadwal kereta/status tiket baku), alternatif sistem otomatis berbasis basis data terverifikasi (bukan generatif bebas) lebih sesuai selama tetap memiliki jalur eskalasi ke manusia.</li>
+<li><strong>Kekuatan, batas bukti &amp; ketidakpastian:</strong> Skenario simulasi ini mendemonstrasikan identifikasi 3 jenis halusinasi kritis (jam buka, pencatutan rektorat, denda sepihak) dan penegakan <em>Final Gate</em>. Batasnya: hasil ini berasal dari skenario simulasi terkendali; dalam penggunaan nyata, variasi <em>prompt</em> dan pembaruan model AI tetap membawa ketidakpastian perilaku sehingga audit manusia harus dilakukan berulang di setiap keluaran baru.</li>
+</ul>
 <hr>
+</section>
 </section>
 <section id="feedback-dan-tindak-lanjut" class="level2">
 <h2 class="anchored" data-anchor-id="feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</h2>

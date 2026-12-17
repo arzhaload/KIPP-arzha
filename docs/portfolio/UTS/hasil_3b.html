@@ -409,13 +409,14 @@ ul.task-list li input[type="checkbox"] {
 <section id="kasus-dan-tujuan-tindakan" class="level2">
 <h2 class="anchored" data-anchor-id="kasus-dan-tujuan-tindakan">Kasus dan tujuan tindakan</h2>
 <ul>
-<li><strong>Konteks Kasus:</strong> Fajar adalah seorang pengelola usaha yang sangat pragmatis dan berorientasi pada hasil cepat. Ia menghadapi penumpukan pesan dan pesanan tercecer, namun sangat menghargai waktu dan enggan mendengarkan penjelasan teoritis yang panjang atau prosedur baru yang rumit.</li>
-<li><strong>Tujuan Tindakan:</strong> Menyampaikan nilai efisiensi solusi TI/AI secara ringkas (<em>impact-first communication</em>) tanpa jargon teknis, serta mengamankan kesepakatan uji coba langsung (<em>live pilot</em> 3 hari) yang minim prosedur dan bebas komitmen rumit.</li>
-<li><strong>Indikator Keberhasilan:</strong>
+<li><strong>Konteks Kasus:</strong> Fajar adalah pengelola usaha yang sangat pragmatis, berorientasi hasil cepat, dan tidak menyukai penjelasan panjang atau prosedur rumit. Ia mengalami penumpukan chat pesanan yang masih direkap manual, tetapi juga menuntut keandalan lapangan jika ada <em>typo</em> atau perubahan pesanan mendadak.</li>
+<li><strong>Pengelolaan Konflik Tujuan:</strong> Ada ketegangan antara menyampaikan nilai efisiensi secara sangat ringkas (<em>impact-first</em>) agar tidak membuang waktu Fajar vs.&nbsp;menjaga kejujuran teknis dan akurasi klaim (tidak menjanjikan “0 detik”, “nol kesalahan”, atau “dijamin aman” sebelum mengukur baseline dan menguji data chat aslinya).</li>
+<li><strong>Tujuan Tindakan:</strong> Menyampaikan nilai praktis rekap pesanan otomatis secara ringkas dan berbasis bukti terukur, memverifikasi baseline waktu/kendala aktual Fajar, serta menyepakati demo 1 menit dan uji coba paralel 3 hari (<em>shadow/pilot run</em>) dengan kriteria keberhasilan dan batas penghentian yang objektif.</li>
+<li><strong>Indikator Keberhasilan Operasional (dan Penyesuaiannya):</strong>
 <ol type="1">
-<li>Fajar menyetujui demonstrasi singkat (<em>live demo</em>) berdurasi di bawah 3 menit tanpa memotong pembicaraan.</li>
-<li>Fajar menyetujui uji coba gratis 3 hari tanpa perlu menginstal aplikasi baru atau mengisi formulir administrasi yang panjang.</li>
-<li>Terbukti adanya potensi pemangkasan waktu rekapitulasi pesanan harian secara instan (dari 2 jam menjadi 0 detik).</li>
+<li>Fajar menyetujui demo singkat 1 menit dengan sampel chat nyata dan mengonfirmasi baseline waktu rekap harian serta jenis kendala terbesarnya.</li>
+<li>Fajar memahami mekanisme kontrol kesalahan (konfirmasi pelanggan, penanda ragu, <em>override</em> 1-klik) sekaligus batas realistisnya (kasus <em>typo</em> ekstrem tetap butuh verifikasi cepat manusia).</li>
+<li>Disepakati uji coba paralel 3 hari gratis tanpa instalasi rumit dengan metrik terukur (waktu rekap sebelum vs.&nbsp;sesudah, jumlah kasus <em>flag</em> kuning, dan syarat berhenti segera bila memperlambat dapur).</li>
 </ol></li>
 </ul>
 </section>
@@ -439,37 +440,37 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>SWOT subjektif</td>
-<td>Kekuatan: Komunikasi lugas, pragmatis, &amp; <em>impact-oriented</em>.<br>Kelemahan: Risiko penolakan instan jika terlalu bertele-tele.<br>Peluang: Pemangkasan 2 jam waktu operasional harian Fajar.<br>Ancaman: Penolakan jika solusi dianggap menambah beban baru (<em>overhead</em>).</td>
+<td>Kekuatan: Komunikasi lugas, ringkas, dan fokus pada hasil operasional.<br>Kelemahan: Risiko tergoda membuat janji angka terlalu ekstrem demi menarik perhatian klien yang tidak sabar.<br>Peluang: Demo 1 menit &amp; uji paralel 3 hari sesuai ritme pragmatis Fajar.<br>Ancaman: Penolakan instan jika bertele-tele, atau kehilangan kepercayaan bila janji gagal saat diuji pada chat <em>typo</em>.</td>
 <td>U002</td>
 <td>Laporan Diri</td>
 </tr>
 <tr class="even">
 <td>Attitude</td>
-<td>Pragmatis, tangkas, menghargai waktu klien, dan berfokus pada hasil kuantitatif (<em>result-driven</em>).</td>
+<td>Pragmatis, menghargai waktu klien, dan disiplin menjaga akurasi klaim tanpa melebih-lebihkan.</td>
 <td>U002</td>
 <td>Laporan Diri</td>
 </tr>
 <tr class="odd">
 <td>Knowledge</td>
-<td>Paham arsitektur otomatisasi <em>chat</em>, <em>auto-flagging</em>, dan mekanisme <em>1-click manual override</em>.</td>
+<td>Memahami mekanisme rekap chat otomatis, <em>auto-flagging</em>, dan <em>manual override</em>, namun belum mengetahui baseline waktu rekap maupun pola bahasa pelanggan Fajar.</td>
 <td>U002</td>
 <td>Laporan Diri</td>
 </tr>
 <tr class="even">
 <td>Skill</td>
-<td>Mampu melakukan <em>impact-first pitch</em>, <em>2-minute live demo</em>, dan perancangan <em>fallback system</em> di lapangan.</td>
+<td>Mampu menyusun <em>pitch</em> ringkas, memverifikasi baseline dalam 1 pertanyaan cepat, dan merancang uji paralel berisiko rendah.</td>
 <td>U002</td>
 <td>Laporan Diri</td>
 </tr>
 <tr class="odd">
 <td>Preferensi/MBTI</td>
-<td>INTJ-T (Laporan diri mahasiswa: analitis dan terbiasa dengan perencanaan menyeluruh)</td>
+<td>INTJ-T (Laporan diri mahasiswa: analitis, perlu menahan penjelasan arsitektur panjang agar sesuai ritme praktisi lapangan).</td>
 <td>U002</td>
 <td>Laporan Diri</td>
 </tr>
 <tr class="even">
 <td>Karakter, peran, kultur/ko-kultur</td>
-<td>Mahasiswa penyedia solusi TI yang adaptif, komunikatif, dan responsif terhadap dinamika lapangan.</td>
+<td>Mahasiswa penyedia solusi TI yang menyeimbangkan ketangkasan komunikasi dengan integritas verifikasi data.</td>
 <td>U002</td>
 <td>Laporan Diri</td>
 </tr>
@@ -498,38 +499,38 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Target</td>
-<td>Mengadopsi rekap otomatis &amp; efisiensi waktu operasional.</td>
-<td>A: Menghargai waktu &amp; hilangkan basa-basi.</td>
-<td>Pertanyaan <em>impact-first</em> (2 jam jd 0 detik).</td>
-<td>Persetujuan peragaan 1 menit.</td>
+<td>Menyepakati demo 1 menit &amp; uji paralel 3 hari dengan metrik terukur dan bebas klaim berlebihan.</td>
+<td>A: Menghargai waktu tanpa mengorbankan kejujuran.</td>
+<td>Pembukaan ringkas 3 poin manfaat terukur + 1 pertanyaan cepat cek baseline.</td>
+<td>Fajar setuju demo 1 menit &amp; menyebut baseline-nya.</td>
 </tr>
 <tr class="even">
 <td>Attention</td>
-<td>Tidak sabar &amp; menuntut manfaat langsung (<em>Threat</em>).</td>
-<td>K: Penjelasan 3 poin instan tanpa jargon.</td>
-<td>Paparan 3 manfaat: Rekap otomatis, 0 tercecer, &amp; <em>plug-and-play</em>.</td>
-<td>Antusiasme mendengarkan demo.</td>
+<td>Tidak sabar dan memotong basa-basi.</td>
+<td>A: Langsung ke inti masalah operasional dalam &lt; 30 detik baca.</td>
+<td>Menghilangkan teori dan langsung menawarkan bukti visual 1 menit.</td>
+<td>Fajar memberi waktu untuk demo 1 menit.</td>
 </tr>
 <tr class="odd">
 <td>Interest</td>
-<td>Setuju peragaan 1 menit.</td>
-<td>K/S: Peragaan <em>black-box approach</em> (langsung ke hasil).</td>
-<td>Tampilan rekapan otomatis dari <em>chat</em> contoh.</td>
-<td>Minat lanjut ke pembahasan keandalan.</td>
+<td>Ingin tahu apakah sistem benar-benar mengurangi ketik ulang manual.</td>
+<td>K: Fokus ke keluaran nyata dari contoh chat tokonya sendiri.</td>
+<td>Demo 1 menit memakai contoh chat nyata, bukan angka hipotetis.</td>
+<td>Fajar menguji keandalan kasus lapangan (<em>typo</em>/ubah pesanan).</td>
 </tr>
 <tr class="even">
 <td>Desire</td>
-<td>Khawatir <em>typo</em> parah &amp; pesanan berubah di jalan.</td>
-<td>S: <em>Sistem Kontrol 3 Lapis</em> (<em>Verifikasi</em>, <em>Lampu Kuning</em>, <em>Override 1-Klik</em>).</td>
-<td>Penjelasan <em>auto-flagging</em> &amp; tombol <em>edit/batal</em> 1-klik.</td>
-<td>Rasa aman &amp; persetujuan uji coba 3 hari.</td>
+<td>Khawatir <em>typo</em> dan perubahan mendadak bikin kacau dapur.</td>
+<td>S: Sistem kontrol 3 lapis + pengakuan jujur batas otomatisasi.</td>
+<td>Konfirmasi 1-pesan, <em>auto-flagging</em> kuning, <em>override</em> 1-klik, &amp; uji paralel 3 hari.</td>
+<td>Fajar melihat kontrol realistis &amp; bebas risiko operasional.</td>
 </tr>
 <tr class="odd">
 <td>Action</td>
-<td>Siap eksekusi uji coba gratis 3 hari mulai besok.</td>
-<td>S: Pengaktifan sistem <em>plug-and-play</em>.</td>
-<td>Penjadwalan <em>pilot run</em> 3 hari tanpa administrasi.</td>
-<td>Kesepakatan eksekusi <em>pilot run</em>.</td>
+<td>Siap memulai uji coba paralel 3 hari dengan syarat evaluasi jelas.</td>
+<td>S: Menyepakati metrik ukur &amp; tombol berhenti jika tidak cocok.</td>
+<td>Mengukur waktu rekap baseline vs.&nbsp;uji coba &amp; jumlah salah baca <em>typo</em>.</td>
+<td>Kesepakatan eksplisit uji paralel 3 hari bersyarat.</td>
 </tr>
 </tbody>
 </table>
@@ -539,23 +540,94 @@ ul.task-list li input[type="checkbox"] {
 <h1>C) Skrip Percakapan</h1>
 <p><strong>[Tahap A: Identifikasi]</strong></p>
 <p><strong>U001 (Mahasiswa):</strong> Ammar Zharif Fakhrudin 18225007 II2100 Komunikasi Interpersonal dan Publik K-01 14 Oktober 2026 teks</p>
-<p><strong>AI001 (Simulator):</strong> Data identitas Anda untuk Sesi 3b terkonfirmasi. — Tahap B: Kasus dan Tujuan — Brief Kasus 3b (Kasus 3: Menawarkan Solusi TI dan AI — Target: Fajar)… Silakan lengkapi perencanaan Anda dengan menjawab tiga pertanyaan…</p>
+<p><strong>AI001 (Simulator):</strong> Data identitas Anda untuk Sesi 3b terkonfirmasi. — Tahap B: Kasus dan Tujuan — Brief Kasus 3b (Kasus 3: Menawarkan Solusi TI dan AI — Target: Fajar): Fajar adalah pengelola usaha yang sangat pragmatis, berorientasi hasil cepat, dan tidak punya banyak waktu untuk penjelasan panjang. Silakan lengkapi perencanaan Anda: (1) Tujuan &amp; indikator keberhasilan, (2) Dugaan profil target Fajar, dan (3) Rencana awal TAIDA.</p>
 <p><strong>[Tahap B: Rencana dan Diagnosis]</strong></p>
-<p><strong>U002 (Mahasiswa):</strong> Tahap B: Kasus dan Tujuan (Kasus 3b) 1. Tujuan &amp; Indikator Keberhasilan… 2. Dugaan Profil Target — Fajar (Status Awal)… 3. Rencana Awal (TAIDA)…</p>
+<p><strong>U002 (Mahasiswa):</strong> Tahap B: Kasus dan Tujuan (Kasus 3b)</p>
+<ol type="1">
+<li>Tujuan, Konflik Tujuan, dan Indikator Keberhasilan:</li>
+</ol>
+<ul>
+<li>Konflik Tujuan: Di satu sisi Fajar menuntut paparan sangat singkat langsung ke manfaat; di sisi lain saya tidak boleh mengarang angka penghematan (“0 detik” atau “nol salah”) tanpa memeriksa baseline usahanya terlebih dahulu.</li>
+<li>Tujuan Tindakan: Menyampaikan manfaat praktis secara lugas dalam 3 poin singkat, memverifikasi baseline waktu rekap Fajar, dan mengamankan kesepakatan demo 1 menit serta uji coba paralel 3 hari dengan kriteria evaluasi jelas.</li>
+<li>Indikator Keberhasilan: (a) Fajar menyetujui demo 1 menit tanpa memotong dan mengonfirmasi baseline waktu rekap/kendalanya; (b) Fajar memahami batas otomatisasi dan mekanisme kontrol kesalahan lapangan; (c) Disepakati uji coba paralel 3 hari gratis dengan kriteria ukur dan syarat penghentian yang jelas.</li>
+</ul>
+<ol start="2" type="1">
+<li>Dugaan Profil Target — Fajar (Status Awal, masih dugaan sementara):</li>
+</ol>
+<ul>
+<li>Dugaan SWOT/ASK: Dugaan awal saya, Fajar terutama peduli pada pemangkasan waktu rekap harian dan tidak mau ribet instalasi (<em>Attitude</em> pragmatis, <em>Threat</em> buang waktu). Namun saya belum tahu pasti berapa lama waktu rekap aktualnya per hari dan risiko kesalahan lapangan apa yang paling ia takutkan, sehingga saya harus memverifikasinya secara ringkas.</li>
+</ul>
+<ol start="3" type="1">
+<li>Rencana Awal (TAIDA):</li>
+</ol>
+<ul>
+<li>Target: Kesepakatan demo 1 menit dan uji coba paralel 3 hari terukur.</li>
+<li>Attention: Langsung ke 3 manfaat operasional tanpa teori + pertanyaan baseline super singkat.</li>
+<li>Interest: Memperagakan draf rekap dari contoh chat asli selama 1 menit.</li>
+<li>Desire: Menjawab keberatan <em>typo</em>/perubahan pesanan dengan kontrol 3 lapis yang jujur akan batasnya (tetap butuh cek manusia untuk kasus ragu).</li>
+<li>Action: Mengunci uji paralel 3 hari (berdampingan dengan cara lama dulu di hari pertama) lengkap dengan indikator berhasil/berhenti.</li>
+</ul>
 <p><strong>[Tahap C: Simulasi Awal]</strong></p>
-<p><strong>AI002 (Simulator):</strong> Rencana awal dan dugaan profil Fajar (SWOT dan ASK) telah dicatat dengan baik. — Tahap C: Simulasi Awal — Fajar adalah seorang pengelola usaha yang sangat pragmatis, berfokus pada hasil cepat, dan menghargai efisiensi waktu di atas segalanya… Fajar: “Bisa langsung ditunjukkan manfaatnya? Saya tidak punya banyak waktu.”</p>
-<p><strong>U003 (Mahasiswa):</strong> “Bisa banget, Mas Fajar. Singkatnya: 2 jam waktu Mas Fajar dan tim yang terbuang tiap hari cuma buat ketik ulang pesanan dan balesin chat berulang, langsung dipotong jadi 0 detik. Manfaat nyatanya ada 3 poin instan: 1. Rekap Pesanan Otomatis: Setiap pesanan yang masuk lewat chat langsung terekap rapi ke lembar laporan tanpa perlu diketik ulang manual. 2. Nol Pesanan Tercecer: Riwayat pesanan dan status pembayaran terkunci otomatis di satu layar, jadi gak ada lagi salah rekap saat ramai. 3. Langsung Pakai: Mas Fajar dan tim tidak perlu download aplikasi baru atau belajar sistem rumit—staf tinggal terima rekapannya. Saya cuma butuh 1 menit buat peragakan rekapan otomatis ini berjalan langsung dari contoh chat pesanan toko Mas Fajar. Boleh saya tunjukkan sekarang?”</p>
-<p><strong>AI003 (Simulator):</strong> Fajar: “Nah, ini baru gaya bicara yang saya suka: langsung ke dampak! Boleh, tunjukkan 1 menit peragaannya sekarang. Kalau beneran otomatis terekap tanpa staf saya harus ketik ulang, ini jelas memotong waktu operasional banget.” — Tahap D &amp; E: Evaluasi Sementara &amp; Uji Ulang — 1. Evaluasi Status &amp; Adaptasi… 2. Skenario Uji Ulang: Bayangkan setelah peragaan 1 menit selesai dan data terekap rapi, Fajar terkesan namun langsung mengajukan kendala realistis khas pelaksana lapangan…</p>
-<p><strong>U004 (Mahasiswa):</strong> Evaluasi &amp; Skenario Uji Ulang (Kasus 3b) 1. Evaluasi Status &amp; Adaptasi Fajar - Perubahan Status: Fajar bertransformasi dari tidak sabar dan skeptis terhadap obrolan bertele-tele menjadi tertarik dan berfokus pada uji fungsi operasional… - Efektivitas Pendekatan pada ASK &amp; SWOT: Attitude terburu-buru jd kooperatif; Knowledge paham black-box approach; Skill paham alur instan; SWOT ancaman terbuang waktu jd peluang rekap cepat. 2. Respons Konkret pada Skenario Uji Ulang “Pertanyaan tajam dan sangat realistis, Mas Fajar! Ini memang masalah lapangan yang wajib dikunci supaya tidak bikin rusuh di bagian penyiapan/dapur. Untuk mengatasi typo, bahasa gaul, atau perubahan pesanan mendadak, kita pakai Sistem Kontrol 3 Lapis (Nol Waktu Buang): 1. Verifikasi Otomatis 1-Pesan: Sebelum rekap dikunci, sistem otomatis mengirimkan 1 pesan ringkasan ke pelanggan (‘Sip, total 2 Porsi Bakmi &amp; 1 Es Teh, betul ya?’). Kalau pelanggan mengubah rincian di chat, AI langsung memperbarui draf rekapnya secara otomatis. 2. Fitur ‘Lampu Kuning’ (Auto-Flagging): Jika ada typo ekstrem atau kalimat yang kepastiannya ragu, sistem memberi tanda warna kuning di layar rekap. Staf Mas Fajar cuma butuh 2 detik melirik dan tekan tombol ‘Setuju’. 3. Jalur Darurat (Manual Override 1-Klik): Kalau pelanggan mendadak batal atau ubah pesanan di tengah jalan, staf Mas Fajar tinggal tekan tombol ‘Edit/Batal’ di layar rekap. Datanya langsung terbarui seketika tanpa bikin sistem hang. Dengan 3 benteng ini, data yang masuk ke penyiapan dijamin aman dan staf Mas Fajar tetap tidak buang waktu buat mengetik dari awal. Gimana, Mas Fajar, alur kontrol cepat ini sudah sesuai dengan standar keamanan di lapangan?”</p>
+<p><strong>AI002 (Simulator):</strong> Rencana awal dan dugaan profil Fajar (SWOT dan ASK) telah dicatat dengan baik. — Tahap C: Simulasi Awal — Fajar adalah seorang pengelola usaha yang sangat pragmatis, berfokus pada hasil cepat, dan menghargai efisiensi waktu di atas segalanya. Fajar: “Bisa langsung ditunjukkan manfaatnya? Saya tidak punya banyak waktu.”</p>
+<p><strong>U003 (Mahasiswa):</strong> “Bisa, Mas Fajar—langsung ke intinya saja dalam 3 poin: 1. <strong>Pangkas Ketik Ulang Manual:</strong> Pesanan yang masuk lewat chat langsung disusun jadi draf rekap terstruktur, jadi staf tidak perlu menyalin satu per satu dari awal. 2. <strong>Satu Layar Status Pesanan:</strong> Riwayat pesanan dan status bayar terkumpul di satu tabel agar risiko pesanan tercecer lebih mudah dipantau saat ramai. 3. <strong>Tanpa Instal Aplikasi Baru:</strong> Pelanggan tetap chat seperti biasa, dan staf cukup buka satu tampilan layar.</p>
+<p>Saya tidak mau asal lempar janji angka sebelum lihat kondisi nyata toko Mas Fajar—biasanya berapa lama waktu staf Mas Fajar habis buat rekap manual per hari, dan kendala apa yang paling sering bikin repot? Kalau Mas Fajar punya 1 menit sekarang, saya langsung peragakan draf rekapnya memakai contoh chat pesanan Mas Fajar supaya terlihat sendiri.”</p>
+<p><strong>AI003 (Simulator):</strong> Fajar: “Nah, gaya bicara langsung begini yang saya suka—dan saya hargai Mas tidak asal jual janji angka. Di tempat saya, staf habis sekitar 1,5 sampai 2 jam sehari cuma buat salin ulang pesanan dari chat, dan yang paling bikin pusing itu pelanggan sering <em>typo</em>, pakai singkatan aneh, atau mendadak ubah pesanan di tengah jalan. Boleh, tunjukkan 1 menit peragaannya sekarang. Tapi langsung jawab juga: kalau pelanggan <em>typo</em> parah atau ubah pesanan mendadak, gimana caranya supaya tidak bikin kacau di bagian penyiapan/dapur?”</p>
+<p><strong>[Tahap D &amp; E: Evaluasi Sementara dan Uji Ulang]</strong></p>
+<p><strong>AI004 (Simulator):</strong> — Tahap D &amp; E: Evaluasi Sementara &amp; Uji Ulang — 1. Evaluasi Status &amp; Adaptasi: Jelaskan koreksi dugaan Anda berdasarkan data baseline dan keberatan aktual Fajar di AI003. 2. Skenario Uji Ulang: Fajar sudah melihat peragaan 1 menit dan menyukai kecepatan drafnya, tetapi ia tetap menuntut jawaban realistis atas risiko <em>typo</em>, singkatan aneh, dan perubahan pesanan mendadak agar dapur tidak kacau, serta bukti bahwa uji coba tidak akan mengganggu operasionalnya. Tuliskan respons konkret Anda.</p>
+<p><strong>U004 (Mahasiswa):</strong> Evaluasi &amp; Skenario Uji Ulang (Kasus 3b)</p>
+<ol type="1">
+<li>Evaluasi Status &amp; Koreksi Dugaan:</li>
+</ol>
+<ul>
+<li>Koreksi Dugaan Awal: Dugaan awal saya bahwa Fajar hanya mengejar kecepatan terbukti hanya separuh gambar—AI003 mengonfirmasi baseline waktu rekapnya memang 1,5–2 jam/hari, tetapi risiko terbesarnya adalah kekacauan dapur akibat <em>typo</em>, singkatan lokal, dan perubahan pesanan mendadak. Artinya, klaim “otomatis penuh tanpa cek” justru akan merusak kepercayaan dan operasionalnya.</li>
+<li>Ketidakpastian yang Diwaspadai: Akurasi sistem terhadap singkatan lokal pelanggan Fajar belum teruji sebelum dicoba pada chat asli; karena itu harus ada mekanisme penahanan kasus ragu dan uji paralel yang tidak mematikan alur lama di hari pertama.</li>
+</ul>
+<ol start="2" type="1">
+<li>Respons Konkret pada Skenario Uji Ulang (Kontrol 3 Lapis + Batas Jujur + Syarat Uji Paralel): “Terima kasih datanya, Mas Fajar—baseline 1,5–2 jam/hari dan risiko <em>typo</em>/ubah pesanan itu jadi patokan jelas kita. Jujur di awal: saya tidak bisa menjamin 100% bebas salah baca kalau ada singkatan sangat aneh tanpa diuji dulu di chat asli toko Mas Fajar. Karena itu, sistem ini <strong>tidak</strong> kami biarkan langsung mengirim pesanan meragukan ke dapur.</li>
+</ol>
+<p>Kita pakai <strong>Kontrol 3 Lapis</strong> agar dapur tetap aman sambil memangkas kerja ketik ulang: 1. <strong>Konfirmasi 1-Pesan ke Pelanggan:</strong> Sebelum masuk daftar dapur, sistem mengirim ringkasan singkat (<em>‘Konfirmasi: 2 Bakmi + 1 Es Teh, betul?’</em>). Kalau pelanggan mengubah rincian, draf rekap ikut diperbarui. 2. <strong>Penanda Kuning (<em>Auto-Flagging</em> untuk Kasus Ragu):</strong> Jika ada <em>typo</em> berat, singkatan tak dikenal, atau revisi mendadak, pesanan <strong>ditahan</strong> dan diberi tanda kuning di layar staf—tidak langsung masuk dapur. Staf cukup cek cepat dan klik <em>‘Setuju’</em> atau perbaiki. 3. <strong>Tombol <em>Edit/Batal</em> 1-Klik (<em>Manual Override</em>):</strong> Jika pelanggan mengubah pesanan di menit terakhir, staf tinggal klik satu tombol untuk revisi/batal tanpa mengetik ulang dari nol.</p>
+<p>Biar Mas Fajar tidak ambil risiko buta, kita lakukan <strong>uji coba paralel 3 hari gratis</strong> dengan syarat yang jelas: - <strong>Hari ke-1 jalan paralel (mode pantau):</strong> Alur lama tetap berjalan, sambil kita ukur langsung dari baseline 1,5–2 jam tadi berapa menit yang benar-benar terpangkas dan berapa persen chat yang kena tanda kuning. - <strong>Syarat lanjut atau berhenti:</strong> Kalau selama 3 hari ternyata terlalu banyak <em>flag</em> kuning atau staf merasa lebih lambat daripada cara manual, kita hentikan langsung tanpa biaya apa pun.</p>
+<p>Menurut Mas Fajar, alur kontrol yang menahan kasus ragu dan uji paralel 3 hari dengan syarat berhenti ini sudah cukup realistis untuk dicoba mulai besok?”</p>
 <p><strong>[Tahap F &amp; G: Evaluasi Akhir dan Konfirmasi]</strong></p>
-<p><strong>AI004 (Simulator):</strong> Fajar: “Sistem lampu kuning dan override 1-klik itu solusi yang sangat praktis di lapangan!… Kalau penanganannya setangkas ini dan ada benteng pengamannya, saya siap eksekusi uji coba gratis 3 hari mulai besok.” — Tahap F &amp; G: Hasil/Refleksi dan Konfirmasi — Pertanyaan Refleksi Akhir: 1. Perubahan SWOT &amp; ASK… 2. Pencapaian &amp; Lesson Learned… 3. Tindak Lanjut Konkret…</p>
-<p><strong>U005 (Mahasiswa):</strong> Tahap F &amp; G: Hasil/Refleksi dan Konfirmasi Data (Kasus 3b) 1. Perubahan Status SWOT &amp; ASK (Penilaian Akhir Fajar) - Relasional &amp; SWOT: Rasa Aman &amp; Kepercayaan meningkat sangat cepat… Eksekusi uji coba gratis 3 hari yang efisien. - Elemen ASK: Attitude optimis &amp; siap uji coba; Knowledge paham pemangkasan waktu &amp; mekanisme kontrol; Skill paham alur verifikasi &amp; override. 2. Pencapaian &amp; Lesson Learned: Mengabaikan jargon teknis dan langsung memaparkan dampak kuantitatif (impact-first communication)… 3. Tindak Lanjut Konkret &amp; Cara Evaluasi: Impact &amp; Demo in 2 Minutes &amp; evaluasi 3 hari dgn 3 metrik efisiensi. Konfirmasi Data Laporan Sesi 3b: Data sudah benar dan terkonfirmasi…</p>
+<p><strong>AI005 (Simulator):</strong> Fajar: “Penjelasan batasnya masuk akal, Mas—bagus Mas tidak menjanjikan 100% tanpa salah, malah menahan kasus ragu pakai tanda kuning sebelum masuk dapur itu yang realistis buat operasional saya. Dengan hari pertama jalan paralel dan kita ukur langsung dari baseline 1,5–2 jam saya, risikonya nol buat dapur. Oke, kita mulai uji paralel 3 hari besok dan lihat angkanya di hari ketiga.” — Tahap F &amp; G: Hasil/Refleksi dan Konfirmasi — Pertanyaan Refleksi Akhir: 1. Perubahan SWOT &amp; ASK apa yang teramati dalam simulasi, dan apa batas pembuktiannya? 2. Apa <em>lesson learned</em> utama Anda, bagaimana transfernya ke klien/situasi berbeda, dan apa batas penerapannya? 3. Apa tindak lanjut konkret dan konfirmasi data laporan Anda?</p>
+<p><strong>U005 (Mahasiswa):</strong> Tahap F &amp; G: Hasil/Refleksi dan Konfirmasi Data (Kasus 3b)</p>
+<ol type="1">
+<li>Perubahan Status SWOT &amp; ASK (Membedakan Bukti Simulasi vs.&nbsp;Hasil Lapangan):</li>
+</ol>
+<ul>
+<li><strong>Relasional &amp; SWOT:</strong> Dalam simulasi, sikap Fajar bergeser dari terburu-buru dan skeptis terhadap obrolan panjang (AI002) menjadi bersedia membagikan baseline operasionalnya (1,5–2 jam/hari) dan menyepakati uji paralel 3 hari bersyarat (AI005).</li>
+<li><strong>Elemen ASK (menjaga batas bukti):</strong>
+<ul>
+<li><em>Attitude:</em> Teramati respons kooperatif Fajar dalam dialog ketika waktunya dihargai dan batas sistem diakui secara jujur.</li>
+<li><em>Knowledge:</em> Fajar memahami bahwa kasus <em>typo</em>/ubah pesanan tidak diotomatisasi buta melainkan ditahan lewat penanda kuning dan <em>override</em> 1-klik.</li>
+<li><em>Skill:</em> Kesepakatan uji paralel di AI005 baru membuktikan efektivitas komunikasi negosiasi di dalam simulasi; <strong>belum</strong> membuktikan bahwa waktu rekap nyata benar-benar turun signifikan atau akurasi sistem atas singkatan lokal pelanggan Fajar memadai di lapangan.</li>
+</ul></li>
+</ul>
+<ol start="2" type="1">
+<li><em>Lesson Learned</em>, Transfer Lintas Orang/Situasi, dan Batas Penerapan:</li>
+</ol>
+<ul>
+<li><strong>Episode &amp; Pelajaran Utama:</strong> Dari U003 (langsung ke 3 poin inti sambil menanyakan baseline ketimbang mengarang angka), AI003 (menemukan bahwa <em>typo</em> dan kekacauan dapur sama krusialnya dengan kecepatan), hingga U004 (mengakui batas akurasi secara jujur, menahan kasus ragu dengan tanda kuning, dan menawarkan uji paralel dengan syarat berhenti), saya belajar bahwa bagi klien pragmatis, <strong>ketangkasan tanpa overclaim</strong> jauh lebih meyakinkan daripada janji absolut (“0 detik” / “dijamin aman”).</li>
+<li><strong>Transfer ke Orang &amp; Situasi Berbeda:</strong>
+<ul>
+<li><em>Orang berbeda:</em> Format <em>pitch</em> 3 poin singkat + verifikasi baseline ini efektif untuk praktisi lapangan pragmatis seperti Fajar. Namun bila berhadapan dengan pengelola usaha yang sangat cemas pada kenyamanan pelanggan dan staf senior (seperti profil Elsa di Sesi 3a), saya tidak boleh melompat langsung ke angka kecepatan—validasi kepedulian layanan dan <em>dry-run</em> bersama staf di jam sepi harus didahulukan.</li>
+<li><em>Situasi berbeda (presentasi proposal proyek TI ke manajemen/klien korporat):</em> Prinsip verifikasi baseline sebelum mengklaim penghematan dan menyertakan <em>rollback/exit criteria</em> dalam <em>pilot run</em> dapat langsung diterapkan agar ekspektasi pemangku kepentingan tetap realistis.</li>
+</ul></li>
+<li><strong>Batas Penerapan:</strong> Komunikasi <em>impact-first</em> dan kontrol 3 lapis tetap akan gagal bila di lapangan mayoritas pesanan masuk melalui catatan suara (<em>voice note</em>) yang tidak jelas atau singkatan ekstrem sehingga hampir semua pesanan tertahan di tanda kuning—dalam kondisi itu, staf tetap bekerja manual dua kali lipat dan uji coba harus dihentikan sesuai <em>exit criteria</em>. Selain itu, bukti simulasi teks ini tidak menguji performa teknis sistem maupun komunikasi lisan/nonverbal.</li>
+</ul>
+<ol start="3" type="1">
+<li>Tindak Lanjut Konkret &amp; Evaluasi:</li>
+</ol>
+<ul>
+<li>Melaksanakan uji paralel 3 hari dengan mencatat 3 data nyata terhadap baseline Fajar (1,5–2 jam/hari): (1) selisih waktu rekap harian aktual, (2) persentase chat yang tertahan di tanda kuning atau perlu <em>override</em>, dan (3) evaluasi langsung staf dapur pada hari ke-3 sebagai dasar keputusan lanjut atau berhenti.</li>
+</ul>
+<p>Konfirmasi Data Laporan Sesi 3b: Data identitas dan transkrip Sesi 3b sudah benar dan lengkap.</p>
 </section>
 <section id="d-hasil-evaluasi-dan-refleksi" class="level1">
 <h1>D) Hasil, Evaluasi, dan Refleksi</h1>
 <section id="hasil-tujuan-dan-perubahan-swotask" class="level2">
 <h2 class="anchored" data-anchor-id="hasil-tujuan-dan-perubahan-swotask">Hasil tujuan dan perubahan SWOT/ASK</h2>
-<p><em>Tujuan asesmen tercapai sepenuhnya secara efisien. Klien tipe pragmatis berhasil dikonversi menjadi pengguna uji coba gratis 3 hari hanya dalam interaksi singkat yang to-the-point.</em></p>
+<p><em>Tujuan asesmen tercapai dalam konteks simulasi teks: nilai solusi disampaikan ringkas tanpa klaim spekulatif, baseline aktual Fajar terkonfirmasi (1,5–2 jam/hari), dan uji paralel 3 hari dengan kontrol kesalahan serta syarat berhenti disepakati.</em></p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 20%">
@@ -568,7 +640,7 @@ ul.task-list li input[type="checkbox"] {
 <tr class="header">
 <th>Unsur</th>
 <th>Awal</th>
-<th>Akhir</th>
+<th>Akhir (dalam Simulasi)</th>
 <th>Bukti giliran</th>
 <th>Jenis bukti dan batas</th>
 </tr>
@@ -576,31 +648,31 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Kesimpulan SWOT</td>
-<td>Merasa terancam buang waktu (<em>Threat</em>), alergi teori rumit.</td>
-<td>Merasa puas (<em>Strength</em>), melihat efisiensi pemangkasan 2 jam (<em>Opportunity</em>).</td>
-<td>U003, U005</td>
-<td>Laporan simulasi &amp; refleksi.</td>
+<td>Tidak sabar pada teori panjang; khawatir <em>typo</em> mengacaukan dapur.</td>
+<td>Baseline terkonfirmasi (1,5–2 jam/hari); risiko dapur dikunci lewat <em>flag</em> kuning &amp; uji paralel.</td>
+<td>AI003, U004</td>
+<td>Kesepakatan simulasi; hasil penghematan nyata belum terukur.</td>
 </tr>
 <tr class="even">
 <td>Attitude</td>
-<td>Tidak sabar, terburu-buru, skeptis pada penjelasan panjang.</td>
-<td>Optimis, sangat kooperatif, dan antusias mengeksekusi <em>pilot run</em>.</td>
-<td>U003 → U004</td>
-<td>Bukti perubahan tuturan Fajar.</td>
+<td>Terburu-buru dan skeptis terhadap penjelasan panjang (AI002).</td>
+<td>Kooperatif, menghargai kejujuran batas sistem, siap uji paralel 3 hari.</td>
+<td>AI002 → AI005</td>
+<td>Perubahan tuturan Fajar dalam simulasi.</td>
 </tr>
 <tr class="odd">
 <td>Knowledge</td>
-<td>Belum paham cara kerja rekap otomatis &amp; penanganan <em>typo</em> lapangan.</td>
-<td>Memahami konsep <em>impact-first</em> &amp; mekanisme <em>Sistem Kontrol 3 Lapis</em>.</td>
-<td>U003, U004</td>
-<td>Kesepakatan alur efisiensi.</td>
+<td>Belum mengetahui bagaimana sistem menangani <em>typo</em> &amp; ubah pesanan mendadak.</td>
+<td>Memahami kontrol 3 lapis (konfirmasi 1-pesan, <em>flag</em> kuning penahan, <em>override</em> 1-klik) dan batasnya.</td>
+<td>U004 → AI005</td>
+<td>Penjelasan &amp; konfirmasi dalam dialog.</td>
 </tr>
 <tr class="even">
 <td>Skill</td>
-<td>Menuntut sistem yang <em>plug-and-play</em> tanpa <em>learning curve</em>.</td>
-<td>Mampu mengarahkan staf menggunakan <em>1-click override</em> saat <em>typo</em>.</td>
-<td>U004</td>
-<td>Solusi kontrol lapangan yang disetujui.</td>
+<td>Menuntut sistem praktis tanpa memperlambat staf.</td>
+<td>Menyetujui uji paralel 3 hari dengan pengukuran baseline dan syarat berhenti.</td>
+<td>AI005</td>
+<td>Komitmen simulasi; <strong>belum</strong> bukti efisiensi atau adopsi staf nyata.</td>
 </tr>
 </tbody>
 </table>
@@ -629,27 +701,19 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Pembuka (U003)</td>
-<td>Fajar menuntut manfaat langsung secara tegas &amp; cepat.</td>
-<td><em>Impact-first pitch</em>: “2 jam dipangkas jadi 0 detik” &amp; tawaran demo 1 menit.</td>
-<td>Fajar sangat mengapresiasi gaya bicara langsung &amp; menyetujui demo.</td>
-<td>A: Defensivitas luluh krn waktunya dihargai.</td>
-<td>Menyajikan demo ringkas tanpa slide.</td>
+<td>Fajar memotong basa-basi: <em>“Bisa langsung ditunjukkan manfaatnya? Saya tidak punya banyak waktu.”</em></td>
+<td>Menyampaikan 3 manfaat operasional ringkas tanpa jargon, menolak melempar janji angka tanpa data, menanyakan baseline waktu &amp; kendala terbesar, serta menawarkan demo 1 menit.</td>
+<td>Fajar mengapresiasi kejujuran dan gaya langsungnya, membuka baseline (1,5–2 jam/hari), menyetujui demo 1 menit, dan mengajukan keberatan <em>typo</em>/ubah pesanan.</td>
+<td>A/K: Kepercayaan awal terbentuk dan data baseline nyata diperoleh.</td>
+<td>Mengoreksi dugaan awal (keamanan dapur terhadap <em>typo</em> sama pentingnya dengan kecepatan).</td>
 </tr>
 <tr class="even">
-<td>Solution Pitch (U003)</td>
-<td>Fajar meminta pembuktian rekapan otomatis.</td>
-<td>3 manfaat instan: Rekap otomatis, 0 tercecer, &amp; <em>plug-and-play</em>.</td>
-<td>Fajar memberikan lampu hijau peragaan 1 menit.</td>
-<td>K: Memahami nilai guna tanpa perlu paham algoritma.</td>
-<td>Mengunci ketertarikan pada efisiensi.</td>
-</tr>
-<tr class="odd">
 <td>Uji Ulang (U004)</td>
-<td>Fajar khawatir timbul kekacauan akibat <em>typo</em> &amp; perubahan pesanan.</td>
-<td><em>Sistem Kontrol 3 Lapis</em>: Verifikasi 1-Pesan, <em>Auto-Flagging</em>, &amp; <em>1-Click Override</em>.</td>
-<td>Fajar sangat puas &amp; menyetujui uji coba 3 hari mulai besok.</td>
-<td>S: Rasa aman tinggi terhadap keandalan sistem di lapangan.</td>
-<td>Mengamankan eksekusi <em>pilot run</em>.</td>
+<td>Fajar menuntut kepastian penanganan <em>typo</em>, singkatan aneh, dan ubah pesanan agar dapur tidak kacau.</td>
+<td>Mengakui jujur tidak bisa menjamin 100% bebas salah sebelum uji chat asli; menawarkan Kontrol 3 Lapis (menahan kasus ragu di tanda kuning) + uji paralel 3 hari + syarat berhenti bila memperlambat staf.</td>
+<td>Fajar menyetujui uji paralel 3 hari mulai besok karena kasus ragu ditahan sebelum masuk dapur dan diukur langsung terhadap baseline 1,5–2 jam.</td>
+<td>S/Relasi: Keraguan risiko operasional terjawab secara realistis.</td>
+<td>Mengganti janji absolut dengan pengujian paralel terukur &amp; <em>exit criteria</em>.</td>
 </tr>
 </tbody>
 </table>
@@ -676,24 +740,24 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>U003</td>
-<td>“Bisa banget, Mas Fajar. Singkatnya: 2 jam waktu Mas Fajar dan tim yang terbuang… langsung dipotong jadi 0 detik.”</td>
-<td>Fajar: <em>“Nah, ini baru gaya bicara yang saya suka: langsung ke dampak!”</em></td>
-<td>Rendah → Tinggi (Penghargaan atas efisiensi waktunya).</td>
-<td>Menjalin kepercayaan seketika melalui kesamaan ritme.</td>
+<td><em>“Saya tidak mau asal lempar janji angka sebelum lihat kondisi nyata toko Mas Fajar—biasanya berapa lama waktu staf Mas Fajar habis buat rekap manual?”</em></td>
+<td>Fajar: <em>“Saya hargai Mas tidak asal jual janji angka. Di tempat saya, staf habis sekitar 1,5 sampai 2 jam sehari…”</em></td>
+<td>Rendah → Tinggi (waktunya dihargai dan tidak diberi janji kosong).</td>
+<td>Membuka data baseline dan akar keberatan operasionalnya.</td>
 </tr>
 <tr class="even">
 <td>U004</td>
-<td>“Pertanyaan tajam dan sangat realistis, Mas Fajar! Ini memang masalah lapangan yang wajib dikunci…”</td>
-<td>Fajar: <em>“Sistem lampu kuning dan override 1-klik itu solusi yang sangat praktis… Mantap, Ammar!”</em></td>
-<td>Sedang → Sangat Tinggi (<em>Trust</em> pada kepraktisan solusi).</td>
-<td>Menghilangkan keraguan lapangan &amp; memicu <em>Action</em>.</td>
+<td><em>“Jujur di awal: saya tidak bisa menjamin 100% bebas salah baca… Kalau selama 3 hari ternyata terlalu banyak flag kuning atau staf merasa lebih lambat, kita hentikan langsung.”</em></td>
+<td>Fajar: <em>“Penjelasan batasnya masuk akal, Mas… kita mulai uji paralel 3 hari besok.”</em></td>
+<td>Sedang → Tinggi (risiko dapur terlindungi oleh uji paralel &amp; syarat berhenti).</td>
+<td>Mengamankan kesepakatan uji coba; hasil penghematan nyata baru terbukti setelah hari ke-3.</td>
 </tr>
 </tbody>
 </table>
 </section>
 <section id="uji-ulang-dan-pembelajaran" class="level2">
 <h2 class="anchored" data-anchor-id="uji-ulang-dan-pembelajaran">Uji ulang dan pembelajaran</h2>
-<p>Pada skenario uji ulang (U004), Fajar menantang keandalan sistem terhadap dinamika <em>typo</em> dan perubahan pesanan pelanggan di lapangan. Mahasiswa merespons dengan adaptasi yang sangat klop terhadap profil Fajar (ESTP/pelaksana lapangan): memberikan solusi bertingkat yang tidak memperlambat alur kerja, yaitu <em>Auto-Flagging</em> (“Lampu Kuning”) dan <em>Manual Override 1-Klik</em>. Respon Fajar yang langsung menyetujui <em>pilot run</em> membuktikan bahwa pendekatan komunikatif yang tangkas dan berfokus pada kendali praktis sangat efektif bagi tipe komunikator pragmatis.</p>
+<p>Pada uji ulang (U004), Fajar menguji keandalan solusi terhadap <em>typo</em>, singkatan aneh, dan perubahan pesanan mendadak. Mahasiswa tidak menjamin keamanan secara absolut, melainkan mengakui batas akurasi sebelum pengujian, menahan kasus ragu lewat penanda kuning agar tidak langsung masuk dapur, menyediakan <em>manual override</em> 1-klik, dan mengunci risiko lewat uji paralel 3 hari (hari ke-1 berjalan berdampingan dengan cara lama) dengan kriteria ukur terhadap baseline 1,5–2 jam/hari dan syarat penghentian segera.</p>
 </section>
 <section id="penilaian-enam-dimensi" class="level2">
 <h2 class="anchored" data-anchor-id="penilaian-enam-dimensi">Penilaian enam dimensi</h2>
@@ -716,54 +780,52 @@ ul.task-list li input[type="checkbox"] {
 <tr class="odd">
 <td>Tujuan dan konteks</td>
 <td>4</td>
-<td>U002: “Menyampaikan nilai efisiensi… mengamankan kesepakatan uji coba langsung…”</td>
-<td>Target sangat terukur, selaras dengan kebutuhan efisiensi Fajar.</td>
+<td>U002 &amp; U003: mengelola konflik <em>pitch</em> ringkas untuk klien pragmatis vs.&nbsp;disiplin akurasi klaim tanpa baseline, serta menetapkan indikator uji paralel bersyarat.</td>
+<td>Konflik tujuan dan indikator operasional dikelola eksplisit dan realistis.</td>
 </tr>
 <tr class="even">
 <td>Persepsi dan validasi profil/status</td>
 <td>4</td>
-<td>U003: “2 jam waktu Mas Fajar… langsung dipotong jadi 0 detik.”</td>
-<td>Sangat jeli membaca profil Fajar yang butuh dampak cepat tanpa basa-basi.</td>
+<td>U003 &amp; U004: menanyakan baseline sebelum mengklaim angka, mengoreksi dugaan awal setelah AI003 (risiko dapur akibat <em>typo</em> sama pentingnya dengan kecepatan), dan mengakui ketidakpastian akurasi singkatan lokal.</td>
+<td>Menemukan dan mengoreksi dugaan keliru berbasis respons aktual dengan mempertimbangkan ketidakpastian.</td>
 </tr>
 <tr class="odd">
 <td>Pemilihan dan urutan repertoar</td>
 <td>4</td>
-<td>U003 &amp; U004: “3 poin instan… Sistem Kontrol 3 Lapis (Nol Waktu Buang)…”</td>
-<td>Urutan poin sangat padat, lugas, dan berfokus pada eksekusi lapangan.</td>
+<td>U003 (3 poin ringkas + cek baseline + demo 1 menit) → U004 (akui batas + Kontrol 3 Lapis penahan kasus ragu + uji paralel &amp; <em>exit criteria</em>).</td>
+<td>Urutan sangat selaras dengan ritme klien pragmatis dan luwes menambah perlindungan operasional.</td>
 </tr>
 <tr class="even">
 <td>Eksekusi jelas, peduli dan konsisten</td>
 <td>4</td>
-<td>U003 &amp; U004: “Bisa banget, Mas Fajar… Pertanyaan tajam dan sangat realistis…”</td>
-<td>Menghargai waktu Fajar, komunikatif, dan menyajikan solusi yang tangkas.</td>
+<td>U003 &amp; U004: ringkas, tanpa janji palsu (<em>“tidak asal lempar janji angka”</em>, <em>“tidak bisa menjamin 100% bebas salah”</em>), menghargai waktu dan keamanan dapur Fajar.</td>
+<td>Konsisten menjaga kejelasan, akurasi klaim, dan kepedulian pada risiko klien di bawah tekanan waktu.</td>
 </tr>
 <tr class="odd">
 <td>Evaluasi dan adaptasi</td>
 <td>4</td>
-<td>U004: “1. Verifikasi Otomatis… 2. Auto-Flagging… 3. Manual Override 1-Klik…”</td>
-<td>Sangat cepat dan solutif merancang mitigasi risiko <em>typo</em> di lapangan.</td>
+<td>U004: merespons keberatan <em>typo</em>/ubah pesanan dengan menahan kasus ragu di tanda kuning, uji paralel hari ke-1, pengukuran terhadap baseline 1,5–2 jam, dan syarat berhenti bila memperlambat staf.</td>
+<td>Menguji ulang dan memperbaiki pendekatan pada hambatan baru lengkap dengan mekanisme verifikasi hasil.</td>
 </tr>
 <tr class="even">
 <td>Refleksi dan lesson learned</td>
 <td>4</td>
-<td>U005: “Kunci utamanya adalah mengabaikan jargon teknis dan langsung memaparkan dampak kuantitatif…”</td>
-<td>Refleksi teoretis dan praktis yang sangat tajam mengenai tipe klien pragmatis.</td>
+<td>U005: membatasi bukti pada simulasi (efisiensi nyata belum terukur), membandingkan transfer ke klien berorientasi layanan (seperti Elsa) serta proposal korporat, dan mencatat batas penerapan (dominasi <em>voice note</em>/singkatan ekstrem).</td>
+<td>Refleksi proporsional tanpa overclaim, menunjukkan transfer lintas orang/situasi dan batas penerapannya.</td>
 </tr>
 </tbody>
 </table>
-<p><em>(Catatan: Penilaian di atas adalah usulan sistem (AI) berdasarkan observasi simulasi (skor 24/24). Nilai usulan: 100. Nilai akhir tetap mengacu pada moderasi Dosen Pengampu).</em></p>
+<p><em>(Catatan: Penilaian di atas adalah usulan sistem berdasarkan observasi simulasi. Nilai resmi tetap mengacu pada moderasi dan kalibrasi Dosen Pengampu).</em></p>
 </section>
 <section id="refleksi-dan-lesson-learned-mahasiswa" class="level2">
 <h2 class="anchored" data-anchor-id="refleksi-dan-lesson-learned-mahasiswa">Refleksi dan lesson learned mahasiswa</h2>
-<p>Bagi saya yang berprofil INTJ-T, menghadapi Fajar (ESTP fiktif) adalah ujian kelincahan komunikasi: saya harus memangkas seluruh latar belakang teoritis dan langsung menyajikan nilai guna praktis lewat live demo di bawah 3 menit dengan opsi uji coba tanpa friksi birokrasi.</p>
-<p>Pelajaran terbesar mahasiswa adalah <strong>saat berkomunikasi dengan tipe klien pelaksana lapangan yang sangat pragmatis, hal yang paling efisien adalah mengabaikan jargon teknis dan langsung memaparkan dampak kuantitatif (<em>impact-first communication</em>)</strong>. Klien tipe ini tidak peduli seberapa canggih algoritma di balik layar; mereka hanya peduli pada tiga hal: berapa banyak waktu/biaya yang dihemat, seberapa mudah staf menggunakannya, dan bagaimana cara mengatasi kendala jika terjadi kesalahan di lapangan.</p>
+<p>Dari episode U003–U005 bersama Fajar, saya belajar bahwa komunikasi <em>impact-first</em> untuk klien pragmatis tidak boleh mengorbankan kejujuran data: menanyakan baseline terlebih dahulu (1,5–2 jam/hari), mengakui batas akurasi terhadap <em>typo</em>/singkatan lokal, dan menawarkan uji paralel dengan syarat berhenti justru lebih cepat membangun kepercayaan daripada janji ekstrem tanpa verifikasi. Pendekatan ringkas ini berbeda penerapannya dibanding klien yang mengutamakan kehangatan layanan dan kenyamanan staf senior (seperti Sesi 3a), dan tetap memiliki batas jelas apabila pola pesanan nyata didominasi <em>voice note</em> atau singkatan yang memicu terlalu banyak penanda kuning.</p>
 </section>
 <section id="tindak-lanjut-dan-batas-bukti" class="level2">
 <h2 class="anchored" data-anchor-id="tindak-lanjut-dan-batas-bukti">Tindak lanjut dan batas bukti</h2>
 <ul>
-<li><strong>Langkah Konkret:</strong> Menyusun draf presentasi berformat <em>Impact &amp; Demo in 2 Minutes</em> yang selalu dilengkapi skema <em>3-Tier Emergency Control</em> (<em>Verifikasi Otomatis</em>, <em>Lampu Kuning</em>, dan <em>Override 1-Klik</em>) untuk penawaran solusi TI/AI ke klien tipe praktisi lapangan.</li>
-<li><strong>Cara Evaluasi:</strong> Mengukur metrik efisiensi selama uji coba 3 hari berdasarkan: (1) Durasi waktu rekapitulasi harian yang dipangkas, (2) Akurasi rekapitulasi otomatis &gt;90%, dan (3) Tingkat kepuasan staf terhadap tombol <em>override 1-klik</em>.</li>
-<li><strong>Batas Bukti:</strong> Simulasi berbasis teks ini menunjukkan efisiensi negosiasi bisnis yang sangat tinggi, namun keberhasilannya di dunia nyata diukur dari tingkat adopsi harian dan retensi sistem oleh staf lapangan.</li>
+<li><strong>Langkah Konkret:</strong> Menjalankan uji paralel 3 hari dengan mengukur selisih waktu rekap terhadap baseline 1,5–2 jam/hari, rasio <em>flag</em> kuning/<em>override</em>, dan umpan balik staf dapur pada hari ke-3 sebagai dasar keputusan lanjut atau berhenti.</li>
+<li><strong>Batas Bukti:</strong> Simulasi teks ini membuktikan kemampuan komunikasi ringkas, verifikasi baseline, pengakuan batas klaim, dan perancangan uji paralel dalam dialog, tetapi tidak membuktikan penghematan waktu nyata, akurasi teknis sistem pada chat pelanggan, maupun performa lisan/nonverbal.</li>
 </ul>
 </section>
 <section id="bobot-dan-nilai-akhir-uts" class="level2">

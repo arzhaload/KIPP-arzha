@@ -24,6 +24,8 @@ Menghubungkan *solution mechanism* dengan *problem*, *benefit*, dan *value* yang
 
 ## Konteks performance
 
+**Status bukti:** Skenario simulasi / kasus fiktif lanjutan dari Bab 6 (disusun untuk melatih prinsip *Interest* dan *Detoks Fitur* Bab 7; bukan data uji lapangan empiris).
+
 **Tanggal dan setting:** Kamis siang, 30 Juli 2026, pukul 11.30–13.00 WIB. Pertemuan lanjutan berbasis kesepakatan observasi Bab 6 di area pujasera Kantin GKU Kampus ITB Jatinangor. Sesi penyampaian *Interest Pitch* dan peragaan prototipe sederhana dilakukan langsung di depan meja Kios Soto & Ayam Penyet sebelum lonjakan jam makan siang (pukul 11.45 WIB), dilanjutkan dengan simulasi bersama rekan (Owen sebagai operator kios, F sebagai mahasiswa, dan D sebagai pencatat observer).
 
 **Persons dan relationship:**
@@ -120,6 +122,13 @@ Alih-alih membela diri atau meremehkan kekhawatiran tersebut (*"Ah kan cuma kart
 | **Response & adaptation** | Mendengar keberatan soal hilangnya nomor meja; tidak mendebat, melainkan membongkar *hidden concern* biaya penggantian kartu dan langsung mengadaptasi mekanisme menjadi kartu laminasi berkalung dengan jaminan bebas biaya penggantian [Bab 7.13, 7.15]. |
 | **Agreement/action** | Terjadinya kesepakatan (*agreement*) untuk melakukan uji coba rintisan (*pilot trial*) pemisahan alur selama 20 menit pada jam sibuk hari Jumat pukul 11.45–12.05 WIB di kios Soto Ibu Titin [Bab 7.15]. |
 | **Relationship outcome** | Tingkat kepercayaan (*trust*) meningkat signifikan. Mitra merasa didengarkan secara utuh karena kekhawatiran finansial mikro-nya dihargai dan dilindungi oleh perancang solusi [Bab 7.18]. |
+
+### Pendalaman Prinsip, Alternatif Konteks, dan Batas Bukti
+
+- **Ketepatan konsep & batasnya:** *Interest* menjembatani perhatian awal menuju pemahaman mekanisme melalui rantai **Fitur → Manfaat → Nilai** (*feature–benefit–value*). Batasnya: *Interest* baru menghasilkan ketertarikan rasional atas cara kerja, belum cukup untuk menutup kesepakatan (*Desire/Action*) tanpa bukti risiko dan uji coba.
+- **Kondisi berlaku, pengecualian & konsekuensi:** *Detoks fitur* (menghilangkan jargon teknis dan menggantinya dengan dampak kerja konkret) sangat efektif bagi pengguna/operator non-teknis. Pengecualiannya: saat berhadapan dengan audiens auditor teknis atau insinyur integrasi sistem, menghilangkan spesifikasi teknis secara berlebihan justru menurunkan kredibilitas—mereka tetap membutuhkan parameter teknis yang terukur di samping manfaat bisnis.
+- **Perbandingan alternatif pada konteks berbeda:** Pada skenario kios kantin ini, demonstrasi prototipe fisik 90 detik jauh lebih efektif dibandingkan alternatif presentasi *slide* digital 10 menit karena operator bekerja sambil berdiri di jam padat. Sebaliknya, pada konteks rapat pengadaan TI kampus lintas unit, alternatif *slide* terstruktur dan dokumen spesifikasi tertulis lebih tepat karena keputusan memerlukan jejak dokumentasi formal.
+- **Kekuatan, batas bukti & ketidakpastian:** Skenario simulasi ini membuktikan kemampuan menerjemahkan fitur menjadi manfaat/nilai serta merespons *hidden concern* secara adaptif, namun belum membuktikan bahwa kartu nomor fisik benar-benar mempercepat alur penyajian atau tidak hilang dalam operasi nyata—faktor kelelahan staf dan kepatuhan pembeli tetap menjadi ketidakpastian lapangan.
 
 ---
 

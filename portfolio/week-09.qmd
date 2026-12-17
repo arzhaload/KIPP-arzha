@@ -25,6 +25,8 @@ Membangun *desired state* bersama target dan menghubungkannya dengan solusi seca
 
 ## Konteks performance
 
+**Status bukti:** Skenario simulasi / kasus fiktif lanjutan dari Bab 7 (disusun untuk melatih prinsip *Desire*, *Tangga Bukti*, dan *Manajemen Keberatan* Bab 9; data 15 transaksi merupakan pemodelan skenario simulasi, bukan uji lapangan empiris).
+
 **Tanggal dan setting:** Kamis siang, 6 Agustus 2026, pukul 13.30–15.00 WIB. Pertemuan lanjutan pasca-uji coba rintisan (*pilot run*) 20 menit di Kios Soto & Ayam Penyet Kantin GKU Kampus ITB Jatinangor. Simulasi percakapan penumbuhan keinginan (*Desire Demonstration*) berdurasi 5 menit dilakukan di ruang diskusi bersama rekan kelas (Owen berperan sebagai Ibu Titin / operator kios yang skeptis-realistis, F berperan sebagai perwakilan mahasiswa, dan D sebagai *timekeeper* dan *observer*).
 
 **Persons dan relationship:**
@@ -193,6 +195,13 @@ Keberatan rekan simulasi mengenai risiko tali kalung kotor terkena kuah soto men
 | **Agreement/action** | Kesepakatan eksplisit: Menjalankan uji coba adopsi penuh selama 5 hari kerja (10–14 Agustus 2026) pada jam 11.45–12.45 WIB dengan 20 kartu laminasi bertali silikon [9.15]. |
 | **Relationship outcome** | Hubungan kemitraan naik ke tingkat kepercayaan strategis (*high-trust partnership*). Mitra merasa terlindungi hak dan keuangannya, sehingga bersedia menjadi pihak yang aktif mengarahkan pembeli di lapangan [9.18]. |
 
+### Pendalaman Prinsip, Alternatif Konteks, dan Batas Bukti
+
+- **Ketepatan konsep & batasnya:** *Desire* melampaui *Interest* karena menyentuh *desired state* batin lawan bicara, ambang bukti (*evidence threshold*), dan batas risiko yang dapat diterima (*acceptable risk*). Batasnya: pengakuan risiko secara jujur tidak otomatis menghapus risiko fisik itu sendiri—ia hanya memindahkan keputusan dari "janji sepihak" menjadi "pilihan sadar yang terinformasi".
+- **Kondisi berlaku, pengecualian & konsekuensi:** *Tangga Bukti* (menggabungkan demo fisik + data uji mikro) dan pengakuan keterbatasan (seperti kondisi hujan lebat) sangat efektif membangun kepercayaan pada mitra usaha kecil yang sensitif terhadap risiko biaya. Pengecualiannya: bila sasaran sudah berada pada krisis mendesak yang menuntut tindakan segera atau bukti yang tersedia masih sangat lemah, mendorong keputusan permanen sebelum uji terbatas justru berkonsekuensi merusak kepercayaan jangka panjang.
+- **Perbandingan alternatif pada konteks berbeda:** Di kios kantin, Bukti Tingkat 2 (demo fisik) + Bukti Tingkat 4 (pemodelan 15 transaksi mikro) lebih meyakinkan daripada alternatif studi pustaka atau testimoni kampus lain yang terasa jauh dari realitas dapur Ibu Titin. Sebaliknya, pada konteks proposal kebijakan akademik/teknologi lintas fakultas, alternatif bukti komparatif institusi lain dan analisis biaya-manfaat tertulis lebih relevan sebelum uji coba.
+- **Kekuatan, batas bukti & ketidakpastian:** Skenario simulasi ini mendemonstrasikan struktur jembatan batin, tangga bukti, dan manajemen tiga ranah keberatan (usaha, biaya, risiko) secara proporsional. Batasnya: seluruh angka 15 transaksi dan respons Ibu Titin adalah simulasi fiktif, sehingga ketahanan kartu saat hujan, tingkat kehilangan kartu aktual, dan kenyamanan staf dalam 5 hari kerja penuh tetap merupakan ketidakpastian yang hanya bisa dijawab lewat *pilot* nyata.
+
 ---
 
 ## Penggunaan AI (AI Statement) [14.15, E.7]
@@ -202,7 +211,7 @@ AI (Gemini) digunakan secara terarah sebelum simulasi lapangan untuk mendukung p
 1. **Pengujian Logika Rantai Nilai (*Chain Audit*):** Saya memasukkan rancangan rantai *feature-to-outcome* ke AI untuk menguji apakah terdapat lompatan logika sebab-akibat yang tidak realistis. AI membantu mengidentifikasi celah bahwa pembeli tidak otomatis mau duduk jika tidak ada instruksi visual yang jelas.
 2. **Simulasi Bank Keberatan Operasional:** AI digunakan untuk menghasilkan simulasi daftar keberatan kritis dari perspektif pemilik usaha mikro kuliner Indonesia. Hal ini membantu saya memetakan ranah keberatan usaha, biaya, dan risiko sebelum tampil di kelas.
 3. **Output AI yang Ditolak:** AI sempat mengusulkan klausul denda bagi mahasiswa yang menghilangkan kartu (misal: denda Rp5.000). Saya **menolak keras saran ini** karena kontraproduktif, memicu permusuhan antara mahasiswa dan pedagang kantin, serta melanggar etika komunikasi humanis Bab 9.
-4. **Batas Integritas Manusia:** Data 15 transaksi lapangan adalah hasil pencatatan manual saya bersama tim di kantin GKU, demonstrasi fisik 5 menit dilakukan secara langsung antarpribadi, dan komitmen penjaminan risiko biaya adalah keputusan etis manusia yang tidak dapat diwakili oleh model generatif.
+4. **Batas Integritas Manusia:** Pemodelan 15 transaksi pada skenario simulasi ini disusun secara manual sebagai latihan perhitungan bukti, rancangan demonstrasi fisik 5 menit ditata langsung oleh mahasiswa, dan keputusan etis menolak klausul denda uang sepenuhnya merupakan pertimbangan manusia.
 
 ---
 
