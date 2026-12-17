@@ -144,15 +144,28 @@ Informasi publik dapat dibaca oleh calon mahasiswa, orang tua, pimpinan dekanat,
 * *Draf Awal yang Dihapus:* Kalimat *"Sistem kantin kampus selama ini semrawut dan tidak terurus"* dihapus total karena tidak adil, menyerang reputasi pengelola kampus secara subjektif, dan tidak berbasis empati.
 * *Klarifikasi Otoritas Publik:* Ditambahkan kalimat disclaimer: *"Program uji coba inisiatif mahasiswa bersama paguyuban pedagang dengan izin penataan Sarpras GKU"*, agar publik tidak salah mengira ini sebagai proyek pengadaan sistem resmi bernilai jutaan rupiah dari rektorat.
 
-#### 2. Rekam Koreksi Berbasis Respons Publik (*Correction Log*) [Bab 13.15]
+#### 2. Rekam Koreksi Berbasis Respons Publik (*Correction Log* — 2 Siklus Umpan Balik Dinamis) [Bab 13.15]
+
+**Siklus 1 — Keberatan Higienitas (Segmen Mahasiswa):**
 * **Respons Publik Awal:**  
   Pada postingan infografis awal, terdapat komentar dari seorang mahasiswa tingkat akhir: *"Apakah kartu kalung ini higienis kalau dipegang puluhan orang bergantian saat makan?"*
-* **Evaluasi Respons:**  
-  Kekhawatiran publik sangat valid dan menyentuh aspek sanitasi kesehatan pascapandemi yang belum dijelaskan eksplisit pada teks poster.
+* **Evaluasi Respons & Pergeseran *State*:**  
+  Kekhawatiran publik sangat valid dan menyentuh aspek sanitasi kesehatan; *state* pembaca bergeser dari tertarik (*Attention*) menjadi ragu (*Skeptis Kesehatan*).
 * **Tindakan Koreksi (*Correction Action*):**  
   Ammar memperbarui caption media sosial dan menambahkan stiker catatan kecil di samping wadah kartu:  
   > *"Catatan Kebersihan: Seluruh kartu nomor dilaminasi plastik tebal tahan cairan dan disanitasi menggunakan cairan pembersih antiseptik oleh tim relawan setiap sore pukul 14.30 WIB."*
-* **Metrik Dampak Sinyal Publik:** 380 penayangan (*views*), 52 interaksi pembacaan poster fisik, 14 formulir evaluasi terisi, dan 1 catatan koreksi transparansi logistik tercatat resmi [Bab 13.15].
+
+**Siklus 2 — Dugaan Pemaksaan Otoritas & Ketimpangan Kuasa (Segmen Pedagang Tetangga & Mahasiswa Kritis):**
+* **Respons Publik Tak Terduga:**  
+  Seorang perwakilan pedagang kios sebelah dan satu komentar akun publik mahasiswa menanyakan: *"Ini aturan wajib dari Sarpras ya? Kenapa cuma Kios Soto yang dipromosikan, apakah kios lain bakal dipaksa ikut dan mahasiswa yang gak ambil kartu gak boleh dilayani?"*
+* **Pembacaan Dinamika Role, Power & *State*:**  
+  Respons ini menunjukkan bagaimana **relasi kuasa asimetris** memengaruhi persepsi pesan publik: publik membaca poster berlogo kampus sebagai instruksi wajib *top-down* dari otoritas Sarpras, sementara pedagang lain khawatir akan ketimpangan perlakuan. *State* segmen ini bergeser menjadi **Defensif / Curiga Otoritas**.
+* **Tindakan Koreksi & Adaptasi Pesan (Sebelum → Sesudah):**  
+  - *Sebelum:* Judul sub-header hanya menulis *"Program Penataan Antrean Kantin GKU"*.
+  - *Sesudah:* Diubah eksplisit menjadi **"Uji Coba Sukarela Kios Soto (Inisiatif Mahasiswa — Bukan Aturan Wajib Sarpras)"**, disertai kalimat baru pada Format C & poster: *"Kios lain tetap melayani dengan alur masing-masing, dan pembeli yang tidak memakai kartu tetap dilayani dengan hormat."*
+  - *Hasil Pergeseran State:* Kecurigaan pemaksaan otoritas mereda; pedagang tetangga merasa posisinya setara dan tidak terancam oleh narasi publik.
+
+* **Ringkasan Sinyal Simulasi Publik:** 380 penayangan (*views*), 52 interaksi pembacaan poster fisik, 14 formulir evaluasi terisi, dan 2 catatan koreksi publik (sanitasi + klarifikasi relasi kuasa/kesukarelaan) tercatat resmi [Bab 13.15].
 
 ---
 
@@ -176,8 +189,8 @@ Diuji coba kepada rekan kelas lain yang bertindak sebagai panelis publik umum no
 
 | Elemen | Evidence dan analisis |
 |---|---|
-| **Person & character** | Memposisikan diri secara sadar sebagai *Student Contributor / Community Facilitator*, menjaga batas wewenang dengan tidak mengatasnamakan otoritas universitas [Bab 13.4]. Memperlakukan publik sebagai komunitas warga yang cerdas dan berdaulat [Bab 13.1]. |
-| **Objective & state** | *State awal:* Publik terbiasa dengan kebisingan komplain antrean kantin di media sosial. *Objective:* Memberikan sumbangan sinyal makna (*meaningful signal*) yang jernih, menggerakkan publik dari *Target* pasif menuju *Action* beradab [Bab 13.6, 13.7]. |
+| **Person & character** | Memposisikan diri secara sadar sebagai *Student Contributor / Community Facilitator* dan membaca secara dinamis bagaimana ketimpangan kuasa (*mahasiswa vs. pedagang kecil vs. otoritas Sarpras*) dapat membuat pesan publik disalahpahami sebagai instruksi wajib sepihak; hal ini langsung dikoreksi dengan penegasan status sukarela dan kesetaraan seluruh kios [Bab 13.4]. |
+| **Objective & state** | *State awal:* Publik terbiasa dengan komplain antrean di media sosial. *Pemantauan state dinamis:* Merespons dua pergeseran *state* tak terduga (keraguan sanitasi pada mahasiswa & kecurigaan pemaksaan otoritas pada pedagang tetangga) melalui revisi pesan eksplisit sehingga *uncertainty* dikelola dua arah, bukan sekadar siaran satu arah [Bab 13.6, 13.7, 13.15]. |
 | **Repertoire & language** | Menguasai 4 register bahasa publik secara luwes: lisan kilat (41 kata), mekanis 3 menit, tulisan profesional (196 kata), dan diagram visual infografis dengan Alt Text aksesibilitas [Bab 13.8, 13.10]. |
 | **Response & adaptation** | Merespons tanggapan kritis publik soal higienitas kartu nomor secara terbuka; menerbitkan klarifikasi protokol sanitasi harian tanpa bersikap defensif [Bab 13.11, 13.15]. |
 | **Agreement/action** | Publik mengadopsi adab tiga langkah: mengambil nomor secara mandiri, duduk tertib di bangku selasar, dan mengembalikan mangkok ke rak piring mandiri [Bab 13.12]. |

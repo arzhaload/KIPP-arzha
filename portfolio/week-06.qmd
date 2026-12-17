@@ -139,6 +139,21 @@ Simulasi percakapan tatap muka selama 90 detik dilakukan berpasangan untuk mengu
 * **Hasil Kesepakatan (Agreement):**  
   Operator mengizinkan observasi posisi antrean pada Kamis siang pukul 12.00 WIB. *Objective* percakapan berhasil bergeser dari sekadar menarik perhatian menjadi menyepakati pengumpulan bukti bersama (*collaborative evidence gathering*).
 
+#### 2. Dinamika Respons Pihak 1 (Pengguna — Mahasiswa) & Pihak 3 (Pengambil Keputusan — Sarpras)
+Untuk memastikan pengelolaan *multi-state* mencakup ketiga pihak secara simultan (bukan hanya Pelaksana), berikut rekam simulasi respons, pembacaan *state*, dan adaptasi untuk dua pihak lainnya:
+
+* **Pihak 1 — Pengguna (Mahasiswa, disimulasikan bersama F):**
+  - *Respons:* *"Iya sih, antrean jam 12 memang bikin panik, tapi kalau nanti pakai sistem aneh-aneh atau harus download aplikasi lagi aku malah males, mending jajan di luar aja."*
+  - *State Assessment:* Bergeser dari **Problem Aware pasif** menjadi **Attention dengan resistensi friksi** (tertarik pada dampaknya, tetapi khawatir solusi akan menambah kerumitan).
+  - *Adaptasi Real-Time:* Saya tidak memaksakan bentuk solusi dan langsung menurunkan kekhawatiran friksi: *"Sepakat banget, justru prinsip kami gak boleh bikin mahasiswa ribet atau download aplikasi. Boleh saya catat satu hal saja: kalau ada cara fisik yang tinggal ambil nomor tanpa aplikasi, batas waktu tunggu berapa menit yang menurut kamu masih wajar?"*
+  - *Pergeseran State Akhir:* **Attention terbuka** (bersedia memberi masukan batas waktu tunggu 10 menit sebagai data awal).
+
+* **Pihak 3 — Pengambil Keputusan (Koordinator Sarpras, disimulasikan bersama D):**
+  - *Respons:* *"Kalau memang tanpa anggaran saya mau dengar, tapi catatan saya satu: jangan sampai ada tiang, meja tambahan, atau tempelan permanen yang mengganggu jalur evakuasi 1,8 meter dan merusak cat selasar."*
+  - *State Assessment:* Bergeser dari **Unaware/Netral** menjadi **Attention bersyarat regulasi K3L** (mau membuka diskusi dengan syarat ketat keselamatan dan nihil anggaran).
+  - *Adaptasi Real-Time:* Saya memvalidasi kewenangan regulasinya dan menyesuaikan tujuan dari "minta izin langsung" menjadi "minta tinjauan denah": *"Terima kasih batasan jelasnya Pak—jalur evakuasi 1,8 meter dan nihil tempelan permanen langsung saya jadikan syarat wajib. Boleh saya kirimkan sketsa denah 1 halaman hari Jumat nanti untuk Bapak periksa dulu sebelum ada uji coba apa pun?"*
+  - *Pergeseran State Akhir:* **Attention kooperatif bersyarat** (menyetujui peninjauan sketsa denah 1 halaman tanpa komitmen izin prematur).
+
 ---
 
 ## Refleksi Mandiri
@@ -172,7 +187,7 @@ Simulasi percakapan tatap muka selama 90 detik dilakukan berpasangan untuk mengu
 | Elemen | Evidence dan analisis |
 |---|---|
 | **Person & character** | Membedakan tiga persona dengan peran, otoritas, dan kepentingan yang berbeda [218]. Saya menempatkan diri sebagai rekan pengamat yang berniat memvalidasi fakta (*curious collaborator*), bukan sebagai mahasiswa pengritik yang merasa paling pintar atau auditor yang mencari kesalahan operasional kios [211]. |
-| **Objective & state** | *State awal:* Pengguna (Problem aware pasif), Pelaksana (Problem aware pasrah), Pengambil keputusan (Unaware/Netral). *Objective:* Menggerakkan *state* ketiga pihak menuju *Attention* berbasis relevansi spesifik tanpa memaksakan kesepakatan solusi [213, 220]. |
+| **Objective & state** | *State awal:* Pengguna (Problem aware pasif), Pelaksana (Problem aware pasrah), Pengambil keputusan (Unaware/Netral). *Objective:* Menggerakkan *state* ketiga pihak menuju *Attention* berbasis relevansi spesifik sambil mengelola tiga ketidakpastian berbeda secara simultan (kekhawatiran friksi pengguna, koreksi titik sumbatan pelaksana, dan syarat K3L/anggaran Sarpras) hingga ketiganya mencapai *Attention* terkonfirmasi dengan tindak lanjut proporsional [213, 220]. |
 | **Repertoire & language** | Menggunakan formula Versi Masalah untuk Pengguna dan Pelaksana (fokus pada beban waktu dan tenaga), serta formula Versi Peluang untuk Pengambil Keputusan (fokus pada keselamatan jalur evakuasi dan efisiensi anggaran) [213]. Menjaga batas kata secara ketat ($\le$ 45 kata per draf) agar pesan padat dan tidak bertele-tele [218]. |
 | **Response & adaptation** | Ketika pelaksana kios mengoreksi bahwa penyebab antrean adalah kerumunan orang memilih menu (bukan kecepatan memasak), saya langsung mengadaptasi tujuan percakapan: menahan usulan solusi dan beralih meminta izin melakukan observasi alur sirkulasi menu [214]. |
 | **Agreement/action** | Disepakatinya izin observasi pemetaan titik antrean menu selama 15 menit pada hari Kamis siang di jam sibuk tanpa mengganggu aktivitas transaksi kios [214]. |
